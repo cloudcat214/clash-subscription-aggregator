@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T12:59:00Z",
+  "generated_at": "2026-11-29T21:11:12Z",
   "vantage": "cloud+apihz-mainland-tcp",
   "method": "apihz-cn-tcp; rotating-window; two-strike",
-  "tested": 196,
-  "stable": 733,
-  "verified": 733,
+  "tested": 91,
+  "stable": 747,
+  "verified": 747,
   "stable_keys": [
     "001a92db15ce2439",
     "00c3bdedaa486e63",
@@ -18,11 +18,13 @@
     "024aa3131d877bc1",
     "026a460e7a28b1b2",
     "02a70f1d29e8ca94",
+    "02df63db87267711",
     "0353262136184f99",
     "0386d697927379dc",
     "03d7a0f4cd4413e5",
     "03fbd919d81ad2f6",
     "04e65fbebf9f608a",
+    "04fd5031e4a49131",
     "054bfa73ad93ccb3",
     "060ef502b85d66ca",
     "06f7e9413950b951",
@@ -70,8 +72,10 @@
     "15f73b117bfa5907",
     "16280fa2ab312cf8",
     "170ddd14a292b04d",
+    "1738cb09bb8093f8",
     "17a9a4dc4fc160d7",
     "192baaee28a079f5",
+    "194843d3f1f756ab",
     "197ad09ccdbbb4ec",
     "1a5dc5d473b1947c",
     "1afb0b534f97ae3c",
@@ -167,7 +171,6 @@
     "37157357fd56981d",
     "3715c14ed592833e",
     "37d5be02590ab32a",
-    "384564f6cb33ff6e",
     "385e3227553fbdab",
     "39fc21cfb254e40e",
     "3a9ae893b83de951",
@@ -187,6 +190,7 @@
     "3f6ef78ea83a4cfb",
     "3fa91ea9fec0bd30",
     "3fe576f4c488a96b",
+    "400c3aab450fb51d",
     "400d6cac6c221cda",
     "4060d74469458477",
     "4084470e28c55f6e",
@@ -242,6 +246,7 @@
     "535d3fd4f22ee40a",
     "53da48272abc487c",
     "53ed4efb60777d86",
+    "549c9ee753c0e802",
     "54a2fae62c5ca238",
     "566829a526d8a324",
     "5686b237a756e066",
@@ -280,6 +285,7 @@
     "61789a7ebc016782",
     "623bc8ef31f39b7d",
     "6259247387ee39c8",
+    "6263023c62c777a0",
     "63450526bb9e9a31",
     "634ed458698293c4",
     "6371845da7463ee1",
@@ -324,6 +330,7 @@
     "700f1cb811c01579",
     "7080d25034fc6fa2",
     "7094e78cac7ccdf9",
+    "7112dd44f445e5a1",
     "7139ea686fd069bd",
     "71621297c0bc6ac2",
     "71d311e69a59133d",
@@ -335,6 +342,7 @@
     "7346b17603204b70",
     "73d20462a5c1f454",
     "7406cbd4047a013b",
+    "745e023bd0038240",
     "747e710e0f824b43",
     "748e198ed88a20ab",
     "7559b7c792b7b69b",
@@ -424,6 +432,7 @@
     "90808ffe0aa3f415",
     "91bd5a62f69eb6ca",
     "91bf94e0a4804eb6",
+    "927693c204f97ea3",
     "92acad5334cc67b9",
     "92c596c7a75e9389",
     "92e8a1efdeee7eb5",
@@ -463,6 +472,7 @@
     "a32415b97dbe0952",
     "a39160921719baed",
     "a427bd3a23e855cb",
+    "a49b0afbeac9f02d",
     "a4b0786bc7e3aab5",
     "a54ae8127f63f4c3",
     "a597702cee5e9372",
@@ -560,6 +570,7 @@
     "c043481eb796873e",
     "c04f9361fdafbf0c",
     "c07cb1c3c76494d0",
+    "c09401f542b87951",
     "c0dda77cf8770a9e",
     "c180f4181f24349e",
     "c1cbe281b51b2f8f",
@@ -578,6 +589,7 @@
     "c50806892f1493d0",
     "c582a55e55bec7f7",
     "c5c437d88dd9e6f6",
+    "c5cf68dcb456c382",
     "c5fcd5340e02e17d",
     "c6102ef27ff3004c",
     "c619fc1dea1a8ca0",
@@ -660,6 +672,7 @@
     "e38856261de69a50",
     "e3cacffb6aacec45",
     "e3e318035509d55d",
+    "e3f89fd89c0a16d2",
     "e4135280b2ee2088",
     "e4209037db4d992a",
     "e46bcf6150bbd4f6",
@@ -696,6 +709,7 @@
     "eefd2a29045c138a",
     "efcffc9f7a30be35",
     "effd1a2b43287246",
+    "f0034306474ee78f",
     "f0664c57cbcbc5a3",
     "f0c3ae0fb67237a9",
     "f0cc2ca2271cce53",
@@ -833,6 +847,16 @@
       "type": "http",
       "udp": true
     },
+    "02df63db87267711": {
+      "name": "[share-daily-node] RO-HTTP-244",
+      "type": "http",
+      "server": "193.176.84.21",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true,
+      "password": "None"
+    },
     "0353262136184f99": {
       "name": "[zhuhaiuk-free-nodes] IL - zhuhai.uk",
       "type": "http",
@@ -890,6 +914,17 @@
       "username": "",
       "udp": true
     },
+    "04fd5031e4a49131": {
+      "name": "[share-daily-node] RO-HTTP-192",
+      "type": "http",
+      "server": "193.176.84.31",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true,
+      "username": "null",
+      "password": "null"
+    },
     "054bfa73ad93ccb3": {
       "name": "[share-daily-node] NL-HTTP-55",
       "type": "http",
@@ -918,10 +953,11 @@
       "type": "http"
     },
     "07241eb8d9420a11": {
-      "name": "[zhuhaiuk-free-nodes] RO - zhuhai.uk",
+      "name": "[share-daily-node] RO-HTTP-194",
       "type": "http",
       "server": "193.176.84.23",
       "port": 9002,
+      "udp": true,
       "tls": true,
       "sni": "www.bing.com",
       "skip-cert-verify": true
@@ -1294,6 +1330,16 @@
       "tls": true,
       "skip-cert-verify": true
     },
+    "1738cb09bb8093f8": {
+      "name": "[share-daily-node] RO-HTTP-21",
+      "type": "http",
+      "server": "193.176.84.22",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "sni": "www.bing.com",
+      "skip-cert-verify": true
+    },
     "192baaee28a079f5": {
       "name": "[share-daily-node] DE-HTTP-02",
       "type": "http",
@@ -1301,6 +1347,16 @@
       "port": 443,
       "udp": true,
       "tls": true,
+      "skip-cert-verify": true
+    },
+    "194843d3f1f756ab": {
+      "name": "[share-daily-node] RO-HTTP-205",
+      "type": "http",
+      "server": "193.176.84.30",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "sni": "www.bing.com",
       "skip-cert-verify": true
     },
     "197ad09ccdbbb4ec": {
@@ -1830,13 +1886,15 @@
       "udp": true
     },
     "2f669cdac4b1a345": {
-      "name": "[ermaozi-subscribe] 🇩🇪DE_3|1.6MB/s",
+      "name": "[cbusifabcap-clashmeta] 🇩🇪DE_12|446KB/s|P002-260618",
       "password": "None",
       "port": 443,
       "server": "152.233.20.206",
       "skip-cert-verify": true,
+      "sub_tag": "P002-260618",
       "tls": true,
-      "type": "http"
+      "type": "http",
+      "udp": true
     },
     "30140ac0d3351398": {
       "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk 14",
@@ -2182,6 +2240,16 @@
       "port": 443,
       "udp": true,
       "tls": true,
+      "skip-cert-verify": true
+    },
+    "400c3aab450fb51d": {
+      "name": "[share-daily-node] RO-HTTP-188",
+      "type": "http",
+      "server": "193.176.84.40",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "sni": "www.bing.com",
       "skip-cert-verify": true
     },
     "400d6cac6c221cda": {
@@ -2658,6 +2726,18 @@
       "tls": true,
       "skip-cert-verify": true
     },
+    "549c9ee753c0e802": {
+      "name": "[share-daily-node] RO-HTTP-219",
+      "type": "http",
+      "server": "193.176.84.39",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "sni": "193.176.84.39",
+      "skip-cert-verify": true,
+      "username": "null",
+      "password": "null"
+    },
     "54a2fae62c5ca238": {
       "name": "[zhuhaiuk-free-nodes] ID - zhuhai.uk 02",
       "type": "http",
@@ -3001,6 +3081,17 @@
       "udp": true,
       "tls": true,
       "skip-cert-verify": true
+    },
+    "6263023c62c777a0": {
+      "name": "[share-daily-node] RO-HTTP-216",
+      "type": "http",
+      "server": "193.176.84.34",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true,
+      "username": "null",
+      "password": "null"
     },
     "63450526bb9e9a31": {
       "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk 15",
@@ -3380,6 +3471,16 @@
       "sni": "54.190.176.228",
       "skip-cert-verify": true
     },
+    "7112dd44f445e5a1": {
+      "name": "[share-daily-node] RO-HTTP-222",
+      "type": "http",
+      "server": "193.176.84.26",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "sni": "www.bing.com",
+      "skip-cert-verify": true
+    },
     "7139ea686fd069bd": {
       "name": "[share-daily-node] RO-HTTP-144",
       "type": "http",
@@ -3486,6 +3587,16 @@
       "udp": true,
       "tls": true,
       "skip-cert-verify": true
+    },
+    "745e023bd0038240": {
+      "name": "[share-daily-node] RO-HTTP-203",
+      "type": "http",
+      "server": "193.176.84.37",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true,
+      "password": "None"
     },
     "747e710e0f824b43": {
       "name": "[cbusifabcap-clashmeta] 🇩🇪DE_17|968KB/s|R002-260618",
@@ -3948,7 +4059,7 @@
       "skip-cert-verify": true
     },
     "8878418019eb4012": {
-      "name": "[share-daily-node] RO-HTTP-26",
+      "name": "[share-daily-node] RO-HTTP-27",
       "type": "http",
       "server": "193.176.84.25",
       "port": 9002,
@@ -4148,6 +4259,16 @@
       "udp": true,
       "tls": true,
       "skip-cert-verify": true
+    },
+    "927693c204f97ea3": {
+      "name": "[share-daily-node] RO-HTTP-223",
+      "type": "http",
+      "server": "193.176.84.38",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true,
+      "password": "None"
     },
     "92acad5334cc67b9": {
       "name": "[share-daily-node] US-HTTP-01",
@@ -4403,14 +4524,13 @@
       "skip-cert-verify": true
     },
     "a1103ffbeb88f4f2": {
-      "name": "[share-daily-node] RO-HTTP-12",
-      "type": "http",
-      "server": "193.176.84.31",
+      "name": "[ermaozi-subscribe] 🇷🇴RO_1|3.9MB/s",
       "port": 9002,
-      "udp": true,
-      "tls": true,
+      "server": "193.176.84.31",
+      "skip-cert-verify": true,
       "sni": "www.bing.com",
-      "skip-cert-verify": true
+      "tls": true,
+      "type": "http"
     },
     "a1be5f8d87ebfd73": {
       "name": "[share-daily-node] RO-HTTP-74",
@@ -4487,6 +4607,16 @@
       "type": "http",
       "username": "testuser1",
       "udp": true
+    },
+    "a49b0afbeac9f02d": {
+      "name": "[share-daily-node] RO-HTTP-229",
+      "type": "http",
+      "server": "193.176.84.22",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true,
+      "password": "None"
     },
     "a54ae8127f63f4c3": {
       "name": "[cbusifabcap-clashmeta] 🇨🇦CA_26|393KB/s|R002-260618",
@@ -5288,7 +5418,7 @@
       "type": "http"
     },
     "bd82a52aec0cd928": {
-      "name": "[cbusifabcap-clashmeta] 🇨🇦CA_31|511KB/s|R002-260618",
+      "name": "[cbusifabcap-clashmeta] 🇨🇦CA_6|662KB/s|R002-260618",
       "password": "None",
       "port": 443,
       "server": "206.223.183.21",
@@ -5344,6 +5474,16 @@
       "port": 443,
       "udp": true,
       "tls": true,
+      "skip-cert-verify": true
+    },
+    "c09401f542b87951": {
+      "name": "[share-daily-node] RO-HTTP-20",
+      "type": "http",
+      "server": "193.176.84.16",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "sni": "www.bing.com",
       "skip-cert-verify": true
     },
     "c0dda77cf8770a9e": {
@@ -5521,6 +5661,16 @@
       "password": "null",
       "tls": true,
       "skip-cert-verify": true
+    },
+    "c5cf68dcb456c382": {
+      "name": "[cbusifabcap-clashmeta] 🇨🇭CH_2|1.4MB/s|R002-260618",
+      "port": 9443,
+      "server": "37.120.213.210",
+      "skip-cert-verify": true,
+      "sub_tag": "R002-260618",
+      "tls": true,
+      "type": "http",
+      "udp": true
     },
     "c6102ef27ff3004c": {
       "name": "[ermaozi-subscribe] 🇮🇱IL_1|2.3MB/s|K001-260618",
@@ -6177,6 +6327,17 @@
       "sni": "138.199.35.219",
       "skip-cert-verify": true
     },
+    "e3f89fd89c0a16d2": {
+      "name": "[share-daily-node] RO-HTTP-187",
+      "type": "http",
+      "server": "193.176.84.33",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true,
+      "username": "null",
+      "password": "null"
+    },
     "e4135280b2ee2088": {
       "name": "[cbusifabcap-clashmeta] 🇩🇪DE_27|316KB/s|R002-260618",
       "port": 8443,
@@ -6426,7 +6587,7 @@
       "udp": true
     },
     "ed8e26aeb7cb5489": {
-      "name": "[cbusifabcap-clashmeta] 🇧🇬BG_6|1003KB/s|R002-260618",
+      "name": "[cbusifabcap-clashmeta] 🇧🇬BG_5|222KB/s|R002-260618",
       "password": "None",
       "port": 443,
       "server": "185.94.192.210",
@@ -6501,6 +6662,15 @@
       "tls": true,
       "sni": "138.199.35.211",
       "skip-cert-verify": true
+    },
+    "f0034306474ee78f": {
+      "name": "[ermaozi-subscribe] 🇷🇴RO_2|1.1MB/s",
+      "port": 9002,
+      "server": "193.176.84.36",
+      "skip-cert-verify": true,
+      "tls": true,
+      "type": "http",
+      "udp": true
     },
     "f0664c57cbcbc5a3": {
       "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk 13",
@@ -6919,14 +7089,13 @@
     "ac9489e5d74a957d": 1,
     "b533f11f0c889cfa": 1,
     "bc32786f709e8baa": 1,
-    "c180f4181f24349e": 1,
     "c3e727d5577d896a": 1,
     "cb2231a39c87bc10": 1,
     "d0768551bc42f358": 1,
     "d693a608520d0f26": 1
   },
-  "tested_this_run": 58,
-  "on_this_run": 58,
+  "tested_this_run": 22,
+  "on_this_run": 22,
   "off_this_run": 0,
   "errors": 0
 }
