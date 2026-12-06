@@ -472,7 +472,13 @@ def test_cloud_workflow_runs_probe_commits_only_auto_artifacts_and_deploys_pages
     )
     workflow = yaml.safe_load(workflow_path.read_text(encoding="utf-8"))
     triggers = workflow.get("on", workflow.get(True))
-    assert triggers["schedule"] == [{"cron": "0 * * * *"}]
+    schedule = triggers["schedule"]
+    assert len(schedule) == 1
+    cron_fields = schedule[0]["cron"].split()
+    assert len(cron_fields) == 5
+    # GitHub 文档把「整点」列为高负载窗口，排队中的 schedule 任务会被直接丢弃，
+    # 所以触发点必须避开 :00；具体分钟数可以调整，但不要退回整点。
+    assert cron_fields[0] != "0"
     assert "workflow_dispatch" in triggers
     assert workflow["permissions"] == {
         "contents": "write",
