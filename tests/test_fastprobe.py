@@ -293,3 +293,110 @@ def test_cli_delay_backend_allows_automatic_interface(monkeypatch) -> None:
         )
         == 2
     )
+
+
+class _ExitedProcess:
+    """模拟启动即退出的内核（配置里有坏节点时 mihomo 会这样）。"""
+
+    def poll(self) -> int:
+        return 1
+
+    def terminate(self) -> None:
+        return None
+
+    def kill(self) -> None:
+        return None
+
+    def wait(self, timeout: float | None = None) -> int:
+        return 1
+
+
+def _proxy_names(command: list[str]) -> list[str]:
+    config = yaml.safe_load(
+        Path(command[command.index("-f") + 1]).read_text(encoding="utf-8")
+    )
+    return [str(proxy.get("name")) for proxy in config.get("proxies") or []]
+
+
+def test_delay_backend_bisects_batch_instead_of_failing_all(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """一个坏节点只应失败自己，不应连带整批 400 个节点全部 process_exit。"""
+    launched: list[list[str]] = []
+
+    def fake_popen(command: list[str], **_kwargs: object) -> object:
+        names = _proxy_names(command)
+        launched.append(names)
+        return _ExitedProcess() if "boom-node" in names else _FakeProcess()
+
+    monkeypatch.setattr(fastprobe, "_run_direct_control", lambda **_kwargs: "top-level")
+    monkeypatch.setattr(fastprobe.subprocess, "Popen", fake_popen)
+
+    def fake_wait(process: object, **_kwargs: object) -> None:
+        if isinstance(process, _ExitedProcess):
+            raise CoreValidationError("probe_process_exited")
+
+    monkeypatch.setattr(fastprobe, "_wait_for_controller", fake_wait)
+    monkeypatch.setattr(fastprobe, "_stop_process", lambda _process: None)
+    monkeypatch.setattr(
+        fastprobe, "_api_request", lambda *_args, **_kwargs: b'{"delay":100}'
+    )
+
+    nodes = [
+        _node("node-0"),
+        _node("boom-node"),
+        _node("node-2"),
+        _node("node-3"),
+    ]
+    result = fastprobe.probe_nodes(
+        nodes,
+        mihomo_path="/fake/mihomo",
+        max_nodes=4,
+        rounds=1,
+        timeout=2,
+        concurrency=2,
+        probe_interface="WLAN",
+    )
+
+    rows = {row["node_key"]: row for row in cast(list[dict], result["results"])}
+    boom = rows[node_key(_node("boom-node"))]
+    assert boom["error_category"] == "process_exit"
+    assert boom["rounds_passed"] == 0
+    for name in ("node-0", "node-2", "node-3"):
+        assert rows[node_key(_node(name))]["rounds_passed"] == 1
+    assert result["stage1_passed"] == 3
+    # 二分应停止在坏节点本身，而不是对每个节点各起一次内核
+    assert len(launched) <= 8
+
+
+def test_delay_backend_does_not_bisect_controller_timeout(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """非节点相关失败（控制器超时）不做二分，避免指数级重试。"""
+    launches: list[int] = []
+
+    def fake_popen(command: list[str], **_kwargs: object) -> object:
+        launches.append(len(_proxy_names(command)))
+        return _FakeProcess()
+
+    def fake_wait(*_args: object, **_kwargs: object) -> None:
+        raise CoreValidationError("probe_controller_timeout")
+
+    monkeypatch.setattr(fastprobe, "_run_direct_control", lambda **_kwargs: "top-level")
+    monkeypatch.setattr(fastprobe.subprocess, "Popen", fake_popen)
+    monkeypatch.setattr(fastprobe, "_wait_for_controller", fake_wait)
+    monkeypatch.setattr(fastprobe, "_stop_process", lambda _process: None)
+
+    result = fastprobe.probe_nodes(
+        [_node(f"node-{index}") for index in range(8)],
+        mihomo_path="/fake/mihomo",
+        max_nodes=8,
+        rounds=1,
+        timeout=2,
+        concurrency=2,
+        probe_interface="WLAN",
+    )
+
+    assert launches == [8]
+    assert result["stage1_passed"] == 0
+    assert result["stage1_tested"] == 8

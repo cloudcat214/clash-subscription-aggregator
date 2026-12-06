@@ -33,6 +33,12 @@ STAGE1_TIMEOUT_MS = 5000
 STAGE2_TIMEOUT_MS = 5000
 TARGET_URL = "https://www.gstatic.com/generate_204"
 
+# 单个坏节点会让 mihomo 在启动时直接退出（例如 v2ray-plugin 的 mux 字段类型错误），
+# 旧行为会把整批 400 个节点一起判成 process_exit。二分隔离后只损失真正有问题的节点。
+BISECTABLE_CORE_FAILURES = frozenset({"process_exit"})
+MAX_PROBE_BISECT_DEPTH = 10
+MAX_PROBE_BISECT_LAUNCHES = 96
+
 _CORE_ERROR_CATEGORIES = {
     "probe_process_start_failed": "process_start_error",
     "probe_process_exited": "process_exit",
@@ -138,6 +144,47 @@ def _batch_config(
     return config
 
 
+def _bisect_after_core_failure(
+    nodes: list[dict[str, object]],
+    error_category: str,
+    *,
+    depth: int,
+    budget: dict[str, int],
+    mihomo_path: str,
+    timeout_ms: int,
+    concurrency: int,
+    timeout: float,
+    probe_interface: str | None,
+) -> list[dict[str, object]]:
+    """Isolate the node that crashes the core instead of failing the whole batch.
+
+    Halving keeps the healthy majority measurable; only genuinely broken singles
+    are reported as failed. A budget bounds the extra core launches so a systemic
+    failure (missing binary, port exhaustion, OOM) cannot fan out exponentially.
+    """
+    if len(nodes) <= 1 or depth >= MAX_PROBE_BISECT_DEPTH or budget["left"] <= 0:
+        return [_failed_row(node, error_category) for node in nodes]
+
+    budget["left"] -= 1
+    middle = len(nodes) // 2
+    halves = (nodes[:middle], nodes[middle:])
+    results: list[dict[str, object]] = []
+    for half in halves:
+        results.extend(
+            _run_delay_batch(
+                half,
+                mihomo_path=mihomo_path,
+                timeout_ms=timeout_ms,
+                concurrency=concurrency,
+                timeout=timeout,
+                probe_interface=probe_interface,
+                _depth=depth + 1,
+                _budget=budget,
+            )
+        )
+    return results
+
+
 def _run_delay_batch(
     nodes: list[dict[str, object]],
     *,
@@ -146,9 +193,13 @@ def _run_delay_batch(
     concurrency: int,
     timeout: float,
     probe_interface: str | None,
+    _depth: int = 0,
+    _budget: dict[str, int] | None = None,
 ) -> list[dict[str, object]]:
     if not nodes:
         return []
+    if _budget is None:
+        _budget = {"left": MAX_PROBE_BISECT_LAUNCHES}
 
     with tempfile.TemporaryDirectory(prefix="aggregator-mihomo-delay-") as temp:
         root = Path(temp)
@@ -192,7 +243,20 @@ def _run_delay_batch(
                     timeout=timeout,
                 )
             except CoreValidationError as exc:
-                return [_failed_row(node, _safe_core_category(exc)) for node in nodes]
+                category = _safe_core_category(exc)
+                if category in BISECTABLE_CORE_FAILURES:
+                    return _bisect_after_core_failure(
+                        nodes,
+                        category,
+                        depth=_depth,
+                        budget=_budget,
+                        mihomo_path=mihomo_path,
+                        timeout_ms=timeout_ms,
+                        concurrency=concurrency,
+                        timeout=timeout,
+                        probe_interface=probe_interface,
+                    )
+                return [_failed_row(node, category) for node in nodes]
             except Exception as exc:  # noqa: BLE001 - keep worker failures redacted
                 return [_failed_row(node, _error_category(exc)) for node in nodes]
 
