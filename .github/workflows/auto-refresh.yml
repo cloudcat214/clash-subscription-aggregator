@@ -2,9 +2,12 @@ name: Cloud auto refresh
 
 on:
   schedule:
-    # 每小时触发一次。GitHub 对公共仓库的 schedule 是 best-effort：
-    # 只代表触发请求，实际可能延迟甚至被跳过。
-    - cron: "0 * * * *"
+    # GitHub 对公共仓库的 schedule 是 best-effort：
+    #   - 官方文档：「High load times include the start of every hour」→ 整点最容易被丢弃
+    #   - 负载过高时，排队中的任务会被直接丢弃，不会补跑
+    # 实测（2026-11-29 ~ 12-06）：请求每小时一次，实际间隔 5.7–23.5 小时，中位 9.4 小时。
+    # 所以把触发点从整点挪到 :17 避开高峰；再想提高频率只能靠外部 workflow_dispatch。
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
