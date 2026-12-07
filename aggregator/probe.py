@@ -21,6 +21,13 @@ from .validators import CoreValidationError
 
 DEFAULT_TARGET_URL = "https://www.gstatic.com/generate_204"
 DIRECT_CONTROL_URL = "http://www.baidu.com"
+# 备用对照目标：GitHub Runner 在海外，直连百度可能超时或不可达，单一目标会成为单点故障。
+# 依次尝试，任一 2xx/3xx 即视为物理链路可用。
+DIRECT_CONTROL_FALLBACK_URLS: tuple[str, ...] = (
+    "http://www.gstatic.com/generate_204",
+    "https://raw.githubusercontent.com/",
+    "http://connectivitycheck.gstatic.com/generate_204",
+)
 MAX_PROBE_TIMEOUT_SECONDS = 30.0
 DIRECT_DNS_CONFIG = {
     "enable": True,
@@ -208,6 +215,25 @@ def _wait_for_controller(
     raise CoreValidationError("probe_controller_timeout")
 
 
+def _control_target_reachable(opener: object, url: str, timeout: float) -> bool:
+    """单个对照目标是否可达；任何异常都视为不可达，交给下一个目标。"""
+    try:
+        request = Request(
+            url,
+            headers={"User-Agent": "clash-mihomo-aggregator-direct-control/0.1"},
+        )
+        with opener.open(request, timeout=timeout) as response:  # type: ignore[attr-defined]
+            status = getattr(response, "status", None)
+            if status is None and hasattr(response, "getcode"):
+                status = response.getcode()
+            if status is not None and not 200 <= status < 400:
+                return False
+            response.read(64)
+        return True
+    except Exception:  # noqa: BLE001 - unreachable target, try the next one
+        return False
+
+
 def _run_direct_control_attempt(
     *,
     mihomo_path: str,
@@ -265,18 +291,10 @@ def _run_direct_control_attempt(
                     }
                 )
             )
-            request = Request(
-                DIRECT_CONTROL_URL,
-                headers={"User-Agent": "clash-mihomo-aggregator-direct-control/0.1"},
-            )
-            with proxy_opener.open(request, timeout=timeout) as response:
-                status = getattr(response, "status", None)
-                if status is None and hasattr(response, "getcode"):
-                    status = response.getcode()
-                if status is not None and not 200 <= status < 400:
-                    return False
-                response.read(64)
-            return True
+            for control_url in (DIRECT_CONTROL_URL, *DIRECT_CONTROL_FALLBACK_URLS):
+                if _control_target_reachable(proxy_opener, control_url, timeout):
+                    return True
+            return False
         except Exception:  # noqa: BLE001 - control failures are fail-closed below
             return False
         finally:

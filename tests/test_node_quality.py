@@ -419,9 +419,7 @@ def test_probe_direct_control_failure_is_fail_closed(monkeypatch) -> None:
 
     class _FakeOpener:
         def open(self, request, timeout=None):
-            if request.full_url == "http://www.baidu.com":
-                raise OSError("direct control unavailable")
-            return _FakeResponse()
+            raise OSError("direct control unavailable")
 
     monkeypatch.setattr(probe_mod.subprocess, "Popen", fake_popen)
     monkeypatch.setattr(probe_mod, "build_opener", lambda handler=None: _FakeOpener())
@@ -438,6 +436,46 @@ def test_probe_direct_control_failure_is_fail_closed(monkeypatch) -> None:
 
     assert len(configs) == 2
     assert all(config["rules"] == ["MATCH,DIRECT"] for config in configs)
+
+
+def test_direct_control_falls_back_to_alternate_target(monkeypatch) -> None:
+    """百度不可达时应改用备用对照目标，而不是直接判整轮失败（海外 Runner 场景）。"""
+    seen: list[str] = []
+
+    class _Process:
+        def poll(self) -> None:
+            return None
+
+        def terminate(self) -> None:
+            return None
+
+        def kill(self) -> None:
+            return None
+
+        def wait(self, timeout: float | None = None) -> int:
+            return 0
+
+    def fake_reachable(_opener: object, url: str, _timeout: float) -> bool:
+        seen.append(url)
+        return url != probe_mod.DIRECT_CONTROL_URL
+
+    monkeypatch.setattr(probe_mod.subprocess, "Popen", lambda *a, **k: _Process())
+    monkeypatch.setattr(probe_mod, "_wait_for_controller", lambda *a, **k: None)
+    monkeypatch.setattr(probe_mod, "build_opener", lambda handler=None: object())
+    monkeypatch.setattr(probe_mod, "_stop_process", lambda _process: None)
+    monkeypatch.setattr(probe_mod, "_control_target_reachable", fake_reachable)
+
+    ok = probe_mod._run_direct_control_attempt(
+        mihomo_path="/fake/mihomo",
+        timeout=1.0,
+        probe_interface=None,
+        interface_mode="auto",
+        proxy={"name": "node-0"},
+    )
+
+    assert ok is True
+    assert seen[0] == probe_mod.DIRECT_CONTROL_URL
+    assert len(seen) == 2
 
 
 def test_probe_nodes_uses_bounded_parallel_node_tasks(monkeypatch) -> None:
