@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T16:58:58Z",
+  "generated_at": "2026-12-07T22:06:42Z",
   "vantage": "cloud+apihz-mainland-tcp",
   "method": "apihz-cn-tcp; rotating-window; two-strike",
   "tested": 800,
-  "stable": 785,
-  "verified": 785,
+  "stable": 786,
+  "verified": 786,
   "stable_keys": [
     "001a92db15ce2439",
     "00c3bdedaa486e63",
@@ -187,6 +187,7 @@
     "3aecec403fc3d999",
     "3af3e816c074109f",
     "3b799e62206a7b8c",
+    "3b800689507e996f",
     "3b8a9a25bdde3d26",
     "3be1c72e2508a54b",
     "3bf694bba2a8c0df",
@@ -248,6 +249,7 @@
     "51a08d80bb5e77bf",
     "51ac3ef5d12776c1",
     "51b1c437ec620b9c",
+    "51bec8c84b9685ac",
     "523372fe3e67e0cb",
     "525d646c1a9b3b2a",
     "52f3a39ea5558a0b",
@@ -489,7 +491,6 @@
     "9f388bbad93b1b2a",
     "9f4ba42c0eb9f31d",
     "9f7ca2630470d455",
-    "a046084a02c4e536",
     "a04dcce9fa459d34",
     "a1103ffbeb88f4f2",
     "a1be5f8d87ebfd73",
@@ -1104,12 +1105,13 @@
       "type": "http"
     },
     "0b20fcb8f539fa1f": {
-      "name": "[ermaozi-subscribe] 🇩🇪DE_11|2.5MB/s",
-      "port": 9002,
+      "name": "[share-daily-node] DE-HTTP-05",
+      "type": "http",
       "server": "158.173.154.3",
-      "skip-cert-verify": true,
+      "port": 9002,
+      "udp": true,
       "tls": true,
-      "type": "http"
+      "skip-cert-verify": true
     },
     "0b9bd1aa6233be92": {
       "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk 06",
@@ -2311,6 +2313,15 @@
       "sni": "45.150.164.18",
       "skip-cert-verify": true
     },
+    "3b800689507e996f": {
+      "name": "[share-daily-node] DE-HTTP-08",
+      "type": "http",
+      "server": "213.109.163.119",
+      "port": 443,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true
+    },
     "3b8a9a25bdde3d26": {
       "name": "[cbusifabcap-clashmeta] ❓Other_77|210KB/s",
       "password": "null",
@@ -2832,6 +2843,16 @@
       "tls": true,
       "sni": "www.bing.com",
       "skip-cert-verify": true
+    },
+    "51bec8c84b9685ac": {
+      "name": "[share-daily-node] NL-HTTP-138",
+      "type": "http",
+      "server": "51.159.225.196",
+      "port": 23856,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true,
+      "password": "None"
     },
     "523372fe3e67e0cb": {
       "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk 08",
@@ -3695,7 +3716,7 @@
       "skip-cert-verify": true
     },
     "6f2ea36f5932451f": {
-      "name": "[share-daily-node] RO-HTTP-105#2",
+      "name": "[share-daily-node] RO-HTTP-105",
       "type": "http",
       "server": "193.176.84.27",
       "port": 9002,
@@ -4871,15 +4892,6 @@
       "tls": true,
       "type": "http"
     },
-    "a046084a02c4e536": {
-      "name": "[share-daily-node] DE-HTTP-24",
-      "type": "http",
-      "server": "87.106.223.158",
-      "port": 443,
-      "udp": true,
-      "tls": true,
-      "skip-cert-verify": true
-    },
     "a04dcce9fa459d34": {
       "name": "[zhuhaiuk-free-nodes] RU - zhuhai.uk",
       "type": "http",
@@ -4985,7 +4997,7 @@
       "password": "None"
     },
     "a4ca303e8ab26c81": {
-      "name": "[share-daily-node] NL-HTTP-34",
+      "name": "[share-daily-node] NL-HTTP-34#2",
       "type": "http",
       "server": "84.17.47.150",
       "port": 9002,
@@ -5376,7 +5388,7 @@
       "skip-cert-verify": true
     },
     "afc1d3dc6a024468": {
-      "name": "[share-daily-node] NL-HTTP-34#2",
+      "name": "[share-daily-node] NL-HTTP-34",
       "type": "http",
       "server": "185.140.209.235",
       "port": 443,
@@ -5706,7 +5718,7 @@
       "x-toolall-mihomo": true
     },
     "bb6fe7abfccf9a79": {
-      "name": "[share-daily-node] RO-HTTP-12#2",
+      "name": "[share-daily-node] RO-HTTP-12",
       "type": "http",
       "server": "193.176.84.24",
       "port": 9002,
@@ -5915,7 +5927,7 @@
       "skip-cert-verify": true
     },
     "c180f4181f24349e": {
-      "name": "[share-daily-node] RO-HTTP-12",
+      "name": "[share-daily-node] RO-HTTP-12#3",
       "type": "http",
       "server": "193.176.84.20",
       "port": 9002,
@@ -6330,7 +6342,7 @@
       "skip-cert-verify": true
     },
     "cece57d90b271df8": {
-      "name": "[share-daily-node] RO-HTTP-105",
+      "name": "[share-daily-node] RO-HTTP-105#2",
       "type": "http",
       "server": "193.176.84.39",
       "port": 9002,
@@ -7588,7 +7600,6 @@
     "60af57ff2dc100c1": 1,
     "763c0d48007332c0": 1,
     "8430ae8e3eaf40c8": 1,
-    "a046084a02c4e536": 1,
     "a6a85cc1aa398765": 1,
     "ac9489e5d74a957d": 1,
     "b533f11f0c889cfa": 1,

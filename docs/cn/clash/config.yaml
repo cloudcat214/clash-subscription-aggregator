@@ -3,383 +3,6 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: '[share-daily-node] RO-HTTP-139'
-  type: http
-  server: 193.176.84.38
-  port: 9002
-  udp: true
-  tls: true
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: '[share-daily-node] RO-HTTP-211'
-  type: http
-  server: 193.176.84.26
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  username: 'null'
-  password: 'null'
-- name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_798982fb-zone-isp_proxy1-ip-91.108.205.148
-  password: 17rv2wmf17q7
-  tls: true
-- name: '[share-daily-node] RO-HTTP-105'
-  type: http
-  server: 193.176.84.39
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: '[share-daily-node] RO-HTTP-145'
-  type: http
-  server: 193.176.84.22
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: '[share-daily-node] RO-HTTP-24'
-  type: http
-  server: 193.176.84.34
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: '[share-daily-node] RO-HTTP-248'
-  type: http
-  server: 193.176.84.37
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: '[share-daily-node] RO-HTTP-57'
-  type: http
-  server: 193.176.84.26
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] JP-HTTP-01'
-  type: http
-  server: fan.587475.xyz
-  port: 443
-  udp: true
-  tls: true
-  sni: fan.587475.xyz
-  skip-cert-verify: true
-- name: '[share-daily-node] NL-HTTP-119'
-  type: http
-  server: 84.17.47.147
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] NL-HTTP-12'
-  type: http
-  server: 51.159.225.196
-  port: 23856
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  username: 'null'
-  password: 'null'
-- name: '[share-daily-node] NL-HTTP-141'
-  type: http
-  server: 84.17.47.146
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: '[share-daily-node] NL-HTTP-173'
-  type: http
-  server: 84.17.47.123
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] NL-HTTP-18'
-  type: http
-  server: 84.17.47.146
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] NL-HTTP-205'
-  type: http
-  server: 82.196.9.7
-  port: 443
-  udp: true
-  tls: true
-  sni: 52c40907.acsnet.co
-  skip-cert-verify: false
-  username: testuser1
-  password: e4b72b531a2d10900519
-- name: '[share-daily-node] NL-HTTP-208'
-  type: http
-  server: 82.196.9.7
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  username: testuser1
-  password: e4b72b531a2d10900519
-- name: '[share-daily-node] NL-HTTP-34'
-  type: http
-  server: 84.17.47.150
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] NL-HTTP-39'
-  type: http
-  server: 51.159.225.196
-  port: 23856
-  udp: true
-  tls: true
-  sni: 51.159.225.196
-  skip-cert-verify: true
-  username: 'null'
-  password: 'null'
-- name: '[share-daily-node] NL-HTTP-54'
-  type: http
-  server: 51.158.243.91
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] NL-HTTP-55'
-  type: http
-  server: 51.158.243.91
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: '[snapdragon-systemproxy] 🏁ZZ_131_2@130'
-  server: 104.18.42.163
-  type: vmess
-  country: 🏁ZZ
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  network: ws
-  servername: guanwang.awsno.com
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      HOST: guanwang.awsno.com
-- name: '[share-daily-node] NL-HTTP-97'
-  type: http
-  server: 84.17.47.126
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[cbusifabcap-clashmeta] 🇩🇪DE_1|286KB/s|K001-260618'
-  password: 'null'
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: '[share-daily-node] PL-HTTP-03'
-  type: http
-  server: 151.115.54.133
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] PL-HTTP-04'
-  type: http
-  server: 151.115.54.133
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  username: 'null'
-  password: 'null'
-- name: '[share-daily-node] RO-HTTP-02'
-  type: http
-  server: 193.176.84.16
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: '[share-daily-node] RO-HTTP-10'
-  type: http
-  server: 193.176.84.30
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] RO-HTTP-114'
-  type: http
-  server: 193.176.84.25
-  port: 9002
-  udp: true
-  tls: true
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: '[share-daily-node] RO-HTTP-118'
-  type: http
-  server: 193.176.84.32
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  username: 'null'
-  password: 'null'
-- name: '[share-daily-node] RO-HTTP-12'
-  type: http
-  server: 193.176.84.20
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] RO-HTTP-130'
-  type: http
-  server: 193.176.84.40
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: '[share-daily-node] NL-HTTP-200'
-  type: http
-  server: 51.158.243.91
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  username: 'null'
-  password: 'null'
-- name: '[share-daily-node] RO-HTTP-04'
-  type: http
-  server: 193.176.84.23
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: '[share-daily-node] RO-HTTP-08'
-  type: http
-  server: 193.176.84.33
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] RO-HTTP-110'
-  type: http
-  server: 193.176.84.31
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  username: 'null'
-  password: 'null'
-- name: '[share-daily-node] RO-HTTP-133'
-  type: http
-  server: 193.176.84.23
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  username: 'null'
-  password: 'null'
-- name: '[share-daily-node] RO-HTTP-135'
-  type: http
-  server: 193.176.84.17
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  username: 'null'
-  password: 'null'
-- name: '[share-daily-node] RO-HTTP-14'
-  type: http
-  server: 193.176.84.26
-  port: 9002
-  udp: true
-  tls: true
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: '[share-daily-node] RO-HTTP-146'
-  type: http
-  server: 193.176.84.21
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: '[share-daily-node] RO-HTTP-16'
-  type: http
-  server: 193.176.84.25
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] RO-HTTP-206'
-  type: http
-  server: 193.176.84.22
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] RO-HTTP-212'
-  type: http
-  server: 193.176.84.25
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: '[share-daily-node] RO-HTTP-33'
-  type: http
-  server: 193.176.84.17
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
-- name: '[share-daily-node] RO-HTTP-43'
-  type: http
-  server: 193.176.84.18
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] RO-HTTP-80'
-  type: http
-  server: 193.176.84.16
-  port: 9002
-  udp: true
-  tls: true
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: '[share-daily-node] RO-HTTP-91'
-  type: http
-  server: 193.176.84.32
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
 - name: '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
   type: http
   server: 103.86.116.118
@@ -409,7 +32,15 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[share-daily-node] NL-HTTP-34#2'
+- name: '[share-daily-node] NL-HTTP-138'
+  type: http
+  server: 51.159.225.196
+  port: 23856
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
+- name: '[share-daily-node] NL-HTTP-34'
   type: http
   server: 185.140.209.235
   port: 443
@@ -417,7 +48,7 @@ proxies:
   tls: true
   sni: 482c8436a1f7c908b48a1757abb5dd79-ce85c45206570905.apache-iv.com
   skip-cert-verify: true
-- name: '[share-daily-node] RO-HTTP-105#2'
+- name: '[share-daily-node] RO-HTTP-105'
   type: http
   server: 193.176.84.27
   port: 9002
@@ -433,7 +64,7 @@ proxies:
   tls: true
   sni: www.bing.com
   skip-cert-verify: true
-- name: '[share-daily-node] RO-HTTP-12#2'
+- name: '[share-daily-node] RO-HTTP-12'
   type: http
   server: 193.176.84.24
   port: 9002
@@ -447,13 +78,6 @@ proxies:
   udp: true
   tls: true
   sni: www.bing.com
-  skip-cert-verify: true
-- name: '[share-daily-node] DE-HTTP-24'
-  type: http
-  server: 87.106.223.158
-  port: 443
-  udp: true
-  tls: true
   skip-cert-verify: true
 - name: '[share-daily-node] LV-HTTP-03'
   type: http
@@ -666,6 +290,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+- name: '[share-daily-node] RO-HTTP-139'
+  type: http
+  server: 193.176.84.38
+  port: 9002
+  udp: true
+  tls: true
+  sni: www.bing.com
+  skip-cert-verify: true
 - name: '[share-daily-node] RO-HTTP-148'
   type: http
   server: 193.176.84.21
@@ -741,6 +373,15 @@ proxies:
   tls: true
   sni: www.bing.com
   skip-cert-verify: true
+- name: '[share-daily-node] RO-HTTP-211'
+  type: http
+  server: 193.176.84.26
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
 - name: '[share-daily-node] RO-HTTP-213'
   type: http
   server: 193.176.84.20
@@ -779,6 +420,13 @@ proxies:
   type: http
   server: 158.173.154.4
   port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] DE-HTTP-08'
+  type: http
+  server: 213.109.163.119
+  port: 443
   udp: true
   tls: true
   skip-cert-verify: true
@@ -862,6 +510,13 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
+- name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_798982fb-zone-isp_proxy1-ip-91.108.205.148
+  password: 17rv2wmf17q7
+  tls: true
 - name: '[share-daily-node] NL-HTTP-185'
   type: http
   server: 5.2.73.112
@@ -905,6 +560,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+- name: '[share-daily-node] RO-HTTP-105#2'
+  type: http
+  server: 193.176.84.39
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
 - name: '[share-daily-node] RO-HTTP-109#2'
   type: http
   server: 193.176.84.19
@@ -954,6 +617,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+- name: '[share-daily-node] RO-HTTP-145'
+  type: http
+  server: 193.176.84.22
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
 - name: '[share-daily-node] RO-HTTP-159#2'
   type: http
   server: 193.176.84.29
@@ -1024,6 +695,22 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
+- name: '[share-daily-node] RO-HTTP-24'
+  type: http
+  server: 193.176.84.34
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
+- name: '[share-daily-node] RO-HTTP-248'
+  type: http
+  server: 193.176.84.37
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
 - name: '[share-daily-node] RO-HTTP-249'
   type: http
   server: 193.176.84.19
@@ -1069,6 +756,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[share-daily-node] RO-HTTP-57'
+  type: http
+  server: 193.176.84.26
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
 - name: '[share-daily-node] RO-HTTP-62'
   type: http
   server: 193.176.84.35
@@ -1119,6 +813,14 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[share-daily-node] JP-HTTP-01'
+  type: http
+  server: fan.587475.xyz
+  port: 443
+  udp: true
+  tls: true
+  sni: fan.587475.xyz
+  skip-cert-verify: true
 - name: '[share-daily-node] JP-HTTP-04#2'
   type: http
   server: fan.587475.xyz
@@ -1149,16 +851,90 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+- name: '[share-daily-node] NL-HTTP-119'
+  type: http
+  server: 84.17.47.147
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
 - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 08#2'
   type: http
   server: 38.28.193.188
   port: 443
   tls: true
   skip-cert-verify: true
+- name: '[share-daily-node] NL-HTTP-12'
+  type: http
+  server: 51.159.225.196
+  port: 23856
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
+- name: '[share-daily-node] NL-HTTP-141'
+  type: http
+  server: 84.17.47.146
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
+- name: '[share-daily-node] NL-HTTP-173'
+  type: http
+  server: 84.17.47.123
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] NL-HTTP-18'
+  type: http
+  server: 84.17.47.146
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] NL-HTTP-205'
+  type: http
+  server: 82.196.9.7
+  port: 443
+  udp: true
+  tls: true
+  sni: 52c40907.acsnet.co
+  skip-cert-verify: false
+  username: testuser1
+  password: e4b72b531a2d10900519
 - name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
   type: socks5
   server: 101.36.104.239
   port: 10808
+- name: '[share-daily-node] NL-HTTP-208'
+  type: http
+  server: 82.196.9.7
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: testuser1
+  password: e4b72b531a2d10900519
+- name: '[share-daily-node] NL-HTTP-34#2'
+  type: http
+  server: 84.17.47.150
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] NL-HTTP-39'
+  type: http
+  server: 51.159.225.196
+  port: 23856
+  udp: true
+  tls: true
+  sni: 51.159.225.196
+  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
 - name: '[share-daily-node] NL-HTTP-46'
   type: http
   server: 103.97.88.154
@@ -1167,6 +943,21 @@ proxies:
   tls: true
   sni: 4a8c2906c96058315dffbc2b0e7ff19b-98005bea43f9ac33.apache-iv.com
   skip-cert-verify: true
+- name: '[share-daily-node] NL-HTTP-54'
+  type: http
+  server: 51.158.243.91
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] NL-HTTP-55'
+  type: http
+  server: 51.158.243.91
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
 - name: '[share-daily-node] NL-HTTP-68'
   type: http
   server: 185.246.153.42
@@ -1174,6 +965,80 @@ proxies:
   udp: true
   tls: true
   sni: 482c8436a1f7c908b48a1757abb5dd79-3791fb4df2db250b.apache-iv.com
+  skip-cert-verify: true
+- name: '[snapdragon-systemproxy] 🏁ZZ_131_2@130'
+  server: 104.18.42.163
+  type: vmess
+  country: 🏁ZZ
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  servername: guanwang.awsno.com
+  http-opts: {}
+  h2-opts: {}
+  tls: true
+  skip-cert-verify: true
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      HOST: guanwang.awsno.com
+- name: '[share-daily-node] NL-HTTP-97'
+  type: http
+  server: 84.17.47.126
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[cbusifabcap-clashmeta] 🇩🇪DE_1|286KB/s|K001-260618'
+  password: 'null'
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[share-daily-node] PL-HTTP-03'
+  type: http
+  server: 151.115.54.133
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] PL-HTTP-04'
+  type: http
+  server: 151.115.54.133
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
+- name: '[share-daily-node] RO-HTTP-02'
+  type: http
+  server: 193.176.84.16
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
+- name: '[share-daily-node] RO-HTTP-10'
+  type: http
+  server: 193.176.84.30
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] RO-HTTP-114'
+  type: http
+  server: 193.176.84.25
+  port: 9002
+  udp: true
+  tls: true
+  sni: www.bing.com
   skip-cert-verify: true
 - name: '[share-daily-node] RO-HTTP-115'
   type: http
@@ -1190,6 +1055,30 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[share-daily-node] RO-HTTP-118'
+  type: http
+  server: 193.176.84.32
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
+- name: '[share-daily-node] RO-HTTP-12#3'
+  type: http
+  server: 193.176.84.20
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] RO-HTTP-130'
+  type: http
+  server: 193.176.84.40
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
 - name: '[cbusifabcap-clashmeta] ❓Other_13|292KB/s|R002-260618'
   port: 443
   server: 137.175.22.116
@@ -1198,10 +1087,84 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[share-daily-node] NL-HTTP-200'
+  type: http
+  server: 51.158.243.91
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
 - name: '[zhuhaiuk-free-nodes] ID - zhuhai.uk#5'
   type: http
   server: 103.86.117.202
   port: 443
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] RO-HTTP-04'
+  type: http
+  server: 193.176.84.23
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
+- name: '[share-daily-node] RO-HTTP-08'
+  type: http
+  server: 193.176.84.33
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] RO-HTTP-110'
+  type: http
+  server: 193.176.84.31
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
+- name: '[share-daily-node] RO-HTTP-133'
+  type: http
+  server: 193.176.84.23
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
+- name: '[share-daily-node] RO-HTTP-135'
+  type: http
+  server: 193.176.84.17
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
+- name: '[share-daily-node] RO-HTTP-14'
+  type: http
+  server: 193.176.84.26
+  port: 9002
+  udp: true
+  tls: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: '[share-daily-node] RO-HTTP-146'
+  type: http
+  server: 193.176.84.21
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
+- name: '[share-daily-node] RO-HTTP-16'
+  type: http
+  server: 193.176.84.25
+  port: 9002
+  udp: true
   tls: true
   skip-cert-verify: true
 - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 05#3'
@@ -1219,6 +1182,13 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
+- name: '[share-daily-node] RO-HTTP-206'
+  type: http
+  server: 193.176.84.22
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
 - name: '[share-daily-node] RO-HTTP-211#2'
   type: http
   server: 193.176.84.39
@@ -1229,6 +1199,14 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
+- name: '[share-daily-node] RO-HTTP-212'
+  type: http
+  server: 193.176.84.25
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
 - name: '[share-daily-node] RO-HTTP-22'
   type: http
   server: 193.176.84.33
@@ -1239,6 +1217,43 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
+- name: '[share-daily-node] RO-HTTP-33'
+  type: http
+  server: 193.176.84.17
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
+- name: '[share-daily-node] RO-HTTP-43'
+  type: http
+  server: 193.176.84.18
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] RO-HTTP-80'
+  type: http
+  server: 193.176.84.16
+  port: 9002
+  udp: true
+  tls: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: '[share-daily-node] RO-HTTP-91'
+  type: http
+  server: 193.176.84.32
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] DE-HTTP-05'
+  type: http
+  server: 158.173.154.3
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
 - name: '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   password: 'null'
   port: 443
@@ -1412,12 +1427,6 @@ proxies:
   password: None
   port: 443
   server: 185.221.132.242
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: '[ermaozi-subscribe] 🇩🇪DE_11|2.5MB/s'
-  port: 9002
-  server: 158.173.154.3
   skip-cert-verify: true
   tls: true
   type: http
@@ -2723,13 +2732,6 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: '[share-daily-node] DE-HTTP-05'
-  type: http
-  server: 149.36.50.1
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
 - name: '[share-daily-node] US-HTTP-128'
   type: http
   server: 149.102.227.77
@@ -3172,62 +3174,16 @@ proxy-groups:
   type: select
   proxies:
   - DIRECT
-  - '[share-daily-node] RO-HTTP-139'
-  - '[share-daily-node] RO-HTTP-211'
-  - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
-  - '[share-daily-node] RO-HTTP-105'
-  - '[share-daily-node] RO-HTTP-145'
-  - '[share-daily-node] RO-HTTP-24'
-  - '[share-daily-node] RO-HTTP-248'
-  - '[share-daily-node] RO-HTTP-57'
-  - '[share-daily-node] JP-HTTP-01'
-  - '[share-daily-node] NL-HTTP-119'
-  - '[share-daily-node] NL-HTTP-12'
-  - '[share-daily-node] NL-HTTP-141'
-  - '[share-daily-node] NL-HTTP-173'
-  - '[share-daily-node] NL-HTTP-18'
-  - '[share-daily-node] NL-HTTP-205'
-  - '[share-daily-node] NL-HTTP-208'
-  - '[share-daily-node] NL-HTTP-34'
-  - '[share-daily-node] NL-HTTP-39'
-  - '[share-daily-node] NL-HTTP-54'
-  - '[share-daily-node] NL-HTTP-55'
-  - '[snapdragon-systemproxy] 🏁ZZ_131_2@130'
-  - '[share-daily-node] NL-HTTP-97'
-  - '[cbusifabcap-clashmeta] 🇩🇪DE_1|286KB/s|K001-260618'
-  - '[share-daily-node] PL-HTTP-03'
-  - '[share-daily-node] PL-HTTP-04'
-  - '[share-daily-node] RO-HTTP-02'
-  - '[share-daily-node] RO-HTTP-10'
-  - '[share-daily-node] RO-HTTP-114'
-  - '[share-daily-node] RO-HTTP-118'
-  - '[share-daily-node] RO-HTTP-12'
-  - '[share-daily-node] RO-HTTP-130'
-  - '[share-daily-node] NL-HTTP-200'
-  - '[share-daily-node] RO-HTTP-04'
-  - '[share-daily-node] RO-HTTP-08'
-  - '[share-daily-node] RO-HTTP-110'
-  - '[share-daily-node] RO-HTTP-133'
-  - '[share-daily-node] RO-HTTP-135'
-  - '[share-daily-node] RO-HTTP-14'
-  - '[share-daily-node] RO-HTTP-146'
-  - '[share-daily-node] RO-HTTP-16'
-  - '[share-daily-node] RO-HTTP-206'
-  - '[share-daily-node] RO-HTTP-212'
-  - '[share-daily-node] RO-HTTP-33'
-  - '[share-daily-node] RO-HTTP-43'
-  - '[share-daily-node] RO-HTTP-80'
-  - '[share-daily-node] RO-HTTP-91'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
   - '[ermaozi-subscribe] 🇩🇪DE_4|1.6MB/s'
   - '[share-daily-node] NL-HTTP-02'
   - '[cbusifabcap-clashmeta] ❓Other_15|215KB/s|R002-260618'
-  - '[share-daily-node] NL-HTTP-34#2'
-  - '[share-daily-node] RO-HTTP-105#2'
+  - '[share-daily-node] NL-HTTP-138'
+  - '[share-daily-node] NL-HTTP-34'
+  - '[share-daily-node] RO-HTTP-105'
   - '[share-daily-node] RO-HTTP-112'
-  - '[share-daily-node] RO-HTTP-12#2'
+  - '[share-daily-node] RO-HTTP-12'
   - '[share-daily-node] RO-HTTP-138'
-  - '[share-daily-node] DE-HTTP-24'
   - '[share-daily-node] LV-HTTP-03'
   - '[cbusifabcap-clashmeta] ❓Other_1|146KB/s|R002-260618'
   - '[share-daily-node] NL-HTTP-02#2'
@@ -3255,6 +3211,7 @@ proxy-groups:
   - '[share-daily-node] RO-HTTP-123#2'
   - '[share-daily-node] RO-HTTP-131'
   - '[share-daily-node] RO-HTTP-137'
+  - '[share-daily-node] RO-HTTP-139'
   - '[share-daily-node] RO-HTTP-148'
   - '[share-daily-node] RO-HTTP-159'
   - '[share-daily-node] RO-HTTP-174'
@@ -3264,11 +3221,13 @@ proxy-groups:
   - '[share-daily-node] RO-HTTP-188'
   - '[share-daily-node] RO-HTTP-19'
   - '[share-daily-node] RO-HTTP-202'
+  - '[share-daily-node] RO-HTTP-211'
   - '[share-daily-node] RO-HTTP-213'
   - '[share-daily-node] RO-HTTP-216'
   - '[share-daily-node] RO-HTTP-227'
   - '[share-daily-node] RO-HTTP-234'
   - '[share-daily-node] DE-HTTP-02'
+  - '[share-daily-node] DE-HTTP-08'
   - '[share-daily-node] DE-HTTP-28'
   - '[ermaozi-subscribe] US_speednode_0027'
   - '[share-daily-node] DE-HTTP-33'
@@ -3279,18 +3238,21 @@ proxy-groups:
   - '[share-daily-node] IL-HTTP-01'
   - '[share-daily-node] JP-HTTP-04'
   - '[share-daily-node] NL-HTTP-01'
+  - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
   - '[share-daily-node] NL-HTTP-185'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 05'
   - '[share-daily-node] NL-HTTP-188'
   - '[share-daily-node] NL-HTTP-201'
   - '[share-daily-node] NL-HTTP-48'
   - '[share-daily-node] RO-HTTP-07'
+  - '[share-daily-node] RO-HTTP-105#2'
   - '[share-daily-node] RO-HTTP-109#2'
   - '[share-daily-node] RO-HTTP-11'
   - '[share-daily-node] RO-HTTP-112#2'
   - '[share-daily-node] RO-HTTP-120'
   - '[share-daily-node] RO-HTTP-124'
   - '[share-daily-node] RO-HTTP-138#2'
+  - '[share-daily-node] RO-HTTP-145'
   - '[share-daily-node] RO-HTTP-159#2'
   - '[share-daily-node] RO-HTTP-19#2'
   - '[share-daily-node] RO-HTTP-20'
@@ -3300,12 +3262,15 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] 🇷🇴RO_2|186KB/s'
   - '[share-daily-node] RO-HTTP-226'
   - '[share-daily-node] RO-HTTP-228'
+  - '[share-daily-node] RO-HTTP-24'
+  - '[share-daily-node] RO-HTTP-248'
   - '[share-daily-node] RO-HTTP-249'
   - '[share-daily-node] RO-HTTP-28'
   - '[share-daily-node] RO-HTTP-29'
   - '[share-daily-node] RO-HTTP-37'
   - '[share-daily-node] RO-HTTP-55'
   - '[cbusifabcap-clashmeta] 🇺🇸US_7|170KB/s|R002-260618'
+  - '[share-daily-node] RO-HTTP-57'
   - '[share-daily-node] RO-HTTP-62'
   - '[share-daily-node] CZ-HTTP-04'
   - '[share-daily-node] DE-HTTP-23'
@@ -3313,22 +3278,61 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk#4'
   - '[share-daily-node] FR-HTTP-10'
   - '[ermaozi-subscribe] NL_speednode_0017'
+  - '[share-daily-node] JP-HTTP-01'
   - '[share-daily-node] JP-HTTP-04#2'
   - '[share-daily-node] LT-HTTP-01'
   - '[share-daily-node] LV-HTTP-01'
   - '[share-daily-node] NL-HTTP-11'
+  - '[share-daily-node] NL-HTTP-119'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 08#2'
+  - '[share-daily-node] NL-HTTP-12'
+  - '[share-daily-node] NL-HTTP-141'
+  - '[share-daily-node] NL-HTTP-173'
+  - '[share-daily-node] NL-HTTP-18'
+  - '[share-daily-node] NL-HTTP-205'
   - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
+  - '[share-daily-node] NL-HTTP-208'
+  - '[share-daily-node] NL-HTTP-34#2'
+  - '[share-daily-node] NL-HTTP-39'
   - '[share-daily-node] NL-HTTP-46'
+  - '[share-daily-node] NL-HTTP-54'
+  - '[share-daily-node] NL-HTTP-55'
   - '[share-daily-node] NL-HTTP-68'
+  - '[snapdragon-systemproxy] 🏁ZZ_131_2@130'
+  - '[share-daily-node] NL-HTTP-97'
+  - '[cbusifabcap-clashmeta] 🇩🇪DE_1|286KB/s|K001-260618'
+  - '[share-daily-node] PL-HTTP-03'
+  - '[share-daily-node] PL-HTTP-04'
+  - '[share-daily-node] RO-HTTP-02'
+  - '[share-daily-node] RO-HTTP-10'
+  - '[share-daily-node] RO-HTTP-114'
   - '[share-daily-node] RO-HTTP-115'
   - '[cbusifabcap-clashmeta] 🇫🇷FR_7|166KB/s|R002-260618'
+  - '[share-daily-node] RO-HTTP-118'
+  - '[share-daily-node] RO-HTTP-12#3'
+  - '[share-daily-node] RO-HTTP-130'
   - '[cbusifabcap-clashmeta] ❓Other_13|292KB/s|R002-260618'
+  - '[share-daily-node] NL-HTTP-200'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk#5'
+  - '[share-daily-node] RO-HTTP-04'
+  - '[share-daily-node] RO-HTTP-08'
+  - '[share-daily-node] RO-HTTP-110'
+  - '[share-daily-node] RO-HTTP-133'
+  - '[share-daily-node] RO-HTTP-135'
+  - '[share-daily-node] RO-HTTP-14'
+  - '[share-daily-node] RO-HTTP-146'
+  - '[share-daily-node] RO-HTTP-16'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 05#3'
   - '[share-daily-node] RO-HTTP-182'
+  - '[share-daily-node] RO-HTTP-206'
   - '[share-daily-node] RO-HTTP-211#2'
+  - '[share-daily-node] RO-HTTP-212'
   - '[share-daily-node] RO-HTTP-22'
+  - '[share-daily-node] RO-HTTP-33'
+  - '[share-daily-node] RO-HTTP-43'
+  - '[share-daily-node] RO-HTTP-80'
+  - '[share-daily-node] RO-HTTP-91'
+  - '[share-daily-node] DE-HTTP-05'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 12'
   - '[ermaozi-subscribe] 🇩🇰DK_1|1.2MB/s'
@@ -3351,7 +3355,6 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 04'
   - '[share-daily-node] US-HTTP-23'
   - '[ermaozi-subscribe] 🇱🇺LU_1|2.5MB/s'
-  - '[ermaozi-subscribe] 🇩🇪DE_11|2.5MB/s'
   - '[cbusifabcap-clashmeta] ❓Other_67|224KB/s|P002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 08'
   - '[cbusifabcap-clashmeta] ❓Other_46|508KB/s|R002-260618'
@@ -3517,7 +3520,6 @@ proxy-groups:
   - '[share-daily-node] NL-HTTP-202'
   - '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
   - '[cbusifabcap-clashmeta] ❓Other_24|226KB/s|P002-260618'
-  - '[share-daily-node] DE-HTTP-05'
   - '[share-daily-node] US-HTTP-128'
   - '[share-daily-node] SG-HTTP-45'
   - '[share-daily-node] RO-HTTP-171'
@@ -3575,62 +3577,16 @@ proxy-groups:
 - name: AUTO
   type: url-test
   proxies: &id001
-  - '[share-daily-node] RO-HTTP-139'
-  - '[share-daily-node] RO-HTTP-211'
-  - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
-  - '[share-daily-node] RO-HTTP-105'
-  - '[share-daily-node] RO-HTTP-145'
-  - '[share-daily-node] RO-HTTP-24'
-  - '[share-daily-node] RO-HTTP-248'
-  - '[share-daily-node] RO-HTTP-57'
-  - '[share-daily-node] JP-HTTP-01'
-  - '[share-daily-node] NL-HTTP-119'
-  - '[share-daily-node] NL-HTTP-12'
-  - '[share-daily-node] NL-HTTP-141'
-  - '[share-daily-node] NL-HTTP-173'
-  - '[share-daily-node] NL-HTTP-18'
-  - '[share-daily-node] NL-HTTP-205'
-  - '[share-daily-node] NL-HTTP-208'
-  - '[share-daily-node] NL-HTTP-34'
-  - '[share-daily-node] NL-HTTP-39'
-  - '[share-daily-node] NL-HTTP-54'
-  - '[share-daily-node] NL-HTTP-55'
-  - '[snapdragon-systemproxy] 🏁ZZ_131_2@130'
-  - '[share-daily-node] NL-HTTP-97'
-  - '[cbusifabcap-clashmeta] 🇩🇪DE_1|286KB/s|K001-260618'
-  - '[share-daily-node] PL-HTTP-03'
-  - '[share-daily-node] PL-HTTP-04'
-  - '[share-daily-node] RO-HTTP-02'
-  - '[share-daily-node] RO-HTTP-10'
-  - '[share-daily-node] RO-HTTP-114'
-  - '[share-daily-node] RO-HTTP-118'
-  - '[share-daily-node] RO-HTTP-12'
-  - '[share-daily-node] RO-HTTP-130'
-  - '[share-daily-node] NL-HTTP-200'
-  - '[share-daily-node] RO-HTTP-04'
-  - '[share-daily-node] RO-HTTP-08'
-  - '[share-daily-node] RO-HTTP-110'
-  - '[share-daily-node] RO-HTTP-133'
-  - '[share-daily-node] RO-HTTP-135'
-  - '[share-daily-node] RO-HTTP-14'
-  - '[share-daily-node] RO-HTTP-146'
-  - '[share-daily-node] RO-HTTP-16'
-  - '[share-daily-node] RO-HTTP-206'
-  - '[share-daily-node] RO-HTTP-212'
-  - '[share-daily-node] RO-HTTP-33'
-  - '[share-daily-node] RO-HTTP-43'
-  - '[share-daily-node] RO-HTTP-80'
-  - '[share-daily-node] RO-HTTP-91'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
   - '[ermaozi-subscribe] 🇩🇪DE_4|1.6MB/s'
   - '[share-daily-node] NL-HTTP-02'
   - '[cbusifabcap-clashmeta] ❓Other_15|215KB/s|R002-260618'
-  - '[share-daily-node] NL-HTTP-34#2'
-  - '[share-daily-node] RO-HTTP-105#2'
+  - '[share-daily-node] NL-HTTP-138'
+  - '[share-daily-node] NL-HTTP-34'
+  - '[share-daily-node] RO-HTTP-105'
   - '[share-daily-node] RO-HTTP-112'
-  - '[share-daily-node] RO-HTTP-12#2'
+  - '[share-daily-node] RO-HTTP-12'
   - '[share-daily-node] RO-HTTP-138'
-  - '[share-daily-node] DE-HTTP-24'
   - '[share-daily-node] LV-HTTP-03'
   - '[cbusifabcap-clashmeta] ❓Other_1|146KB/s|R002-260618'
   - '[share-daily-node] NL-HTTP-02#2'
@@ -3658,6 +3614,7 @@ proxy-groups:
   - '[share-daily-node] RO-HTTP-123#2'
   - '[share-daily-node] RO-HTTP-131'
   - '[share-daily-node] RO-HTTP-137'
+  - '[share-daily-node] RO-HTTP-139'
   - '[share-daily-node] RO-HTTP-148'
   - '[share-daily-node] RO-HTTP-159'
   - '[share-daily-node] RO-HTTP-174'
@@ -3667,11 +3624,13 @@ proxy-groups:
   - '[share-daily-node] RO-HTTP-188'
   - '[share-daily-node] RO-HTTP-19'
   - '[share-daily-node] RO-HTTP-202'
+  - '[share-daily-node] RO-HTTP-211'
   - '[share-daily-node] RO-HTTP-213'
   - '[share-daily-node] RO-HTTP-216'
   - '[share-daily-node] RO-HTTP-227'
   - '[share-daily-node] RO-HTTP-234'
   - '[share-daily-node] DE-HTTP-02'
+  - '[share-daily-node] DE-HTTP-08'
   - '[share-daily-node] DE-HTTP-28'
   - '[ermaozi-subscribe] US_speednode_0027'
   - '[share-daily-node] DE-HTTP-33'
@@ -3682,18 +3641,21 @@ proxy-groups:
   - '[share-daily-node] IL-HTTP-01'
   - '[share-daily-node] JP-HTTP-04'
   - '[share-daily-node] NL-HTTP-01'
+  - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
   - '[share-daily-node] NL-HTTP-185'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 05'
   - '[share-daily-node] NL-HTTP-188'
   - '[share-daily-node] NL-HTTP-201'
   - '[share-daily-node] NL-HTTP-48'
   - '[share-daily-node] RO-HTTP-07'
+  - '[share-daily-node] RO-HTTP-105#2'
   - '[share-daily-node] RO-HTTP-109#2'
   - '[share-daily-node] RO-HTTP-11'
   - '[share-daily-node] RO-HTTP-112#2'
   - '[share-daily-node] RO-HTTP-120'
   - '[share-daily-node] RO-HTTP-124'
   - '[share-daily-node] RO-HTTP-138#2'
+  - '[share-daily-node] RO-HTTP-145'
   - '[share-daily-node] RO-HTTP-159#2'
   - '[share-daily-node] RO-HTTP-19#2'
   - '[share-daily-node] RO-HTTP-20'
@@ -3703,12 +3665,15 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] 🇷🇴RO_2|186KB/s'
   - '[share-daily-node] RO-HTTP-226'
   - '[share-daily-node] RO-HTTP-228'
+  - '[share-daily-node] RO-HTTP-24'
+  - '[share-daily-node] RO-HTTP-248'
   - '[share-daily-node] RO-HTTP-249'
   - '[share-daily-node] RO-HTTP-28'
   - '[share-daily-node] RO-HTTP-29'
   - '[share-daily-node] RO-HTTP-37'
   - '[share-daily-node] RO-HTTP-55'
   - '[cbusifabcap-clashmeta] 🇺🇸US_7|170KB/s|R002-260618'
+  - '[share-daily-node] RO-HTTP-57'
   - '[share-daily-node] RO-HTTP-62'
   - '[share-daily-node] CZ-HTTP-04'
   - '[share-daily-node] DE-HTTP-23'
@@ -3716,22 +3681,61 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk#4'
   - '[share-daily-node] FR-HTTP-10'
   - '[ermaozi-subscribe] NL_speednode_0017'
+  - '[share-daily-node] JP-HTTP-01'
   - '[share-daily-node] JP-HTTP-04#2'
   - '[share-daily-node] LT-HTTP-01'
   - '[share-daily-node] LV-HTTP-01'
   - '[share-daily-node] NL-HTTP-11'
+  - '[share-daily-node] NL-HTTP-119'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 08#2'
+  - '[share-daily-node] NL-HTTP-12'
+  - '[share-daily-node] NL-HTTP-141'
+  - '[share-daily-node] NL-HTTP-173'
+  - '[share-daily-node] NL-HTTP-18'
+  - '[share-daily-node] NL-HTTP-205'
   - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
+  - '[share-daily-node] NL-HTTP-208'
+  - '[share-daily-node] NL-HTTP-34#2'
+  - '[share-daily-node] NL-HTTP-39'
   - '[share-daily-node] NL-HTTP-46'
+  - '[share-daily-node] NL-HTTP-54'
+  - '[share-daily-node] NL-HTTP-55'
   - '[share-daily-node] NL-HTTP-68'
+  - '[snapdragon-systemproxy] 🏁ZZ_131_2@130'
+  - '[share-daily-node] NL-HTTP-97'
+  - '[cbusifabcap-clashmeta] 🇩🇪DE_1|286KB/s|K001-260618'
+  - '[share-daily-node] PL-HTTP-03'
+  - '[share-daily-node] PL-HTTP-04'
+  - '[share-daily-node] RO-HTTP-02'
+  - '[share-daily-node] RO-HTTP-10'
+  - '[share-daily-node] RO-HTTP-114'
   - '[share-daily-node] RO-HTTP-115'
   - '[cbusifabcap-clashmeta] 🇫🇷FR_7|166KB/s|R002-260618'
+  - '[share-daily-node] RO-HTTP-118'
+  - '[share-daily-node] RO-HTTP-12#3'
+  - '[share-daily-node] RO-HTTP-130'
   - '[cbusifabcap-clashmeta] ❓Other_13|292KB/s|R002-260618'
+  - '[share-daily-node] NL-HTTP-200'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk#5'
+  - '[share-daily-node] RO-HTTP-04'
+  - '[share-daily-node] RO-HTTP-08'
+  - '[share-daily-node] RO-HTTP-110'
+  - '[share-daily-node] RO-HTTP-133'
+  - '[share-daily-node] RO-HTTP-135'
+  - '[share-daily-node] RO-HTTP-14'
+  - '[share-daily-node] RO-HTTP-146'
+  - '[share-daily-node] RO-HTTP-16'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 05#3'
   - '[share-daily-node] RO-HTTP-182'
+  - '[share-daily-node] RO-HTTP-206'
   - '[share-daily-node] RO-HTTP-211#2'
+  - '[share-daily-node] RO-HTTP-212'
   - '[share-daily-node] RO-HTTP-22'
+  - '[share-daily-node] RO-HTTP-33'
+  - '[share-daily-node] RO-HTTP-43'
+  - '[share-daily-node] RO-HTTP-80'
+  - '[share-daily-node] RO-HTTP-91'
+  - '[share-daily-node] DE-HTTP-05'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 12'
   - '[ermaozi-subscribe] 🇩🇰DK_1|1.2MB/s'
@@ -3754,7 +3758,6 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 04'
   - '[share-daily-node] US-HTTP-23'
   - '[ermaozi-subscribe] 🇱🇺LU_1|2.5MB/s'
-  - '[ermaozi-subscribe] 🇩🇪DE_11|2.5MB/s'
   - '[cbusifabcap-clashmeta] ❓Other_67|224KB/s|P002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 08'
   - '[cbusifabcap-clashmeta] ❓Other_46|508KB/s|R002-260618'
@@ -3920,7 +3923,6 @@ proxy-groups:
   - '[share-daily-node] NL-HTTP-202'
   - '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
   - '[cbusifabcap-clashmeta] ❓Other_24|226KB/s|P002-260618'
-  - '[share-daily-node] DE-HTTP-05'
   - '[share-daily-node] US-HTTP-128'
   - '[share-daily-node] SG-HTTP-45'
   - '[share-daily-node] RO-HTTP-171'
