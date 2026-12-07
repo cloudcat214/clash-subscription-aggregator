@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T12:58:33Z",
+  "generated_at": "2026-12-07T15:35:08Z",
   "status": "failed",
   "active_probe": true,
   "published": 0,
@@ -153,17 +153,18 @@
       "id": "free-v2ray-verified-clash",
       "kind": "public",
       "status": "ok",
-      "parsed": 934,
-      "accepted": 754,
+      "parsed": 913,
+      "accepted": 707,
       "drops": {
-        "duplicate": 180
+        "invalid_uuid": 1,
+        "duplicate": 205
       },
       "source_repo": "https://github.com/0xRadikal/Free-v2ray-Configs",
       "license": "MIT",
       "evidence": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/LICENSE",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "3dea2b41018d46d053121ca6cf8628f5afdb7a4b0e0efd054628b716dbcde01f"
+      "sha256": "6d3cbe360c3f6f3833c93e9d6b1d27b2887655f38577e179c764e6c99919e84b"
     },
     {
       "id": "p-configs-vless",
@@ -171,7 +172,7 @@
       "status": "error",
       "parsed": 0,
       "accepted": 0,
-      "error": "SourceError",
+      "error": "SourceError: http_404",
       "source_repo": "https://github.com/VovaplusEXP/p-configs",
       "license": "GPL-3.0",
       "evidence": "https://raw.githubusercontent.com/VovaplusEXP/p-configs/main/LICENSE",
@@ -184,7 +185,7 @@
       "status": "error",
       "parsed": 0,
       "accepted": 0,
-      "error": "SourceError",
+      "error": "SourceError: http_404",
       "source_repo": "https://github.com/VovaplusEXP/p-configs",
       "license": "GPL-3.0",
       "evidence": "https://raw.githubusercontent.com/VovaplusEXP/p-configs/main/LICENSE",
@@ -195,16 +196,16 @@
       "id": "pawdroid-free-servers",
       "kind": "public",
       "status": "ok",
-      "parsed": 11,
+      "parsed": 12,
       "accepted": 10,
       "drops": {
-        "duplicate": 1
+        "duplicate": 2
       },
       "source_repo": "https://github.com/Pawdroid/Free-servers",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "fa90700782e7687519ae1fac37a0af9d58503ad6a30dc9a51bab256fd07e15fa"
+      "sha256": "fced7664f22deb9cd0a58f4ce40fd6eaad833cd8cf3712de39ed31f7aa7e97b3"
     },
     {
       "id": "anaer-sub",
@@ -298,23 +299,23 @@
       "id": "au1rxx-free-vpn-subscriptions",
       "kind": "public",
       "status": "ok",
-      "parsed": 1770,
-      "accepted": 910,
+      "parsed": 1768,
+      "accepted": 938,
       "drops": {
-        "duplicate": 860
+        "duplicate": 830
       },
       "source_repo": "https://github.com/Au1rxx/free-vpn-subscriptions",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "9bf4579b285940625ce65f14ce238ecfff3d65d00c75afa49dea7f0bcb506caa"
+      "sha256": "4bca7219f2ffd4dd66046184765e0e8e6aa846cc3e6f7f20c0c96f8fa6e4f7b9"
     },
     {
       "id": "chengaopan-merged",
       "kind": "public",
       "status": "ok",
-      "parsed": 98,
-      "accepted": 88,
+      "parsed": 96,
+      "accepted": 86,
       "drops": {
         "private_server": 10
       },
@@ -322,24 +323,25 @@
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "6cfe9308d8d20aed3f4006ebfbf1f933dce1453571594f149e3ef6edb86b3905"
+      "sha256": "c8390d728679249b7b574c983af4a7ba94281c361649bed69da783d83dc9f4da"
     },
     {
       "id": "chengaopan-base64",
       "kind": "public",
       "status": "ok",
-      "parsed": 374,
-      "accepted": 374,
+      "parsed": 294,
+      "accepted": 293,
       "drops": {
         "vmess URI payload is not valid JSON": 10,
         "invalid_port": 2,
-        "unsupported_scheme": 4
+        "unsupported_scheme": 11,
+        "duplicate": 1
       },
       "source_repo": "https://github.com/chengaopan/AutoMergePublicNodes",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "0e871a5bc4b4ae26de7816dc4f220fcb613c2ff0f64541e0f0cabd438cfa4f48"
+      "sha256": "847f844fa14c1f6072ef00a734869ab2fc350b9f446d4a354b96723001c66d46"
     },
     {
       "id": "free18-clash",
@@ -543,17 +545,17 @@
       "id": "share-daily-node",
       "kind": "public",
       "status": "ok",
-      "parsed": 1168,
-      "accepted": 487,
+      "parsed": 962,
+      "accepted": 401,
       "drops": {
-        "unsupported proxy type": 27,
-        "duplicate": 654
+        "unsupported proxy type": 19,
+        "duplicate": 542
       },
       "source_repo": "https://github.com/share-daily/node",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "3a91bdc9ca14341ac159abd341d3edc063e28209b652bb70497178c18d0559f8"
+      "sha256": "0500eecaecdcd4edb5ded38528e9ea44a4995f72f62ea471be388518abe683e0"
     },
     {
       "id": "mfuu-freeproxies",
@@ -662,7 +664,7 @@
       "status": "error",
       "parsed": 0,
       "accepted": 0,
-      "error": "SourceError",
+      "error": "SourceError: http_404",
       "source_repo": "https://github.com/Epodonios/v2ray-configs",
       "license": "unknown",
       "publicly_offered": true,
@@ -690,7 +692,7 @@
       "status": "error",
       "parsed": 0,
       "accepted": 0,
-      "error": "SourceError",
+      "error": "SourceError: source_payload_too_large",
       "source_repo": "https://github.com/Leon406/SubCrawler",
       "license": "unknown",
       "publicly_offered": true,
@@ -835,31 +837,31 @@
     "fast_latency_ms": 800.0,
     "latency_score_cap_ms": 5000.0,
     "error_categories": {
-      "http_error": 1084
+      "http_error": 951
     },
-    "pool_size_before": 656,
-    "pool_size": 825,
+    "pool_size_before": 825,
+    "pool_size": 914,
     "probe_queue": "verified_pool_first",
-    "pool_probe_candidates": 656,
-    "pool_retested": 656,
-    "new_candidates_tested": 783,
-    "pool_added": 162,
-    "pool_evicted": 52,
-    "pool_recovered": 59,
-    "retained_count": 766,
+    "pool_probe_candidates": 825,
+    "pool_retested": 825,
+    "new_candidates_tested": 614,
+    "pool_added": 102,
+    "pool_evicted": 63,
+    "pool_recovered": 50,
+    "retained_count": 864,
     "shrink_guard_ratio": 0.2,
     "failed_pool_size_before": 5000,
     "failed_pool_due": 360,
-    "failed_pool_retested": 301,
-    "failed_pool_promoted": 59,
-    "failed_pool_added": 674,
-    "failed_pool_evicted_active": 52,
-    "failed_pool_pruned": 614,
+    "failed_pool_retested": 310,
+    "failed_pool_promoted": 50,
+    "failed_pool_added": 576,
+    "failed_pool_evicted_active": 63,
+    "failed_pool_pruned": 525,
     "failed_pool_size": 5000,
     "stage1_tested": 1799,
-    "stage1_passed": 828,
-    "stage2_tested": 828,
-    "stage2_stable": 781,
+    "stage1_passed": 942,
+    "stage2_tested": 942,
+    "stage2_stable": 894,
     "interface_mode": "auto",
     "direct_control": {
       "status": "passed",
@@ -868,19 +870,19 @@
     }
   },
   "node_quality": {
-    "candidates": 17186,
+    "candidates": 17001,
     "tested": 1799,
-    "verified": 715,
-    "fast": 797,
-    "stable": 715,
-    "failed": 1084,
-    "not_tested": 15387,
-    "not_tested_budget": 15387,
-    "failed_probe": 998,
-    "below_quality_threshold": 86,
-    "dropped": 1085,
+    "verified": 848,
+    "fast": 913,
+    "stable": 848,
+    "failed": 951,
+    "not_tested": 15202,
+    "not_tested_budget": 15202,
+    "failed_probe": 883,
+    "below_quality_threshold": 68,
+    "dropped": 952,
     "published": 800,
-    "success_rate": 0.42560681860292754
+    "success_rate": 0.4924958310172318
   },
   "core_validation": {
     "status": "failed",
@@ -898,7 +900,7 @@
           "node_key": "18eb3ebf9c20857d",
           "protocol": "vless",
           "error_category": "core_validation_error",
-          "detail": "client_rejected_config exit=1: time=\"2026-12-07T12:59:22.768364776Z\" level=info msg=\"Start initial configuration in progress\" time=\"2026-12-07T12:59:22.768505615Z\" level=error msg=\"proxy 0: unsupported xtls flow type: xtls-rprx-origin\" configuration file /tmp/aggregator-node-check-vwawcien/config.ya"
+          "detail": "client_rejected_config exit=1: time=\"2026-12-07T15:35:50.746098077Z\" level=info msg=\"Start initial configuration in progress\" time=\"2026-12-07T15:35:50.746205880Z\" level=error msg=\"proxy 0: unsupported xtls flow type: xtls-rprx-origin\" configuration file /tmp/aggregator-node-check-okti_i90/config.ya"
         }
       ],
       "failed_pool": {
@@ -909,5 +911,5 @@
       }
     }
   },
-  "failure_reason": "CoreValidationError"
+  "failure_reason": "CoreValidationError: artifact_validation_failed: client_rejected_config exit=1: time=\"2026-12-07T15:43:33.698725721Z\" level=info msg=\"Start initial configuration in progress\" time=\"2026-12-07T15:43:33.715881771Z\" level=error msg=\"proxy [share-daily-node] NL-HTTP-34 is the duplicate name\" configuration file /home/runner/"
 }
