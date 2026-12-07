@@ -314,7 +314,17 @@ def load_source(
 
 
 def _safe_error(exc: Exception) -> str:
-    return type(exc).__name__
+    """保留可诊断的原因，但只取类名 + 脱敏后的短消息。
+
+    只返回类名会丢掉「哪个节点、哪个字段」这种唯一线索；只返回消息又可能
+    带出节点凭据。折中：类名 + 限长消息，敏感值在 validators 侧已经脱敏。
+    """
+    name = type(exc).__name__
+    message = str(exc).strip()
+    if not message:
+        return name
+    bounded = message[:300]
+    return f"{name}: {bounded}"
 
 
 def _settings(config: dict[str, Any]) -> dict[str, Any]:
@@ -933,7 +943,17 @@ def _publish_transaction(
         for relative, content in artifacts.items():
             _write_text(staging / relative, content)
         if validator is not None:
-            validation = validator(staging)
+            try:
+                validation = validator(staging)
+            except CoreValidationError as exc:
+                # 逐节点校验已经把坏节点剔掉了，但最终产物仍是「整份文件一次校验」。
+                # 只要还有任何引擎兼容性差异（Runner 的 mihomo 版本可能比本地旧），
+                # 整轮就会被判失败并放弃发布。这里把可定位的失败原因带出去，
+                # 而不是只抛一个类名。
+                raise CoreValidationError(
+                    f"artifact_validation_failed: {exc}",
+                    category="core_validation_error",
+                ) from exc
         if validation is not None or node_validation is not None:
             core_validation: dict[str, object]
             if isinstance(validation, dict):
