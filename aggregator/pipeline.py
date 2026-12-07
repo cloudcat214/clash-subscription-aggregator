@@ -313,6 +313,38 @@ def load_source(
     raise SourceError("source has no url, path, or env")
 
 
+def _rename_duplicate_proxies(
+    proxies: list[dict[str, object]],
+) -> tuple[list[dict[str, object]], int]:
+    """给重名节点加序号后缀，保证最终配置里 proxy 名字唯一。
+
+    重名只在「所有节点合并成一份配置」时暴露：mihomo 会直接报
+    ``proxy <name> is the duplicate name`` 并以非零退出，导致整轮发布被放弃。
+    这里保留全部节点（不丢数据），只把第 2 个及以后的名字改成 ``name#2``。
+    """
+    seen: dict[str, int] = {}
+    renamed = 0
+    out: list[dict[str, object]] = []
+    for proxy in proxies:
+        name = str(proxy.get("name") or "")
+        if name not in seen:
+            seen[name] = 1
+            out.append(proxy)
+            continue
+        counter = seen[name] + 1
+        candidate = f"{name}#{counter}"
+        while candidate in seen:
+            counter += 1
+            candidate = f"{name}#{counter}"
+        seen[name] = counter
+        seen[candidate] = 1
+        updated = dict(proxy)
+        updated["name"] = candidate
+        out.append(updated)
+        renamed += 1
+    return out, renamed
+
+
 def _safe_error(exc: Exception) -> str:
     """保留可诊断的原因，但只取类名 + 脱敏后的短消息。
 
@@ -2066,6 +2098,12 @@ def run_pipeline(
     base_url = (
         str(publish.get("base_url")) if publish and publish.get("base_url") else None
     )
+    # mihomo 会把「同一份配置里出现重名 proxy」直接判为非法并退出，
+    # 而逐节点校验时每个节点单独成文件、永远发现不了重名。
+    # 发布前给重名节点加序号后缀，保留节点而不是丢弃。
+    proxies, renamed_duplicates = _rename_duplicate_proxies(proxies)
+    if renamed_duplicates:
+        node_quality["renamed_duplicates"] = renamed_duplicates
     output_metadata: dict[str, object] = {}
     artifacts = render_artifacts(proxies, base_url=base_url, metadata=output_metadata)
     sing_box_stats: dict[str, object] = {
