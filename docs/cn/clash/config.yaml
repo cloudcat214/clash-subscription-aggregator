@@ -3,6 +3,13 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+- name: '[share-daily-node] DE-HTTP-05'
+  type: http
+  server: 158.173.154.3
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
 - name: '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
   type: http
   server: 103.86.116.118
@@ -1243,13 +1250,6 @@ proxies:
 - name: '[share-daily-node] RO-HTTP-91'
   type: http
   server: 193.176.84.32
-  port: 9002
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] DE-HTTP-05'
-  type: http
-  server: 158.173.154.3
   port: 9002
   udp: true
   tls: true
@@ -3174,6 +3174,7 @@ proxy-groups:
   type: select
   proxies:
   - DIRECT
+  - '[share-daily-node] DE-HTTP-05'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
   - '[ermaozi-subscribe] 🇩🇪DE_4|1.6MB/s'
   - '[share-daily-node] NL-HTTP-02'
@@ -3332,7 +3333,6 @@ proxy-groups:
   - '[share-daily-node] RO-HTTP-43'
   - '[share-daily-node] RO-HTTP-80'
   - '[share-daily-node] RO-HTTP-91'
-  - '[share-daily-node] DE-HTTP-05'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 12'
   - '[ermaozi-subscribe] 🇩🇰DK_1|1.2MB/s'
@@ -3577,6 +3577,7 @@ proxy-groups:
 - name: AUTO
   type: url-test
   proxies: &id001
+  - '[share-daily-node] DE-HTTP-05'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
   - '[ermaozi-subscribe] 🇩🇪DE_4|1.6MB/s'
   - '[share-daily-node] NL-HTTP-02'
@@ -3735,7 +3736,6 @@ proxy-groups:
   - '[share-daily-node] RO-HTTP-43'
   - '[share-daily-node] RO-HTTP-80'
   - '[share-daily-node] RO-HTTP-91'
-  - '[share-daily-node] DE-HTTP-05'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 12'
   - '[ermaozi-subscribe] 🇩🇰DK_1|1.2MB/s'
