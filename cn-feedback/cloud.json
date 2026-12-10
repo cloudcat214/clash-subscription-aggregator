@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T23:41:00Z",
+  "generated_at": "2026-12-10T14:45:31Z",
   "vantage": "cloud+apihz-mainland-tcp",
   "method": "apihz-cn-tcp; rotating-window; two-strike",
   "tested": 800,
-  "stable": 786,
-  "verified": 786,
+  "stable": 787,
+  "verified": 787,
   "stable_keys": [
     "001a92db15ce2439",
     "00c3bdedaa486e63",
@@ -200,6 +200,7 @@
     "3f6ebee15bf053d9",
     "3f6ef78ea83a4cfb",
     "3fa91ea9fec0bd30",
+    "3fd4d47811716f99",
     "3fe576f4c488a96b",
     "400c3aab450fb51d",
     "400d6cac6c221cda",
@@ -2027,14 +2028,13 @@
       "tls": true
     },
     "2f5d313d6d0665dc": {
-      "name": "[cbusifabcap-clashmeta] ❓Other_23|318KB/s|R002-260618",
-      "port": 443,
-      "server": "172.64.68.89",
-      "skip-cert-verify": true,
-      "sub_tag": "R002-260618",
-      "tls": true,
+      "name": "[share-daily-node] FR-HTTP-14",
       "type": "http",
-      "udp": true
+      "server": "172.64.68.89",
+      "port": 443,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true
     },
     "2f669cdac4b1a345": {
       "name": "[cbusifabcap-clashmeta] 🇩🇪DE_12|446KB/s|P002-260618",
@@ -2408,6 +2408,17 @@
       "udp": true,
       "tls": true,
       "skip-cert-verify": true
+    },
+    "3fd4d47811716f99": {
+      "name": "[share-daily-node] RO-HTTP-109",
+      "type": "http",
+      "server": "193.176.84.40",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true,
+      "username": "null",
+      "password": "null"
     },
     "400c3aab450fb51d": {
       "name": "[share-daily-node] RO-HTTP-152",
@@ -4115,7 +4126,7 @@
       "skip-cert-verify": true
     },
     "7c5efd1a6a755577": {
-      "name": "[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2",
+      "name": "[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3",
       "type": "socks5",
       "server": "101.36.104.239",
       "port": 10808
@@ -7575,7 +7586,7 @@
       "udp": true
     },
     "fedbb9691a13bea3": {
-      "name": "[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3",
+      "name": "[zhuhaiuk-free-nodes] JP - zhuhai.uk 02",
       "type": "http",
       "server": "fan.571589.xyz",
       "port": 443,
@@ -7608,8 +7619,8 @@
     "cb2231a39c87bc10": 1,
     "d0768551bc42f358": 1
   },
-  "tested_this_run": 56,
-  "on_this_run": 55,
-  "off_this_run": 1,
-  "errors": 4
+  "tested_this_run": 46,
+  "on_this_run": 46,
+  "off_this_run": 0,
+  "errors": 14
 }
