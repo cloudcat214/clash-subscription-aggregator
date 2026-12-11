@@ -3,12 +3,40 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+- name: '[share-daily-node] CA-HTTP-02'
+  type: http
+  server: 3.99.110.253
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
+  type: http
+  server: 154.26.139.24
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] FR-HTTP-14'
+  type: http
+  server: 172.64.68.89
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
 - name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
   type: http
   server: fan.571589.xyz
   port: 443
   tls: true
   sni: fan.571589.xyz
+- name: '[share-daily-node] FR-HTTP-02'
+  type: http
+  server: 103.82.101.44
+  port: 443
+  udp: true
+  tls: true
+  sni: f3a61d8406d537345747f99f8a281007-3f754ed5da1bba09.apache-iv.com
+  skip-cert-verify: true
 - name: '[share-daily-node] DE-HTTP-05'
   type: http
   server: 158.173.154.3
@@ -220,12 +248,6 @@ proxies:
   server: 193.233.75.115
   port: 443
   udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[zhuhaiuk-free-nodes] US - zhuhai.uk#2'
-  type: http
-  server: 137.175.22.45
-  port: 443
   tls: true
   skip-cert-verify: true
 - name: '[share-daily-node] FR-HTTP-01'
@@ -794,6 +816,13 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
+- name: '[share-daily-node] AU-HTTP-17'
+  type: http
+  server: 51.161.152.170
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
 - name: '[share-daily-node] CZ-HTTP-04'
   type: http
   server: 193.35.104.196
@@ -1101,14 +1130,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   password: None
-- name: '[cbusifabcap-clashmeta] ❓Other_13|292KB/s|R002-260618'
-  port: 443
-  server: 137.175.22.116
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
 - name: '[share-daily-node] NL-HTTP-200'
   type: http
   server: 51.158.243.91
@@ -1269,19 +1290,62 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
+- name: '[share-daily-node] DE-HTTP-04'
   type: http
-  server: 154.26.139.24
-  port: 443
+  server: 158.173.154.2
+  port: 9002
+  udp: true
   tls: true
   skip-cert-verify: true
-- name: '[share-daily-node] FR-HTTP-14'
+- name: '[share-daily-node] DE-HTTP-28#2'
   type: http
-  server: 172.64.68.89
+  server: 185.44.107.166
   port: 443
   udp: true
   tls: true
   skip-cert-verify: true
+- name: '[ermaozi-subscribe] FR_speednode_0007'
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[ermaozi-subscribe] NL_speednode_0015'
+  password: 'null'
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[share-daily-node] HK-HTTP-03'
+  type: http
+  server: fan.240104.xyz
+  port: 443
+  udp: true
+  tls: true
+  sni: fan.240104.xyz
+  skip-cert-verify: false
+  username: 'null'
+  password: 'null'
+- name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 02#4'
+  type: http
+  server: 162.217.114.50
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] JP-HTTP-04#3'
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  udp: true
+  tls: true
+  sni: fan.571589.xyz
+  skip-cert-verify: false
+  username: 'null'
+  password: 'null'
 - name: '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   password: 'null'
   port: 443
@@ -2079,14 +2143,6 @@ proxies:
   tls: true
   sni: www.bing.com
   skip-cert-verify: true
-- name: '[cbusifabcap-clashmeta] 🇩🇪DE_43|5.8MB/s|R002-260618'
-  port: 9002
-  server: 158.173.154.2
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
 - name: '[cbusifabcap-clashmeta] 🇧🇬BG_11|961KB/s|R002-260618'
   port: 9443
   server: 169.150.237.1
@@ -2534,14 +2590,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- name: '[cbusifabcap-clashmeta] ❓Other_11|243KB/s|R002-260618'
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
 - name: '[cbusifabcap-clashmeta] 🇧🇷BR_2|549KB/s|R002-260618'
   password: None
   port: 443
@@ -2817,6 +2865,12 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+- name: '[zhuhaiuk-free-nodes] US - zhuhai.uk#2'
+  type: http
+  server: 137.175.22.45
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: '[ermaozi-subscribe] 🇪🇪EE_1|3.1MB/s'
   port: 9443
   server: 95.153.31.66
@@ -3003,6 +3057,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+- name: '[cbusifabcap-clashmeta] ❓Other_13|292KB/s|R002-260618'
+  port: 443
+  server: 137.175.22.116
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
 - name: '[share-daily-node] GE-HTTP-01'
   type: http
   server: 195.54.178.210
@@ -3101,79 +3163,16 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- name: '[share-daily-node] US-HTTP-154'
-  type: http
-  server: 107.151.238.27
-  port: 443
-  udp: true
-  tls: true
-  sni: 6b97ee1b.acsnet.co
-  skip-cert-verify: false
-  username: testuser1
-  password: e4b72b531a2d10900519
-- name: '[ermaozi-subscribe] 🇩🇪DE_7|3.4MB/s|P002-260618'
-  password: None
-  port: 9002
-  server: 158.173.154.2
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[zhuhaiuk-free-nodes] TW - zhuhai.uk'
-  type: http
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  port: 1443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-- name: '[share-daily-node] UN-HTTP-12'
-  type: http
-  server: 138.186.142.202
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[cbusifabcap-clashmeta] 🇨🇦CA_26|393KB/s|R002-260618'
-  port: 443
-  server: 206.223.161.47
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: '[share-daily-node] HK-HTTP-04'
-  type: http
-  server: 149.40.54.129
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[ermaozi-subscribe] 🇩🇪DE_7|2.3MB/s'
-  password: None
-  port: 443
-  server: 79.127.156.177
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: '[cbusifabcap-clashmeta] ❓Other_70|276KB/s|K001-260618'
-  password: None
-  port: 443
-  server: 89.124.11.9
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  username: ''
-  udp: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - DIRECT
+  - '[share-daily-node] CA-HTTP-02'
+  - '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
+  - '[share-daily-node] FR-HTTP-14'
   - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+  - '[share-daily-node] FR-HTTP-02'
   - '[share-daily-node] DE-HTTP-05'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
   - '[ermaozi-subscribe] 🇩🇪DE_4|1.6MB/s'
@@ -3201,7 +3200,6 @@ proxy-groups:
   - '[share-daily-node] BR-HTTP-02'
   - '[share-daily-node] CA-HTTP-15'
   - '[share-daily-node] DE-HTTP-10'
-  - '[zhuhaiuk-free-nodes] US - zhuhai.uk#2'
   - '[share-daily-node] FR-HTTP-01'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 02'
   - '[share-daily-node] FR-HTTP-12'
@@ -3274,6 +3272,7 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] 🇺🇸US_7|170KB/s|R002-260618'
   - '[share-daily-node] RO-HTTP-57'
   - '[share-daily-node] RO-HTTP-62'
+  - '[share-daily-node] AU-HTTP-17'
   - '[share-daily-node] CZ-HTTP-04'
   - '[share-daily-node] DE-HTTP-23'
   - '[share-daily-node] DE-HTTP-34'
@@ -3313,7 +3312,6 @@ proxy-groups:
   - '[share-daily-node] RO-HTTP-118'
   - '[share-daily-node] RO-HTTP-12#3'
   - '[share-daily-node] RO-HTTP-130'
-  - '[cbusifabcap-clashmeta] ❓Other_13|292KB/s|R002-260618'
   - '[share-daily-node] NL-HTTP-200'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk#5'
   - '[share-daily-node] RO-HTTP-04'
@@ -3334,8 +3332,13 @@ proxy-groups:
   - '[share-daily-node] RO-HTTP-43'
   - '[share-daily-node] RO-HTTP-80'
   - '[share-daily-node] RO-HTTP-91'
-  - '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
-  - '[share-daily-node] FR-HTTP-14'
+  - '[share-daily-node] DE-HTTP-04'
+  - '[share-daily-node] DE-HTTP-28#2'
+  - '[ermaozi-subscribe] FR_speednode_0007'
+  - '[ermaozi-subscribe] NL_speednode_0015'
+  - '[share-daily-node] HK-HTTP-03'
+  - '[zhuhaiuk-free-nodes] US - zhuhai.uk 02#4'
+  - '[share-daily-node] JP-HTTP-04#3'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 12'
   - '[ermaozi-subscribe] 🇩🇰DK_1|1.2MB/s'
@@ -3437,7 +3440,6 @@ proxy-groups:
   - '[share-daily-node] US-HTTP-138'
   - '[share-daily-node] US-HTTP-27'
   - '[share-daily-node] RO-HTTP-152'
-  - '[cbusifabcap-clashmeta] 🇩🇪DE_43|5.8MB/s|R002-260618'
   - '[cbusifabcap-clashmeta] 🇧🇬BG_11|961KB/s|R002-260618'
   - '[cbusifabcap-clashmeta] ❓Other_33|249KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 02'
@@ -3494,7 +3496,6 @@ proxy-groups:
   - '[share-daily-node] SG-HTTP-26'
   - '[ermaozi-subscribe] 🇩🇪DE_6|3.7MB/s|R002-260618'
   - '[ermaozi-subscribe] 🇭🇷HR_2|2.1MB/s'
-  - '[cbusifabcap-clashmeta] ❓Other_11|243KB/s|R002-260618'
   - '[cbusifabcap-clashmeta] 🇧🇷BR_2|549KB/s|R002-260618'
   - '[ermaozi-subscribe] ❓Other_1|3.1MB/s'
   - '[share-daily-node] US-HTTP-127'
@@ -3531,6 +3532,7 @@ proxy-groups:
   - '[share-daily-node] SG-HTTP-28'
   - '[zhuhaiuk-free-nodes] DE - zhuhai.uk 03'
   - '[share-daily-node] LV-HTTP-02'
+  - '[zhuhaiuk-free-nodes] US - zhuhai.uk#2'
   - '[ermaozi-subscribe] 🇪🇪EE_1|3.1MB/s'
   - '[cbusifabcap-clashmeta] 🇦🇱AL_5|756KB/s|K001-260618'
   - '[share-daily-node] NL-HTTP-60'
@@ -3554,6 +3556,7 @@ proxy-groups:
   - '[ermaozi-subscribe] 🇲🇾MY_1|2.1MB/s|K001-260618'
   - '[share-daily-node] US-HTTP-109'
   - '[share-daily-node] ID-HTTP-02'
+  - '[cbusifabcap-clashmeta] ❓Other_13|292KB/s|R002-260618'
   - '[share-daily-node] GE-HTTP-01'
   - '[cbusifabcap-clashmeta] 🇨🇦CA_33|925KB/s|R002-260618'
   - '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-9'
@@ -3565,18 +3568,14 @@ proxy-groups:
   - '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-3'
   - '[share-daily-node] US-HTTP-72'
   - '[ermaozi-subscribe] 🇱🇺LU_2|2.1MB/s'
-  - '[share-daily-node] US-HTTP-154'
-  - '[ermaozi-subscribe] 🇩🇪DE_7|3.4MB/s|P002-260618'
-  - '[zhuhaiuk-free-nodes] TW - zhuhai.uk'
-  - '[share-daily-node] UN-HTTP-12'
-  - '[cbusifabcap-clashmeta] 🇨🇦CA_26|393KB/s|R002-260618'
-  - '[share-daily-node] HK-HTTP-04'
-  - '[ermaozi-subscribe] 🇩🇪DE_7|2.3MB/s'
-  - '[cbusifabcap-clashmeta] ❓Other_70|276KB/s|K001-260618'
 - name: AUTO
   type: url-test
   proxies: &id001
+  - '[share-daily-node] CA-HTTP-02'
+  - '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
+  - '[share-daily-node] FR-HTTP-14'
   - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+  - '[share-daily-node] FR-HTTP-02'
   - '[share-daily-node] DE-HTTP-05'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
   - '[ermaozi-subscribe] 🇩🇪DE_4|1.6MB/s'
@@ -3604,7 +3603,6 @@ proxy-groups:
   - '[share-daily-node] BR-HTTP-02'
   - '[share-daily-node] CA-HTTP-15'
   - '[share-daily-node] DE-HTTP-10'
-  - '[zhuhaiuk-free-nodes] US - zhuhai.uk#2'
   - '[share-daily-node] FR-HTTP-01'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 02'
   - '[share-daily-node] FR-HTTP-12'
@@ -3677,6 +3675,7 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] 🇺🇸US_7|170KB/s|R002-260618'
   - '[share-daily-node] RO-HTTP-57'
   - '[share-daily-node] RO-HTTP-62'
+  - '[share-daily-node] AU-HTTP-17'
   - '[share-daily-node] CZ-HTTP-04'
   - '[share-daily-node] DE-HTTP-23'
   - '[share-daily-node] DE-HTTP-34'
@@ -3716,7 +3715,6 @@ proxy-groups:
   - '[share-daily-node] RO-HTTP-118'
   - '[share-daily-node] RO-HTTP-12#3'
   - '[share-daily-node] RO-HTTP-130'
-  - '[cbusifabcap-clashmeta] ❓Other_13|292KB/s|R002-260618'
   - '[share-daily-node] NL-HTTP-200'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk#5'
   - '[share-daily-node] RO-HTTP-04'
@@ -3737,8 +3735,13 @@ proxy-groups:
   - '[share-daily-node] RO-HTTP-43'
   - '[share-daily-node] RO-HTTP-80'
   - '[share-daily-node] RO-HTTP-91'
-  - '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
-  - '[share-daily-node] FR-HTTP-14'
+  - '[share-daily-node] DE-HTTP-04'
+  - '[share-daily-node] DE-HTTP-28#2'
+  - '[ermaozi-subscribe] FR_speednode_0007'
+  - '[ermaozi-subscribe] NL_speednode_0015'
+  - '[share-daily-node] HK-HTTP-03'
+  - '[zhuhaiuk-free-nodes] US - zhuhai.uk 02#4'
+  - '[share-daily-node] JP-HTTP-04#3'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 12'
   - '[ermaozi-subscribe] 🇩🇰DK_1|1.2MB/s'
@@ -3840,7 +3843,6 @@ proxy-groups:
   - '[share-daily-node] US-HTTP-138'
   - '[share-daily-node] US-HTTP-27'
   - '[share-daily-node] RO-HTTP-152'
-  - '[cbusifabcap-clashmeta] 🇩🇪DE_43|5.8MB/s|R002-260618'
   - '[cbusifabcap-clashmeta] 🇧🇬BG_11|961KB/s|R002-260618'
   - '[cbusifabcap-clashmeta] ❓Other_33|249KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 02'
@@ -3897,7 +3899,6 @@ proxy-groups:
   - '[share-daily-node] SG-HTTP-26'
   - '[ermaozi-subscribe] 🇩🇪DE_6|3.7MB/s|R002-260618'
   - '[ermaozi-subscribe] 🇭🇷HR_2|2.1MB/s'
-  - '[cbusifabcap-clashmeta] ❓Other_11|243KB/s|R002-260618'
   - '[cbusifabcap-clashmeta] 🇧🇷BR_2|549KB/s|R002-260618'
   - '[ermaozi-subscribe] ❓Other_1|3.1MB/s'
   - '[share-daily-node] US-HTTP-127'
@@ -3934,6 +3935,7 @@ proxy-groups:
   - '[share-daily-node] SG-HTTP-28'
   - '[zhuhaiuk-free-nodes] DE - zhuhai.uk 03'
   - '[share-daily-node] LV-HTTP-02'
+  - '[zhuhaiuk-free-nodes] US - zhuhai.uk#2'
   - '[ermaozi-subscribe] 🇪🇪EE_1|3.1MB/s'
   - '[cbusifabcap-clashmeta] 🇦🇱AL_5|756KB/s|K001-260618'
   - '[share-daily-node] NL-HTTP-60'
@@ -3957,6 +3959,7 @@ proxy-groups:
   - '[ermaozi-subscribe] 🇲🇾MY_1|2.1MB/s|K001-260618'
   - '[share-daily-node] US-HTTP-109'
   - '[share-daily-node] ID-HTTP-02'
+  - '[cbusifabcap-clashmeta] ❓Other_13|292KB/s|R002-260618'
   - '[share-daily-node] GE-HTTP-01'
   - '[cbusifabcap-clashmeta] 🇨🇦CA_33|925KB/s|R002-260618'
   - '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-9'
@@ -3968,14 +3971,6 @@ proxy-groups:
   - '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-3'
   - '[share-daily-node] US-HTTP-72'
   - '[ermaozi-subscribe] 🇱🇺LU_2|2.1MB/s'
-  - '[share-daily-node] US-HTTP-154'
-  - '[ermaozi-subscribe] 🇩🇪DE_7|3.4MB/s|P002-260618'
-  - '[zhuhaiuk-free-nodes] TW - zhuhai.uk'
-  - '[share-daily-node] UN-HTTP-12'
-  - '[cbusifabcap-clashmeta] 🇨🇦CA_26|393KB/s|R002-260618'
-  - '[share-daily-node] HK-HTTP-04'
-  - '[ermaozi-subscribe] 🇩🇪DE_7|2.3MB/s'
-  - '[cbusifabcap-clashmeta] ❓Other_70|276KB/s|K001-260618'
   url: https://www.gstatic.com/generate_204
   timeout: 5000
   interval: 600

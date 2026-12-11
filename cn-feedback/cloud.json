@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T14:45:31Z",
+  "generated_at": "2026-12-11T08:19:18Z",
   "vantage": "cloud+apihz-mainland-tcp",
   "method": "apihz-cn-tcp; rotating-window; two-strike",
   "tested": 800,
-  "stable": 787,
-  "verified": 787,
+  "stable": 790,
+  "verified": 790,
   "stable_keys": [
     "001a92db15ce2439",
     "00c3bdedaa486e63",
@@ -100,6 +100,7 @@
     "1d87f7a1c80d7c1f",
     "1e34599a8c782eac",
     "1e499a303e99d9b7",
+    "1eab1f22f52a5670",
     "1eb9a4be5d2768b2",
     "1f7b4e31b1351c6a",
     "1f86e9535ca11c36",
@@ -505,6 +506,7 @@
     "a4b0786bc7e3aab5",
     "a4ca303e8ab26c81",
     "a54ae8127f63f4c3",
+    "a5645b1b5c39361f",
     "a597702cee5e9372",
     "a59bcbd516ad14eb",
     "a5e7575578373e43",
@@ -762,6 +764,7 @@
     "f2c93f9f223521da",
     "f3121b8c2e4dfc32",
     "f3331c963ddc9ca3",
+    "f3633131542f3f3a",
     "f45ef0bd151e5e3e",
     "f46e223543cec652",
     "f51a1de6bb0de6a7",
@@ -1440,7 +1443,7 @@
       "skip-cert-verify": true
     },
     "192baaee28a079f5": {
-      "name": "[share-daily-node] DE-HTTP-02",
+      "name": "[share-daily-node] DE-HTTP-28#2",
       "type": "http",
       "server": "185.44.107.166",
       "port": 443,
@@ -1595,6 +1598,15 @@
       "username": "brd-customer-hl_798982fb-zone-isp_proxy1-ip-91.108.205.148",
       "password": "17rv2wmf17q7",
       "tls": true
+    },
+    "1eab1f22f52a5670": {
+      "name": "[share-daily-node] CA-HTTP-02",
+      "type": "http",
+      "server": "3.99.110.253",
+      "port": 443,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true
     },
     "1f7b4e31b1351c6a": {
       "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk 11",
@@ -2431,14 +2443,13 @@
       "skip-cert-verify": true
     },
     "400d6cac6c221cda": {
-      "name": "[cbusifabcap-clashmeta] 🇩🇪DE_43|5.8MB/s|R002-260618",
-      "port": 9002,
-      "server": "158.173.154.2",
-      "skip-cert-verify": true,
-      "sub_tag": "R002-260618",
-      "tls": true,
+      "name": "[share-daily-node] DE-HTTP-04",
       "type": "http",
-      "udp": true
+      "server": "158.173.154.2",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true
     },
     "4060d74469458477": {
       "name": "[cbusifabcap-clashmeta] 🇧🇬BG_11|961KB/s|R002-260618",
@@ -3477,11 +3488,10 @@
       "password": "null"
     },
     "675840b1a61dcd63": {
-      "name": "[cbusifabcap-clashmeta] ❓Other_11|243KB/s|R002-260618",
+      "name": "[ermaozi-subscribe] FR_speednode_0007",
       "port": 6103,
       "server": "87.98.174.157",
       "skip-cert-verify": true,
-      "sub_tag": "R002-260618",
       "tls": true,
       "type": "http",
       "udp": true
@@ -5026,6 +5036,16 @@
       "type": "http",
       "udp": true
     },
+    "a5645b1b5c39361f": {
+      "name": "[share-daily-node] FR-HTTP-02",
+      "type": "http",
+      "server": "103.82.101.44",
+      "port": 443,
+      "udp": true,
+      "tls": true,
+      "sni": "f3a61d8406d537345747f99f8a281007-3f754ed5da1bba09.apache-iv.com",
+      "skip-cert-verify": true
+    },
     "a597702cee5e9372": {
       "name": "[share-daily-node] HK-HTTP-04",
       "type": "http",
@@ -6263,11 +6283,10 @@
       "skip-cert-verify": true
     },
     "cbd4cf2308294b97": {
-      "name": "[share-daily-node] US-HTTP-08",
+      "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk 02#4",
       "type": "http",
       "server": "162.217.114.50",
       "port": 443,
-      "udp": true,
       "tls": true,
       "skip-cert-verify": true
     },
@@ -6909,7 +6928,7 @@
       "skip-cert-verify": true
     },
     "e575370839f23d10": {
-      "name": "[share-daily-node] JP-HTTP-04",
+      "name": "[share-daily-node] JP-HTTP-04#3",
       "type": "http",
       "server": "fan.571589.xyz",
       "port": 443,
@@ -6991,7 +7010,7 @@
       "udp": true
     },
     "e6341ba542d23b3d": {
-      "name": "[share-daily-node] HK-HTTP-01",
+      "name": "[share-daily-node] HK-HTTP-03",
       "type": "http",
       "server": "fan.240104.xyz",
       "port": 443,
@@ -7302,6 +7321,15 @@
       "username": "",
       "udp": true
     },
+    "f3633131542f3f3a": {
+      "name": "[share-daily-node] AU-HTTP-17",
+      "type": "http",
+      "server": "51.161.152.170",
+      "port": 443,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true
+    },
     "f45ef0bd151e5e3e": {
       "name": "[share-daily-node] US-HTTP-04",
       "type": "http",
@@ -7358,15 +7386,15 @@
       "skip-cert-verify": true
     },
     "f6323a85bbf7e26a": {
-      "name": "[cbusifabcap-clashmeta] ❓Other_11|430KB/s",
+      "name": "[ermaozi-subscribe] NL_speednode_0015",
       "password": "null",
       "port": 9002,
       "server": "84.17.47.148",
       "skip-cert-verify": true,
       "tls": true,
       "type": "http",
-      "username": "null",
-      "udp": true
+      "udp": true,
+      "username": "null"
     },
     "f6cf0d990fb520a7": {
       "name": "[cbusifabcap-clashmeta] 🇨🇦CA_32|94KB/s|R002-260618",
@@ -7619,8 +7647,8 @@
     "cb2231a39c87bc10": 1,
     "d0768551bc42f358": 1
   },
-  "tested_this_run": 46,
-  "on_this_run": 46,
+  "tested_this_run": 48,
+  "on_this_run": 48,
   "off_this_run": 0,
-  "errors": 14
+  "errors": 12
 }
