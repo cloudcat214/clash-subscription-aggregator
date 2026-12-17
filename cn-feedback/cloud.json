@@ -1,12 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T15:20:32Z",
+  "generated_at": "2026-12-17T20:47:26Z",
   "vantage": "cloud+apihz-mainland-tcp",
   "method": "apihz-cn-tcp; rotating-window; two-strike",
   "tested": 800,
   "stable": 794,
   "verified": 794,
   "stable_keys": [
+    "0001abf9ae2df999",
     "001a92db15ce2439",
     "00c3bdedaa486e63",
     "01022cd3bfb02284",
@@ -152,7 +153,6 @@
     "2d50b0cda8b79af1",
     "2dabf2784ca2cf09",
     "2e3c81b74fbcc1da",
-    "2e3e33687648c3d9",
     "2e5406366203fb89",
     "2edc901b1e48ef53",
     "2eeb34c776e66b67",
@@ -803,6 +803,15 @@
     "ff2b164127c3b711"
   ],
   "nodes": {
+    "0001abf9ae2df999": {
+      "name": "[share-daily-node] FR-HTTP-04",
+      "type": "http",
+      "server": "83.172.143.53",
+      "port": 4443,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true
+    },
     "00c3bdedaa486e63": {
       "name": "[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618",
       "password": "null",
@@ -1507,7 +1516,7 @@
       "skip-cert-verify": true
     },
     "1b18aeaab724cfe5": {
-      "name": "[cbusifabcap-clashmeta] ❓Other_44|226KB/s|P002-260618",
+      "name": "[cbusifabcap-clashmeta] 🇩🇪DE_11|724KB/s|P002-260618",
       "password": "None",
       "port": 443,
       "server": "87.106.223.158",
@@ -1918,7 +1927,7 @@
       "udp": true
     },
     "28ff68f1a484ed1e": {
-      "name": "[share-daily-node] SG-HTTP-17",
+      "name": "[share-daily-node] SG-HTTP-11",
       "type": "http",
       "server": "154.26.139.7",
       "port": 443,
@@ -2457,7 +2466,7 @@
       "password": "null"
     },
     "400c3aab450fb51d": {
-      "name": "[share-daily-node] RO-HTTP-152",
+      "name": "[share-daily-node] RO-HTTP-246",
       "type": "http",
       "server": "193.176.84.40",
       "port": 9002,
@@ -2599,11 +2608,10 @@
       "skip-cert-verify": true
     },
     "456c8fd42fdde3b1": {
-      "name": "[share-daily-node] US-HTTP-04",
+      "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk 02#4",
       "type": "http",
       "server": "fan.365747.xyz",
       "port": 443,
-      "udp": true,
       "tls": true,
       "skip-cert-verify": true
     },
@@ -3635,7 +3643,7 @@
       "skip-cert-verify": true
     },
     "6b1aefd8ed76689b": {
-      "name": "[share-daily-node] SG-HTTP-02",
+      "name": "[share-daily-node] SG-HTTP-03",
       "type": "http",
       "server": "185.250.38.137",
       "port": 443,
@@ -4065,7 +4073,7 @@
       "skip-cert-verify": true
     },
     "775a775e510352f9": {
-      "name": "[share-daily-node] SG-HTTP-45",
+      "name": "[share-daily-node] SG-HTTP-05",
       "type": "http",
       "server": "194.233.73.140",
       "port": 443,
@@ -4082,7 +4090,7 @@
       "skip-cert-verify": true
     },
     "788320fd77c973b9": {
-      "name": "[share-daily-node] RO-HTTP-171",
+      "name": "[share-daily-node] RO-HTTP-61",
       "type": "http",
       "server": "193.176.84.34",
       "port": 9002,
@@ -7073,7 +7081,7 @@
       "skip-cert-verify": true
     },
     "e6f1f4721dae7caf": {
-      "name": "[share-daily-node] SG-HTTP-39",
+      "name": "[share-daily-node] SG-HTTP-10",
       "type": "http",
       "server": "154.26.138.236",
       "port": 443,
@@ -7691,8 +7699,8 @@
     "cb2231a39c87bc10": 1,
     "d0768551bc42f358": 1
   },
-  "tested_this_run": 59,
+  "tested_this_run": 60,
   "on_this_run": 59,
-  "off_this_run": 0,
-  "errors": 1
+  "off_this_run": 1,
+  "errors": 0
 }
