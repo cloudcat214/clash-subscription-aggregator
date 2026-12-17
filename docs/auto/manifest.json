@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T18:57:27Z",
+  "generated_at": "2026-12-17T05:54:43Z",
   "status": "degraded",
   "active_probe": true,
   "counts": {
     "published": 800,
     "sources": 57,
-    "parsed": 19972,
-    "accepted": 16104
+    "parsed": 22732,
+    "accepted": 18589
   },
   "protocols": {
-    "http": 216,
+    "http": 219,
     "hysteria": 3,
-    "hysteria2": 245,
+    "hysteria2": 241,
     "socks5": 29,
-    "ss": 85,
-    "trojan": 13,
-    "vless": 114,
+    "ss": 84,
+    "trojan": 12,
+    "vless": 118,
     "vmess": 71,
-    "wireguard": 24
+    "wireguard": 23
   },
   "sources": [
     {
@@ -169,17 +169,18 @@
       "id": "free-v2ray-verified-clash",
       "kind": "public",
       "status": "ok",
-      "parsed": 1261,
-      "accepted": 1019,
+      "parsed": 1561,
+      "accepted": 1240,
       "drops": {
-        "duplicate": 242
+        "invalid_uuid": 4,
+        "duplicate": 317
       },
       "source_repo": "https://github.com/0xRadikal/Free-v2ray-Configs",
       "license": "MIT",
       "evidence": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/LICENSE",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "02ac10aa839bc86f029c8a0b77ef5ea99ff205eb35037dea255b6d292ac34516"
+      "sha256": "fa0f6f96a50b0f9603f977245a30665567f0a51e67e8043d3796fa3e3ca65f64"
     },
     {
       "id": "p-configs-vless",
@@ -211,33 +212,30 @@
       "id": "pawdroid-free-servers",
       "kind": "public",
       "status": "ok",
-      "parsed": 13,
-      "accepted": 12,
-      "drops": {
-        "duplicate": 1
-      },
+      "parsed": 16,
+      "accepted": 16,
       "source_repo": "https://github.com/Pawdroid/Free-servers",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "c6d682c883ff6cba9fa0e213dce69565f02f79c52ed571a19f0f2ff9a9b30222"
+      "sha256": "91a9f6e8a633d0e4da448dc532d153e4717639560ca44fd5e1300b665c7aa283"
     },
     {
       "id": "anaer-sub",
       "kind": "public",
       "status": "ok",
-      "parsed": 1799,
-      "accepted": 1773,
+      "parsed": 2447,
+      "accepted": 2403,
       "drops": {
-        "invalid_uuid": 24,
-        "proxy port is outside 1..65535": 1,
-        "private_server": 1
+        "private_server": 10,
+        "invalid_uuid": 33,
+        "proxy port is outside 1..65535": 1
       },
       "source_repo": "https://github.com/anaer/Sub",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "24607475a390c490b4886c0b8794b8a5d81521875530c1930d722149b31bebb7"
+      "sha256": "aa29e38f0833871d216cb89af9a82cd118ce2ddf62a8738c8b2697970a595373"
     },
     {
       "id": "clashfree-daily",
@@ -258,18 +256,18 @@
       "id": "ermaozi-subscribe",
       "kind": "public",
       "status": "ok",
-      "parsed": 400,
-      "accepted": 377,
+      "parsed": 423,
+      "accepted": 407,
       "drops": {
         "private_server": 10,
-        "unsupported proxy type": 12,
+        "unsupported proxy type": 5,
         "duplicate": 1
       },
       "source_repo": "https://github.com/ermaozi/get_subscribe",
       "license": "GPL-3.0",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "711e98078179016e3b7004fcf4bd37c5bda70a10d13d33d044c0086826f36013"
+      "sha256": "862fb7832488b34b282c5691f3d7b894f84c324108ee12eb00619f3e5f13b27f"
     },
     {
       "id": "vxiaov-free-proxies",
@@ -288,15 +286,15 @@
       "kind": "public",
       "status": "ok",
       "parsed": 30,
-      "accepted": 29,
+      "accepted": 23,
       "drops": {
-        "unsupported proxy type": 1
+        "unsupported proxy type": 7
       },
       "source_repo": "https://github.com/zhuhaiuk/free-nodes",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "a26bf31c75f351c8bcff65f2a383ce56de59751263e668686c9f49a2c70fda86"
+      "sha256": "4458b5f716a83ffd66baaca49ad1207af0a49e43cd91fab16afe48a0d941a3a0"
     },
     {
       "id": "freefq-free",
@@ -317,23 +315,23 @@
       "id": "au1rxx-free-vpn-subscriptions",
       "kind": "public",
       "status": "ok",
-      "parsed": 1903,
-      "accepted": 1090,
+      "parsed": 1914,
+      "accepted": 1119,
       "drops": {
-        "duplicate": 813
+        "duplicate": 795
       },
       "source_repo": "https://github.com/Au1rxx/free-vpn-subscriptions",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "5c7080803643a050573e698c881a3c753f41b9e378b5bca9cea72f75552110d5"
+      "sha256": "e39f0b5495f76a17a1bba7279732dd038b15a0c788b1bb823610b5220ae97d53"
     },
     {
       "id": "chengaopan-merged",
       "kind": "public",
       "status": "ok",
-      "parsed": 178,
-      "accepted": 168,
+      "parsed": 217,
+      "accepted": 207,
       "drops": {
         "private_server": 10
       },
@@ -341,69 +339,69 @@
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "3626594e44707fd357c4ef331404cc07fe2686c445ff98574581d61915e0d182"
+      "sha256": "6f84539e4415b91e28f23635c2cc4755c9b9d10a078493a319252ae9c627628d"
     },
     {
       "id": "chengaopan-base64",
       "kind": "public",
       "status": "ok",
-      "parsed": 364,
-      "accepted": 363,
+      "parsed": 373,
+      "accepted": 371,
       "drops": {
-        "vmess URI payload is not valid JSON": 16,
+        "vmess URI payload is not valid JSON": 17,
         "unsupported_scheme": 4,
-        "duplicate": 1
+        "duplicate": 2
       },
       "source_repo": "https://github.com/chengaopan/AutoMergePublicNodes",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "a7dad1c84656c92beffce1e0d53562a9dc2f363f4f64025f2adb699789129d63"
+      "sha256": "4c9ec794b00edb9fe937f09c46fb750ead7404a109b8276758474cdf077a8a53"
     },
     {
       "id": "free18-clash",
       "kind": "public",
       "status": "ok",
-      "parsed": 206,
-      "accepted": 193,
-      "drops": {
-        "invalid_uuid": 1,
-        "duplicate": 12
-      },
+      "parsed": 384,
+      "accepted": 384,
       "source_repo": "https://github.com/free18/v2ray",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "fddae62e0d841994e3e36d1bb72a046ab63300cad737d2bba8a2c72be7056d51"
+      "sha256": "85f496070b69e6c4e4c9cf6c5bbf1f4500f9da48fa7e53b4fb7ec6396b1672fa"
     },
     {
       "id": "cbusifabcap-clashmeta",
       "kind": "public",
       "status": "ok",
-      "parsed": 288,
-      "accepted": 288,
-      "source_repo": "https://github.com/cbusifabcap/daily_free_vpn",
-      "license": "unknown",
-      "publicly_offered": true,
-      "authorized": true,
-      "sha256": "eb89c40940fb49018b21b9be2b429ede608bfe4abaf2b2cf15f5a98cf94a2fa2"
-    },
-    {
-      "id": "cbusifabcap-uri",
-      "kind": "public",
-      "status": "ok",
-      "parsed": 270,
-      "accepted": 259,
+      "parsed": 583,
+      "accepted": 582,
       "drops": {
-        "vmess URI payload is not valid JSON": 4,
-        "unsupported_scheme": 2,
-        "duplicate": 11
+        "unsupported proxy type": 1
       },
       "source_repo": "https://github.com/cbusifabcap/daily_free_vpn",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "5979909f83ec9b847fcb3997a604feac751c1a3713bb73fcb2c1336997015805"
+      "sha256": "229fbf1fca392830c788a26b08c852e908cb1cf4e414e0dc9f147f3260b8cd25"
+    },
+    {
+      "id": "cbusifabcap-uri",
+      "kind": "public",
+      "status": "ok",
+      "parsed": 540,
+      "accepted": 520,
+      "drops": {
+        "vmess URI payload is not valid JSON": 7,
+        "unsupported_scheme": 10,
+        "invalid_uri": 1,
+        "duplicate": 20
+      },
+      "source_repo": "https://github.com/cbusifabcap/daily_free_vpn",
+      "license": "unknown",
+      "publicly_offered": true,
+      "authorized": true,
+      "sha256": "e64be5590d5aaf27ba4dc8a580767191d3680e8e468da970b3506815c0a4d75f"
     },
     {
       "id": "huibq-trojanlinks",
@@ -421,17 +419,17 @@
       "id": "igareck-vless",
       "kind": "public",
       "status": "ok",
-      "parsed": 651,
-      "accepted": 576,
+      "parsed": 1290,
+      "accepted": 1132,
       "drops": {
-        "invalid_uuid": 12,
-        "duplicate": 75
+        "invalid_uuid": 11,
+        "duplicate": 158
       },
       "source_repo": "https://github.com/igareck/vpn-configs-for-russia",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "b704a8c99240d386ada5cdcf88c81abce89a4a5d0a48f193e934299f22136bfc"
+      "sha256": "3ec8edfe51850f9945e6f6e98eaec3de6b11bb6aede56045289eac80455690fb"
     },
     {
       "id": "iboxz-collector",
@@ -454,32 +452,32 @@
       "id": "snapdragon-systemproxy",
       "kind": "public",
       "status": "ok",
-      "parsed": 256,
-      "accepted": 256,
+      "parsed": 261,
+      "accepted": 261,
       "source_repo": "https://github.com/SnapdragonLee/SystemProxy",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "eb138206e2f8e6476519b06244782b7413a469fd6d27b1aa5c4f09a42db725ef"
+      "sha256": "10b5d8e31127df3119e01bf07374f2a2d31232ecac7361988cf82c83974325df"
     },
     {
       "id": "nexus-nodes-all",
       "kind": "public",
       "status": "ok",
-      "parsed": 2813,
-      "accepted": 1567,
+      "parsed": 2838,
+      "accepted": 1564,
       "drops": {
-        "vmess URI payload is not valid JSON": 108,
-        "invalid_uuid": 22,
-        "ss URI has no method/password pair": 37,
-        "missing_reality_public_key": 20,
-        "duplicate": 1246
+        "invalid_uuid": 24,
+        "vmess URI payload is not valid JSON": 87,
+        "ss URI has no method/password pair": 33,
+        "missing_reality_public_key": 18,
+        "duplicate": 1274
       },
       "source_repo": "https://github.com/ninjastrikers/nexus-nodes",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "ecc52fde5310d685136d6ba11a3b2bc216f6775ddd0a529c9f086cb3ad4f1f58"
+      "sha256": "757862395c02b021639815282f30bcaa68aafb091573cbebdbffdab9058dff6f"
     },
     {
       "id": "nodeshare-2026",
@@ -561,17 +559,17 @@
       "id": "share-daily-node",
       "kind": "public",
       "status": "ok",
-      "parsed": 985,
-      "accepted": 450,
+      "parsed": 1104,
+      "accepted": 483,
       "drops": {
-        "unsupported proxy type": 26,
-        "duplicate": 509
+        "unsupported proxy type": 34,
+        "duplicate": 587
       },
       "source_repo": "https://github.com/share-daily/node",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "66df81c20cbe9b43d3d7d58fc51ab2dd0c43d7fbe4ada94c43a224e6468df0eb"
+      "sha256": "c677056beff972f28a9c236283efe85e401ee66acdf1586a236202aa5bf10153"
     },
     {
       "id": "mfuu-freeproxies",
@@ -599,8 +597,8 @@
       "id": "nomorewalls-list",
       "kind": "public",
       "status": "ok",
-      "parsed": 178,
-      "accepted": 168,
+      "parsed": 217,
+      "accepted": 207,
       "drops": {
         "private_server": 10
       },
@@ -608,7 +606,7 @@
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "92188dc051a2c3ae40f9a6a1edbf0e570bf2c7f5664f07b84c26972f309dfdec"
+      "sha256": "1eb304108c143a41cf472c3f0eb805c57f9e488ac47f86fda16662b82a07dcfa"
     },
     {
       "id": "ripaojiedian-freenode",
@@ -623,22 +621,22 @@
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "70034a9ed46fde53095a2a1c6c70e86a31b5a9d2cf12d90bb89d81eded900ed6"
+      "sha256": "ea89012291e7d743f94a136cf3e2ffa8d008aecb8a38e113209a8e865aafbc77"
     },
     {
       "id": "ts-sf-fly",
       "kind": "public",
       "status": "ok",
       "parsed": 200,
-      "accepted": 196,
+      "accepted": 197,
       "drops": {
-        "invalid_uuid": 4
+        "invalid_uuid": 3
       },
       "source_repo": "https://github.com/ts-sf/fly",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "941770f0792e90571383f4fa95e85c82c8faf61c04a4fbafb2865c15c519e84d"
+      "sha256": "0e1dc76053072683f48fd8abc35ce32e38f5734dbf1dcade2048d7b049cc309d"
     },
     {
       "id": "aiboboxx-v2rayfree",
@@ -719,31 +717,28 @@
       "kind": "public",
       "status": "ok",
       "parsed": 201,
-      "accepted": 200,
-      "drops": {
-        "duplicate": 1
-      },
+      "accepted": 201,
       "source_repo": "https://github.com/mahdibland/ShadowsocksAggregator",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "5461fcfb20f44daa8622e84988657a3e9257ab2ae68d0d8927c0fb544f18408b"
+      "sha256": "d5c2a9bd33539b5febe89bec96c7650b7a89edd3b6bb31882dbf970991090ff0"
     },
     {
       "id": "mahdibland-ssagg-merge",
       "kind": "public",
       "status": "ok",
-      "parsed": 4442,
-      "accepted": 4360,
+      "parsed": 4599,
+      "accepted": 4512,
       "drops": {
         "private_server": 1,
-        "duplicate": 81
+        "duplicate": 86
       },
       "source_repo": "https://github.com/mahdibland/SSAggregator",
       "license": "unknown",
       "publicly_offered": true,
       "authorized": true,
-      "sha256": "b9e79c6e9d9c7657685080f5adf03c823084afe62a3dd1fc81e01816c651bf34"
+      "sha256": "ade5f828e4b712b294741aa721a70e12768a6ba012a4d375da63c64009ecbd24"
     },
     {
       "id": "zyzmzyz-free-nodes",
@@ -841,39 +836,40 @@
     },
     {
       "path": "clash/config.yaml",
-      "sha256": "bbfedb18916ea36dbc33b529bf8d0bac222831f9de917513615b2f9cd1f30a80",
-      "bytes": 274524
+      "sha256": "c3103a8234b40bb22e7814ea51bd93ce962f3bc0257cf7bba5b738f6fa3dde9b",
+      "bytes": 273819
     },
     {
       "path": "clash/providers/aggregate.yaml",
-      "sha256": "d0aae5899afcae65d9e2eb3ea8564cada93365889ef58e86c33942d349b42b6c",
-      "bytes": 189310
+      "sha256": "f72f7f158dd21b250d9d750f0d2422d6d1032ec6fd0a3d9c8605ebb6558e4747",
+      "bytes": 188691
     },
     {
       "path": "sing-box/config.json",
-      "sha256": "c99d1421a60adea4d618beb686937245cd6eacd32a5c4b36e8e8f0f3b2376133",
-      "bytes": 289290
+      "sha256": "ee12d7256418dbdec0148579b2ebc32ba238461ef1fad2be0c721ecc6e63fbb7",
+      "bytes": 290099
     }
   ],
   "drops": {
-    "duplicate": 6041,
-    "invalid_uuid": 76,
+    "invalid_uuid": 88,
+    "duplicate": 6818,
+    "private_server": 46,
     "proxy port is outside 1..65535": 4,
-    "private_server": 37,
-    "unsupported proxy type": 45,
-    "vmess URI payload is not valid JSON": 183,
-    "unsupported_scheme": 6,
-    "missing_reality_public_key": 21,
-    "ss URI has no method/password pair": 37,
+    "unsupported proxy type": 53,
+    "vmess URI payload is not valid JSON": 166,
+    "unsupported_scheme": 14,
+    "invalid_uri": 1,
+    "missing_reality_public_key": 19,
+    "ss URI has no method/password pair": 33,
     "unsupported_outbound": 1,
     "vless URI must include UUID, host and port": 1
   },
   "sing_box": {
-    "unsupported": 51,
+    "unsupported": 48,
     "drop_reasons": {
-      "invalid_hysteria2_up_mbps": 12,
+      "invalid_hysteria2_up_mbps": 10,
       "unsupported_protocol:hysteria": 3,
-      "unsupported_protocol:wireguard": 24,
+      "unsupported_protocol:wireguard": 23,
       "unsupported_transport:http": 1,
       "unsupported_transport:raw": 8,
       "unsupported_transport:xhttp": 3
@@ -895,31 +891,31 @@
     "fast_latency_ms": 800.0,
     "latency_score_cap_ms": 5000.0,
     "error_categories": {
-      "http_error": 793
+      "http_error": 719
     },
-    "pool_size_before": 1938,
-    "pool_size": 2017,
+    "pool_size_before": 2017,
+    "pool_size": 2079,
     "probe_queue": "verified_pool_first",
     "pool_probe_candidates": 1080,
     "pool_retested": 1080,
     "new_candidates_tested": 360,
-    "pool_added": 109,
-    "pool_evicted": 35,
-    "pool_recovered": 5,
-    "retained_count": 1154,
+    "pool_added": 99,
+    "pool_evicted": 50,
+    "pool_recovered": 13,
+    "retained_count": 1129,
     "shrink_guard_ratio": 0.2,
     "failed_pool_size_before": 5000,
     "failed_pool_due": 360,
-    "failed_pool_retested": 355,
-    "failed_pool_promoted": 5,
-    "failed_pool_added": 286,
-    "failed_pool_evicted_active": 35,
-    "failed_pool_pruned": 281,
+    "failed_pool_retested": 347,
+    "failed_pool_promoted": 13,
+    "failed_pool_added": 311,
+    "failed_pool_evicted_active": 50,
+    "failed_pool_pruned": 298,
     "failed_pool_size": 5000,
     "stage1_tested": 1800,
-    "stage1_passed": 1098,
-    "stage2_tested": 1098,
-    "stage2_stable": 1064,
+    "stage1_passed": 1138,
+    "stage2_tested": 1138,
+    "stage2_stable": 1111,
     "interface_mode": "auto",
     "direct_control": {
       "status": "passed",
@@ -928,20 +924,20 @@
     }
   },
   "node_quality": {
-    "candidates": 15347,
+    "candidates": 17311,
     "tested": 1800,
-    "verified": 1007,
-    "fast": 1071,
-    "stable": 1007,
-    "failed": 793,
-    "not_tested": 13547,
-    "not_tested_budget": 13547,
-    "failed_probe": 726,
-    "below_quality_threshold": 67,
-    "dropped": 793,
+    "verified": 1081,
+    "fast": 1118,
+    "stable": 1081,
+    "failed": 719,
+    "not_tested": 15511,
+    "not_tested_budget": 15511,
+    "failed_probe": 682,
+    "below_quality_threshold": 37,
+    "dropped": 719,
     "published": 800,
-    "success_rate": 0.5824074074074074,
-    "renamed_duplicates": 56
+    "success_rate": 0.6129629629629629,
+    "renamed_duplicates": 58
   },
   "limitations": [
     "HTTP(S) checks only fetch and parse the configured source.",
