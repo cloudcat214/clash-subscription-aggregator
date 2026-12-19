@@ -1417,6 +1417,20 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+- name: '[share-daily-node] SG-HTTP-33'
+  type: http
+  server: 154.26.138.240
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] SG-HTTP-34'
+  type: http
+  server: 185.250.38.135
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
 - name: '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   password: 'null'
   port: 443
@@ -3131,24 +3145,6 @@ proxies:
     path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed
     headers:
       Host: ccc.010304.xyz
-- name: '[cbusifabcap-clashmeta] 🇨🇭CH_22|799KB/s|P002-260618'
-  password: None
-  port: 443
-  server: 31.7.62.50
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: '[ermaozi-subscribe] 🇮🇪IE_3|2.8MB/s|P002-260618'
-  password: None
-  port: 443
-  server: 149.88.96.1
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
 proxy-groups:
 - name: PROXY
   type: select
@@ -3337,6 +3333,8 @@ proxy-groups:
   - '[share-daily-node] SG-HTTP-24'
   - '[share-daily-node] SG-HTTP-27'
   - '[share-daily-node] SG-HTTP-30'
+  - '[share-daily-node] SG-HTTP-33'
+  - '[share-daily-node] SG-HTTP-34'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 12'
   - '[ermaozi-subscribe] 🇩🇰DK_1|1.2MB/s'
@@ -3552,8 +3550,6 @@ proxy-groups:
   - '[share-daily-node] GE-HTTP-01'
   - '[cbusifabcap-clashmeta] 🇨🇦CA_33|925KB/s|R002-260618'
   - '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-9'
-  - '[cbusifabcap-clashmeta] 🇨🇭CH_22|799KB/s|P002-260618'
-  - '[ermaozi-subscribe] 🇮🇪IE_3|2.8MB/s|P002-260618'
 - name: AUTO
   type: url-test
   proxies: &id001
@@ -3740,6 +3736,8 @@ proxy-groups:
   - '[share-daily-node] SG-HTTP-24'
   - '[share-daily-node] SG-HTTP-27'
   - '[share-daily-node] SG-HTTP-30'
+  - '[share-daily-node] SG-HTTP-33'
+  - '[share-daily-node] SG-HTTP-34'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 12'
   - '[ermaozi-subscribe] 🇩🇰DK_1|1.2MB/s'
@@ -3955,8 +3953,6 @@ proxy-groups:
   - '[share-daily-node] GE-HTTP-01'
   - '[cbusifabcap-clashmeta] 🇨🇦CA_33|925KB/s|R002-260618'
   - '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-9'
-  - '[cbusifabcap-clashmeta] 🇨🇭CH_22|799KB/s|P002-260618'
-  - '[ermaozi-subscribe] 🇮🇪IE_3|2.8MB/s|P002-260618'
   url: https://www.gstatic.com/generate_204
   timeout: 5000
   interval: 600

@@ -3,6 +3,152 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+- name: '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-3'
+  type: vless
+  server: www.speedtest.net
+  port: 443
+  uuid: 85550ebf-fd43-42dd-9801-bda528fea2fc
+  tls: true
+  sni: wallweb5.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wallweb5.pages.dev
+- name: '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-4'
+  type: vless
+  server: 104.17.147.22
+  port: 443
+  uuid: bf20cf5a-30c1-4022-9bcb-ba798ad51531
+  tls: true
+  sni: wallweb7.pages.dev
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: wallweb7.pages.dev
+- name: '[anaer-sub] 中国 017'
+  type: vmess
+  network: ws
+  server: 8.222.172.146
+  port: 54327
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: 8.222.172.146
+    path: /pages
+- name: '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-5'
+  type: vless
+  server: spacex.com
+  port: 443
+  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
+  tls: true
+  sni: wallweb6.pages.dev
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: wallweb6.pages.dev
+- name: '[snapdragon-systemproxy] 🇸🇬 SG_139_0@138'
+  server: 8.216.19.169
+  type: ss
+  country: 🇸🇬 SG
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+- name: '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]'
+  type: vless
+  server: 172.66.44.133
+  port: 443
+  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
+  tls: true
+  sni: web-tomcat.pages.dev
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: web-tomcat.pages.dev
+- name: '[cbusifabcap-uri] 🇫🇷FR_10|451KB/s|M003-260806'
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  tls: true
+  sni: rAyAn-007.mAxImA.DpDnS.OrG
+  network: ws
+  alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  ws-opts:
+    path: /
+    headers:
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
+- name: '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-2'
+  type: vless
+  server: 172.66.44.133
+  port: 443
+  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
+  tls: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: web-tomcat.pages.dev
+- name: '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-3'
+  type: vless
+  server: 172.66.47.123
+  port: 443
+  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
+  tls: true
+  sni: web-tomcat.pages.dev
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: web-tomcat.pages.dev
+- name: '[zhuhaiuk-free-nodes] NL - zhuhai.uk 05'
+  type: http
+  server: 89.150.35.94
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 89.150.35.94
+  skip-cert-verify: true
+- name: '[cbusifabcap-uri] 🇫🇷FR_3|296KB/s|B007-260618'
+  type: vless
+  server: 172.67.235.78
+  port: 443
+  uuid: 775c9d67-2ef3-47e8-8e23-656b68333da8
+  tls: true
+  sni: web-flow-263808-gw.poryya22o.workers.dev
+  network: ws
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  ws-opts:
+    path: /1e0b190b5bbf9d36?ed=2560
+    headers:
+      Host: web-flow-263808-gw.poryya22o.workers.dev
+- name: '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-4'
+  type: vless
+  server: web-tomcat.pages.dev
+  port: 443
+  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
+  tls: true
+  sni: web-tomcat.pages.dev
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: web-tomcat.pages.dev
 - name: '[snapdragon-systemproxy] 🇪🇸ES_08_0@7'
   server: 5.188.181.201
   type: ss
@@ -74,56 +220,6 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: '[igareck-vless] 🇩🇪 Germany, Frankfurt am Main | [BL]-3'
-  type: vless
-  server: 55661dt.nl9.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  tls: true
-  sni: 55661dt.nl9.hopnode.icu
-  network: tcp
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-- name: '[share-daily-node] TW-HTTP-01'
-  type: http
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  port: 1443
-  udp: true
-  tls: true
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-- name: '[igareck-vless] 🇩🇪 Germany, Frankfurt am Main | [BL]-4'
-  type: vless
-  server: a5f590g.nl26.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  tls: true
-  sni: a5f590g.nl26.hopnode.icu
-  network: grpc
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
-  reality-opts:
-    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-    short-id: fc8e5fe34703dbb7
-- name: '[igareck-vless] 🇩🇪 Germany, Frankfurt am Main | [BL]-5'
-  type: vless
-  server: a5f590g.nl9.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  tls: true
-  sni: a5f590g.nl9.hopnode.icu
-  network: grpc
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
-  reality-opts:
-    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-    short-id: fc8e5fe34703dbb7
 - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 03'
   type: http
   server: 137.175.22.41
@@ -274,19 +370,6 @@ proxies:
   tls: false
   servername: 159.195.207.238
   network: tcp
-- name: '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | E80688'
-  server: bdc5a0t.lt3.h1clayd.click
-  port: 443
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  servername: bdc5a0t.lt3.h1clayd.click
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  client-fingerprint: chrome
-  network: tcp
 - name: '[snapdragon-systemproxy] 🇬🇧GB_26_1@25'
   server: 141.98.101.182
   type: ss
@@ -332,25 +415,6 @@ proxies:
     short-id: f98843107912e782
   client-fingerprint: firefox
   network: tcp
-- type: wireguard
-  name: '[ovmvo-permanent] 🇨🇳 092  | ⬇️ 3MB/s'
-  server: 162.159.192.17
-  port: 934
-  private-key: 6NcXfVkz/AfkMIQpiUZEwwczmJjKVl1Bc6jJT1ssumg=
-  udp: true
-  ip: 172.16.0.2/32
-  reserved:
-  - 17
-  - 102
-  - 140
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  mtu: 1380
-  keepalive: '25'
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-  persistent-keepalive: '25'
 - name: '[snapdragon-systemproxy] 🇬🇧GB_25_1@24'
   server: 82.38.31.210
   type: ss
@@ -442,20 +506,6 @@ proxies:
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
   sni: 159.195.207.238
   network: tcp
-- name: '[share-daily-node] AT-VLESS-01'
-  type: vless
-  server: bdc5a0t.lt3.h1clayd.click
-  port: 443
-  udp: true
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  network: tcp
-  tls: true
-  servername: bdc5a0t.lt3.h1clayd.click
-  client-fingerprint: firefox
-  host: bdc5a0t.lt3.h1clayd.click
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
 - name: '[mahdibland-eternity] 🇺🇸US-172.111.38.72-0232 | 38.77MB'
   server: 172.111.38.72
   port: 19999
@@ -771,20 +821,6 @@ proxies:
   tls: true
   sni: 178.248.73.58
   skip-cert-verify: true
-- type: vless
-  name: '[free18-clash] 🇨🇾_塞浦路斯 (3)'
-  server: bdc5a0t.lt3.h1clayd.click
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  servername: bdc5a0t.lt3.h1clayd.click
-  sni: bdc5a0t.lt3.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
 - name: '[au1rxx-free-vpn-subscriptions] hysteria2-1827534250'
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -1481,20 +1517,6 @@ proxies:
   skip-cert-verify: true
   sni: ''
   type: hysteria2
-- type: vless
-  name: '[free18-clash] 🇨🇾_塞浦路斯 (3)#2'
-  server: bdc5a0t.lt4.h1clayd.click
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  servername: bdc5a0t.lt4.h1clayd.click
-  sni: bdc5a0t.lt4.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
 - name: '[ermaozi-subscribe] @VPsave'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
@@ -1645,13 +1667,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-1853331407'
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https://t.me/wangcai2�
-  type: hysteria2
 - name: '[ermaozi-subscribe] NL_speednode_0021'
   password: None
   port: 9002
@@ -1673,13 +1688,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-1853331601'
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https://t.me/wangcai2üáüá
-  type: hysteria2
 - name: '[cbusifabcap-uri] 🇩🇪DE_12|68KB/s|A004-260618'
   type: hysteria2
   server: 128.254.186.163
@@ -1717,18 +1725,6 @@ proxies:
   skip-cert-verify: true
   sni: ''
   type: hysteria2
-- name: '[ermaozi-subscribe] ProxyPool | 🇳🇱 荷兰 | NLD 4'
-  server: 201.34.142.108
-  port: 443
-  type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  tls: true
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /assets/nlrelay01/
-    mode: auto
-  udp: true
 - name: '[anaer-sub] 以色列 001'
   type: vmess
   network: tcp
@@ -1738,27 +1734,12 @@ proxies:
   udp: true
   alterId: 0
   cipher: auto
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-1828371269'
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https://t.me/wangcai2🇨🇳
-  type: hysteria2
 - name: '[chengaopan-base64] @VPsave'
   type: hysteria2
   server: 91.211.27.231
   port: 42848
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   tls: true
-- name: '[cbusifabcap-uri] ❓Other_7|237KB/s|A004-260618'
-  type: hysteria2
-  server: 202.146.222.29
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  tls: true
-  sni: https://t.me/wangcai2ð\x9f\x87¨ð\x9f\x87³
-  skip-cert-verify: true
 - alpn:
   - h3
   name: '[ermaozi-subscribe] @OutlineReleasedKey #6'
@@ -1802,14 +1783,6 @@ proxies:
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- cipher: aes-256-cfb
-  name: '[cbusifabcap-clashmeta] 🇪🇸ES_3|76KB/s|M003-260806'
-  password: a3GFYt36Sm82Vys9
-  port: 9000
-  server: 5.188.181.201
-  sub_tag: M003-260806
-  type: ss
-  udp: true
 - name: '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | B03ACD'
   server: 208.69.78.133
   port: 443
@@ -1964,14 +1937,6 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: '[cbusifabcap-uri] ❓Other_24|144KB/s|A004-260618'
-  type: hysteria2
-  server: 202.146.222.29
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  tls: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%e2%81%bf%c3%9f%c2%ab%e2%81%bf%c3%9f
-  skip-cert-verify: true
 - name: '[zhuhaiuk-free-nodes] HK - zhuhai.uk#3'
   type: http
   server: fan.240104.xyz
@@ -1992,27 +1957,6 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-1991166023'
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2%25ef%25a3%25bf%25c3%25bc%25c3%25a1
-  type: hysteria2
-- down: ''
-  fingerprint: ''
-  name: '[cbusifabcap-clashmeta] ❓Other_24|144KB/s|A004-260618'
-  obfs: ''
-  obfs-password: ''
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%e2%81%bf%c3%9f%c2%ab%e2%81%bf%c3%9f
-  sub_tag: A004-260618
-  type: hysteria2
-  up: ''
-  udp: true
 - alterId: '0'
   cipher: auto
   name: '[cbusifabcap-clashmeta] ❓Other_25|233KB/s|S004-260618'
@@ -2028,13 +1972,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: community.fastly.steamstatic.com
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2041507569'
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2%25e2%2589%25a1%25c6%2592%25c3%25a7
-  type: hysteria2
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -2061,13 +1998,6 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2047304612'
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https://t.me/wangcai2\x9f\x87\x9f\x87
-  type: hysteria2
 - name: '[au1rxx-free-vpn-subscriptions] hysteria2-2052923665'
   password: oracle_hy2_pass_2026
   port: 8443
@@ -5742,7 +5672,7 @@ proxies:
   sni: promo.betust.net
   tls: false
   type: hysteria2
-- name: '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-3'
+- name: '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-3#2'
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -6922,140 +6852,72 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-3#2'
-  type: vless
-  server: www.speedtest.net
-  port: 443
-  uuid: 85550ebf-fd43-42dd-9801-bda528fea2fc
-  tls: true
-  sni: wallweb5.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb5.pages.dev
-- name: '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-4'
-  type: vless
-  server: 104.17.147.22
-  port: 443
-  uuid: bf20cf5a-30c1-4022-9bcb-ba798ad51531
-  tls: true
-  sni: wallweb7.pages.dev
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb7.pages.dev
-- name: '[anaer-sub] 中国 017'
-  type: vmess
-  network: ws
-  server: 8.222.172.146
-  port: 54327
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: 8.222.172.146
-    path: /pages
-- name: '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-5'
-  type: vless
-  server: spacex.com
-  port: 443
-  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
-  tls: true
-  sni: wallweb6.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: wallweb6.pages.dev
-- name: '[snapdragon-systemproxy] 🇸🇬 SG_139_0@138'
-  server: 8.216.19.169
-  type: ss
-  country: 🇸🇬 SG
-  port: 5555
-  password: '123456'
-  cipher: aes-256-gcm
-- name: '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]'
-  type: vless
-  server: 172.66.44.133
-  port: 443
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
-  tls: true
-  sni: web-tomcat.pages.dev
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: web-tomcat.pages.dev
-- name: '[cbusifabcap-uri] 🇫🇷FR_10|451KB/s|M003-260806'
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
-  tls: true
-  sni: rAyAn-007.mAxImA.DpDnS.OrG
-  network: ws
-  alpn:
-  - http/1.1
-  client-fingerprint: unsafe
-  ws-opts:
-    path: /
-    headers:
-      Host: rAyAn-007.mAxImA.DpDnS.OrG
-- name: '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-2'
-  type: vless
-  server: 172.66.44.133
-  port: 443
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
-  tls: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: web-tomcat.pages.dev
-- name: '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-3'
-  type: vless
-  server: 172.66.47.123
-  port: 443
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
-  tls: true
-  sni: web-tomcat.pages.dev
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: web-tomcat.pages.dev
-- name: '[zhuhaiuk-free-nodes] NL - zhuhai.uk 05'
+- name: '[zhuhaiuk-free-nodes] FR - zhuhai.uk#3'
   type: http
-  server: 89.150.35.94
-  port: 443
+  server: 80.15.99.54
+  port: 8090
+  tls: true
+  sni: 80.15.99.54
+  skip-cert-verify: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: '[cbusifabcap-clashmeta] ❓Other_31|90KB/s|M003-260806'
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: 23.162.200.198
+- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 3444'
+  type: vless
+  server: 38.91.101.196
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: ios
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[snapdragon-systemproxy] 🇪🇸ES_12_0@11'
+  server: 5.188.181.201
+  type: ss
+  country: 🇪🇸ES
+  port: 9025
+  password: XPtzA9sCug3SPR4c
+  cipher: aes-256-cfb
+- name: '[zhuhaiuk-free-nodes] ES - zhuhai.uk 02'
+  type: http
+  server: 80.24.34.107
+  port: 8090
   username: 'null'
   password: 'null'
   tls: true
-  sni: 89.150.35.94
   skip-cert-verify: true
-- name: '[cbusifabcap-uri] 🇫🇷FR_3|296KB/s|B007-260618'
+- name: '[share-daily-node] TW-VLESS-01'
   type: vless
-  server: 172.67.235.78
+  server: 5d0319t.nl7.h1clayd.click
   port: 443
-  uuid: 775c9d67-2ef3-47e8-8e23-656b68333da8
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: tcp
   tls: true
-  sni: web-flow-263808-gw.poryya22o.workers.dev
-  network: ws
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  ws-opts:
-    path: /1e0b190b5bbf9d36?ed=2560
-    headers:
-      Host: web-flow-263808-gw.poryya22o.workers.dev
-- name: '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-4'
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- name: '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-5'
   type: vless
   server: web-tomcat.pages.dev
   port: 443
@@ -7063,26 +6925,196 @@ proxies:
   tls: true
   sni: web-tomcat.pages.dev
   network: ws
-  client-fingerprint: chrome
+  client-fingerprint: edge
   ws-opts:
     path: /
     headers:
       Host: web-tomcat.pages.dev
+- alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  name: '[cbusifabcap-clashmeta] 🇫🇷FR_10|451KB/s|M003-260806'
+  network: ws
+  port: 443
+  server: 188.114.98.0
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  ws-opts:
+    headers:
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/41.0.2272.118 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: rAyAn-007.mAxImA.DpDnS.OrG
+- name: '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-6'
+  type: vless
+  server: web-tomcat.pages.dev
+  port: 443
+  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
+  tls: true
+  sni: web-tomcat.pages.dev
+  network: ws
+  client-fingerprint: firefox
+  ws-opts:
+    path: /
+    headers:
+      Host: web-tomcat.pages.dev
+- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2136241896'
+  password: f87376e17da040ed04c9665ce8972930
+  port: 50160
+  server: 138.2.73.238
+  skip-cert-verify: true
+  sni: www.bing.com,sg
+  type: hysteria2
+- name: '[cbusifabcap-uri] 🇫🇷FR_6|357KB/s|M003-260806'
+  type: vless
+  server: 104.21.209.174
+  port: 443
+  uuid: 92720ee3-27b3-4204-ad2f-d5c8570a4404
+  tls: true
+  sni: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
+  network: ws
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  ws-opts:
+    path: /0df6c30383d404f8?ed=2560
+    headers:
+      Host: auth-api-fbb93f-gw.dev-team-63276e.workers.dev
+- name: '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-7'
+  type: vless
+  server: web-tomcat.pages.dev
+  port: 443
+  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
+  tls: true
+  network: ws
+  client-fingerprint: chrome
+- name: '[zhuhaiuk-free-nodes] NL - zhuhai.uk 11'
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: '[cbusifabcap-clashmeta] 🇫🇷FR_3|296KB/s|B007-260618'
+  network: ws
+  port: 443
+  server: 172.67.235.78
+  sub_tag: B007-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 775c9d67-2ef3-47e8-8e23-656b68333da8
+  ws-opts:
+    headers:
+      Host: web-flow-263808-gw.poryya22o.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/68.0.3440.75 Safari/537.36
+    path: /1e0b190b5bbf9d36
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+  xudp: true
+  packet-encoding: xudp
+  servername: web-flow-263808-gw.poryya22o.workers.dev
+- type: vless
+  name: '[free18-clash] 🇩🇪_德国 (13)'
+  server: 153.56.229.45
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  servername: db66aft.ch1.h1clayd.click
+  sni: db66aft.ch1.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: 8e80a263986b5eac
+- name: '[pawdroid-free-servers] 美国+CloudFlare节点'
+  type: vless
+  server: 190.93.244.166
+  port: 2096
+  uuid: b2853d19-fada-44dc-8d44-967d1af122e0
+  tls: true
+  sni: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /eyJqdW5rIjoiWmFzVk5rd2siLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyYTAyOjg5ODoxNDY6NjQ6Ol0iXX0=
+    headers:
+      Host: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
+- name: '[share-daily-node] SG-HTTP-33'
+  type: http
+  server: 154.26.138.240
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- cipher: aes-256-gcm
+  name: '[au1rxx-free-vpn-subscriptions] shadowsocks-2072887494'
+  password: '123456'
+  port: 5555
+  server: 8.209.253.213
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '[cbusifabcap-clashmeta] 🇨🇦CA_1|82KB/s|M003-260806'
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: /?telegram---planb_net---planb_net---planb_net---planb_net
+- name: '[share-daily-node] SG-HTTP-34'
+  type: http
+  server: 185.250.38.135
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - DIRECT
+  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-3'
+  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-4'
+  - '[anaer-sub] 中国 017'
+  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-5'
+  - '[snapdragon-systemproxy] 🇸🇬 SG_139_0@138'
+  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]'
+  - '[cbusifabcap-uri] 🇫🇷FR_10|451KB/s|M003-260806'
+  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-2'
+  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-3'
+  - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 05'
+  - '[cbusifabcap-uri] 🇫🇷FR_3|296KB/s|B007-260618'
+  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-4'
   - '[snapdragon-systemproxy] 🇪🇸ES_08_0@7'
   - '[igareck-vless] 🇩🇪 Germany, Falkenstein | 🌐 | [BL]-3'
   - '[free-v2ray-verified-clash] DE 🇩🇪 | @Raydikalx | 21C5E6'
   - '[igareck-vless] 🇩🇪 Germany, Falkenstein | 🌐 | [BL]-37'
   - '[igareck-vless] 🇩🇪 Germany, Falkenstein | 🌐 | [BL]-38'
   - '[igareck-vless] 🇩🇪 Germany, Falkenstein | 🌐 | [BL]-39'
-  - '[igareck-vless] 🇩🇪 Germany, Frankfurt am Main | [BL]-3'
-  - '[share-daily-node] TW-HTTP-01'
-  - '[igareck-vless] 🇩🇪 Germany, Frankfurt am Main | [BL]-4'
-  - '[igareck-vless] 🇩🇪 Germany, Frankfurt am Main | [BL]-5'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 03'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
   - '[au1rxx-free-vpn-subscriptions] shadowsocks-1827968888'
@@ -7101,12 +7133,10 @@ proxy-groups:
   - '[ermaozi-subscribe] 🇬🇧[www.v2nodes.com] ss-GB-9184...'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1853488203'
   - '[free-v2ray-verified-clash] DE 🇩🇪 | @Raydikalx | FC8D07'
-  - '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | E80688'
   - '[snapdragon-systemproxy] 🇬🇧GB_26_1@25'
   - '[cbusifabcap-clashmeta] 🇨🇦CA_8|605KB/s|A004-260618'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2064837222'
   - '[free-v2ray-verified-clash] CA 🇨🇦 | @Raydikalx | 31AC44'
-  - '[ovmvo-permanent] 🇨🇳 092  | ⬇️ 3MB/s'
   - '[snapdragon-systemproxy] 🇬🇧GB_25_1@24'
   - '[ovmvo-permanent] 🇺🇸 076  | ⬇️ 4MB/s'
   - '[snapdragon-systemproxy] 🇸🇬 SG_111_1@110'
@@ -7116,7 +7146,6 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] ❓Other_32|171KB/s|A004-260618'
   - '[cbusifabcap-clashmeta] ❓Other_39|215KB/s|A004-260618'
   - '[cbusifabcap-uri] 🇩🇪DE_6|215KB/s|A004-260618'
-  - '[share-daily-node] AT-VLESS-01'
   - '[mahdibland-eternity] 🇺🇸US-172.111.38.72-0232 | 38.77MB'
   - '[share-daily-node] FR-HTTP-04'
   - '[pawdroid-free-servers] 加拿大+V2CROSS.COM'
@@ -7157,7 +7186,6 @@ proxy-groups:
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2770'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2772'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk 02'
-  - '[free18-clash] 🇨🇾_塞浦路斯 (3)'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1827534250'
   - '[cbusifabcap-clashmeta] ❓Other_10|408KB/s'
   - '[snapdragon-systemproxy] 🇨🇦CA_03_0@2'
@@ -7243,7 +7271,6 @@ proxy-groups:
   - '[ermaozi-subscribe] 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 07'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2073819437'
-  - '[free18-clash] 🇨🇾_塞浦路斯 (3)#2'
   - '[ermaozi-subscribe] @VPsave'
   - '[free-v2ray-verified-clash] CA 🇨🇦 | @Raydikalx | 00DD16'
   - '[zhuhaiuk-free-nodes] FR - zhuhai.uk'
@@ -7264,25 +7291,19 @@ proxy-groups:
   - '[snapdragon-systemproxy] 🇸🇬 SG_102_0@101'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1832880276'
   - '[ermaozi-subscribe] NL_speednode_0019'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-1853331407'
   - '[ermaozi-subscribe] NL_speednode_0021'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1050'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-1853331601'
   - '[cbusifabcap-uri] 🇩🇪DE_12|68KB/s|A004-260618'
   - '[ermaozi-subscribe] NL_speednode_0022'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1854030136'
   - '[cbusifabcap-uri] 🇩🇪DE_15|946KB/s|M003-260806'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1854131186'
-  - '[ermaozi-subscribe] ProxyPool | 🇳🇱 荷兰 | NLD 4'
   - '[anaer-sub] 以色列 001'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-1828371269'
   - '[chengaopan-base64] @VPsave'
-  - '[cbusifabcap-uri] ❓Other_7|237KB/s|A004-260618'
   - '[ermaozi-subscribe] @OutlineReleasedKey #6'
   - '[free-v2ray-verified-clash] BR 🇧🇷 | @Raydikalx | 0248DF'
   - '[ovmvo-permanent] 🇨🇳 035  | ⬇️ 2KB/s'
   - '[surfboardv2ray-eternity] 🇸🇬SG-68.183.227.45-4086 | 16.255MB'
-  - '[cbusifabcap-clashmeta] 🇪🇸ES_3|76KB/s|M003-260806'
   - '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | B03ACD'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1827145791'
   - '[cbusifabcap-clashmeta] ❓Other_11|209KB/s|M003-260806'
@@ -7301,17 +7322,12 @@ proxy-groups:
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2063831137'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828371657'
   - '[cbusifabcap-clashmeta] ❓Other_19|342KB/s|A004-260618'
-  - '[cbusifabcap-uri] ❓Other_24|144KB/s|A004-260618'
   - '[zhuhaiuk-free-nodes] HK - zhuhai.uk#3'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1901880718'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-1991166023'
-  - '[cbusifabcap-clashmeta] ❓Other_24|144KB/s|A004-260618'
   - '[cbusifabcap-clashmeta] ❓Other_25|233KB/s|S004-260618'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2041507569'
   - '[cbusifabcap-clashmeta] ❓Other_2|211KB/s|S004-260618'
   - '[zhuhaiuk-free-nodes] LV - zhuhai.uk'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2047304612'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2052923665'
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk#3'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2060961657'
@@ -7723,7 +7739,7 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] BR - zhuhai.uk'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1856442510'
   - '[ermaozi-subscribe] @vpnbaz'
-  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-3'
+  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-3#2'
   - '[pawdroid-free-servers] 新西兰+V2CROSS.COM'
   - '[snapdragon-systemproxy] 🇬🇧GB_30_1@29'
   - '[chengaopan-base64] @vpnbaz'
@@ -7861,31 +7877,47 @@ proxy-groups:
   - '[free18-clash] 🇩🇪_德国 (31)'
   - '[share-daily-node] SG-HTTP-30'
   - '[share-daily-node] SG-HTTP-32'
-  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-3#2'
-  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-4'
-  - '[anaer-sub] 中国 017'
-  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-5'
-  - '[snapdragon-systemproxy] 🇸🇬 SG_139_0@138'
-  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]'
-  - '[cbusifabcap-uri] 🇫🇷FR_10|451KB/s|M003-260806'
-  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-2'
-  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-3'
-  - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 05'
-  - '[cbusifabcap-uri] 🇫🇷FR_3|296KB/s|B007-260618'
-  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-4'
+  - '[zhuhaiuk-free-nodes] FR - zhuhai.uk#3'
+  - '[cbusifabcap-clashmeta] ❓Other_31|90KB/s|M003-260806'
+  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 3444'
+  - '[snapdragon-systemproxy] 🇪🇸ES_12_0@11'
+  - '[zhuhaiuk-free-nodes] ES - zhuhai.uk 02'
+  - '[share-daily-node] TW-VLESS-01'
+  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-5'
+  - '[cbusifabcap-clashmeta] 🇫🇷FR_10|451KB/s|M003-260806'
+  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-6'
+  - '[au1rxx-free-vpn-subscriptions] hysteria2-2136241896'
+  - '[cbusifabcap-uri] 🇫🇷FR_6|357KB/s|M003-260806'
+  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-7'
+  - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 11'
+  - '[cbusifabcap-clashmeta] 🇫🇷FR_3|296KB/s|B007-260618'
+  - '[free18-clash] 🇩🇪_德国 (13)'
+  - '[pawdroid-free-servers] 美国+CloudFlare节点'
+  - '[share-daily-node] SG-HTTP-33'
+  - '[au1rxx-free-vpn-subscriptions] shadowsocks-2072887494'
+  - '[cbusifabcap-clashmeta] 🇨🇦CA_1|82KB/s|M003-260806'
+  - '[share-daily-node] SG-HTTP-34'
 - name: AUTO
   type: url-test
   proxies: &id001
+  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-3'
+  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-4'
+  - '[anaer-sub] 中国 017'
+  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-5'
+  - '[snapdragon-systemproxy] 🇸🇬 SG_139_0@138'
+  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]'
+  - '[cbusifabcap-uri] 🇫🇷FR_10|451KB/s|M003-260806'
+  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-2'
+  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-3'
+  - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 05'
+  - '[cbusifabcap-uri] 🇫🇷FR_3|296KB/s|B007-260618'
+  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-4'
   - '[snapdragon-systemproxy] 🇪🇸ES_08_0@7'
   - '[igareck-vless] 🇩🇪 Germany, Falkenstein | 🌐 | [BL]-3'
   - '[free-v2ray-verified-clash] DE 🇩🇪 | @Raydikalx | 21C5E6'
   - '[igareck-vless] 🇩🇪 Germany, Falkenstein | 🌐 | [BL]-37'
   - '[igareck-vless] 🇩🇪 Germany, Falkenstein | 🌐 | [BL]-38'
   - '[igareck-vless] 🇩🇪 Germany, Falkenstein | 🌐 | [BL]-39'
-  - '[igareck-vless] 🇩🇪 Germany, Frankfurt am Main | [BL]-3'
-  - '[share-daily-node] TW-HTTP-01'
-  - '[igareck-vless] 🇩🇪 Germany, Frankfurt am Main | [BL]-4'
-  - '[igareck-vless] 🇩🇪 Germany, Frankfurt am Main | [BL]-5'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 03'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
   - '[au1rxx-free-vpn-subscriptions] shadowsocks-1827968888'
@@ -7904,12 +7936,10 @@ proxy-groups:
   - '[ermaozi-subscribe] 🇬🇧[www.v2nodes.com] ss-GB-9184...'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1853488203'
   - '[free-v2ray-verified-clash] DE 🇩🇪 | @Raydikalx | FC8D07'
-  - '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | E80688'
   - '[snapdragon-systemproxy] 🇬🇧GB_26_1@25'
   - '[cbusifabcap-clashmeta] 🇨🇦CA_8|605KB/s|A004-260618'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2064837222'
   - '[free-v2ray-verified-clash] CA 🇨🇦 | @Raydikalx | 31AC44'
-  - '[ovmvo-permanent] 🇨🇳 092  | ⬇️ 3MB/s'
   - '[snapdragon-systemproxy] 🇬🇧GB_25_1@24'
   - '[ovmvo-permanent] 🇺🇸 076  | ⬇️ 4MB/s'
   - '[snapdragon-systemproxy] 🇸🇬 SG_111_1@110'
@@ -7919,7 +7949,6 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] ❓Other_32|171KB/s|A004-260618'
   - '[cbusifabcap-clashmeta] ❓Other_39|215KB/s|A004-260618'
   - '[cbusifabcap-uri] 🇩🇪DE_6|215KB/s|A004-260618'
-  - '[share-daily-node] AT-VLESS-01'
   - '[mahdibland-eternity] 🇺🇸US-172.111.38.72-0232 | 38.77MB'
   - '[share-daily-node] FR-HTTP-04'
   - '[pawdroid-free-servers] 加拿大+V2CROSS.COM'
@@ -7960,7 +7989,6 @@ proxy-groups:
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2770'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2772'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk 02'
-  - '[free18-clash] 🇨🇾_塞浦路斯 (3)'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1827534250'
   - '[cbusifabcap-clashmeta] ❓Other_10|408KB/s'
   - '[snapdragon-systemproxy] 🇨🇦CA_03_0@2'
@@ -8046,7 +8074,6 @@ proxy-groups:
   - '[ermaozi-subscribe] 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 07'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2073819437'
-  - '[free18-clash] 🇨🇾_塞浦路斯 (3)#2'
   - '[ermaozi-subscribe] @VPsave'
   - '[free-v2ray-verified-clash] CA 🇨🇦 | @Raydikalx | 00DD16'
   - '[zhuhaiuk-free-nodes] FR - zhuhai.uk'
@@ -8067,25 +8094,19 @@ proxy-groups:
   - '[snapdragon-systemproxy] 🇸🇬 SG_102_0@101'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1832880276'
   - '[ermaozi-subscribe] NL_speednode_0019'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-1853331407'
   - '[ermaozi-subscribe] NL_speednode_0021'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1050'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-1853331601'
   - '[cbusifabcap-uri] 🇩🇪DE_12|68KB/s|A004-260618'
   - '[ermaozi-subscribe] NL_speednode_0022'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1854030136'
   - '[cbusifabcap-uri] 🇩🇪DE_15|946KB/s|M003-260806'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1854131186'
-  - '[ermaozi-subscribe] ProxyPool | 🇳🇱 荷兰 | NLD 4'
   - '[anaer-sub] 以色列 001'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-1828371269'
   - '[chengaopan-base64] @VPsave'
-  - '[cbusifabcap-uri] ❓Other_7|237KB/s|A004-260618'
   - '[ermaozi-subscribe] @OutlineReleasedKey #6'
   - '[free-v2ray-verified-clash] BR 🇧🇷 | @Raydikalx | 0248DF'
   - '[ovmvo-permanent] 🇨🇳 035  | ⬇️ 2KB/s'
   - '[surfboardv2ray-eternity] 🇸🇬SG-68.183.227.45-4086 | 16.255MB'
-  - '[cbusifabcap-clashmeta] 🇪🇸ES_3|76KB/s|M003-260806'
   - '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | B03ACD'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1827145791'
   - '[cbusifabcap-clashmeta] ❓Other_11|209KB/s|M003-260806'
@@ -8104,17 +8125,12 @@ proxy-groups:
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2063831137'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828371657'
   - '[cbusifabcap-clashmeta] ❓Other_19|342KB/s|A004-260618'
-  - '[cbusifabcap-uri] ❓Other_24|144KB/s|A004-260618'
   - '[zhuhaiuk-free-nodes] HK - zhuhai.uk#3'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1901880718'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-1991166023'
-  - '[cbusifabcap-clashmeta] ❓Other_24|144KB/s|A004-260618'
   - '[cbusifabcap-clashmeta] ❓Other_25|233KB/s|S004-260618'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2041507569'
   - '[cbusifabcap-clashmeta] ❓Other_2|211KB/s|S004-260618'
   - '[zhuhaiuk-free-nodes] LV - zhuhai.uk'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2047304612'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2052923665'
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk#3'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2060961657'
@@ -8526,7 +8542,7 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] BR - zhuhai.uk'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1856442510'
   - '[ermaozi-subscribe] @vpnbaz'
-  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-3'
+  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-3#2'
   - '[pawdroid-free-servers] 新西兰+V2CROSS.COM'
   - '[snapdragon-systemproxy] 🇬🇧GB_30_1@29'
   - '[chengaopan-base64] @vpnbaz'
@@ -8664,18 +8680,26 @@ proxy-groups:
   - '[free18-clash] 🇩🇪_德国 (31)'
   - '[share-daily-node] SG-HTTP-30'
   - '[share-daily-node] SG-HTTP-32'
-  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-3#2'
-  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-4'
-  - '[anaer-sub] 中国 017'
-  - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-5'
-  - '[snapdragon-systemproxy] 🇸🇬 SG_139_0@138'
-  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]'
-  - '[cbusifabcap-uri] 🇫🇷FR_10|451KB/s|M003-260806'
-  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-2'
-  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-3'
-  - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 05'
-  - '[cbusifabcap-uri] 🇫🇷FR_3|296KB/s|B007-260618'
-  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-4'
+  - '[zhuhaiuk-free-nodes] FR - zhuhai.uk#3'
+  - '[cbusifabcap-clashmeta] ❓Other_31|90KB/s|M003-260806'
+  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 3444'
+  - '[snapdragon-systemproxy] 🇪🇸ES_12_0@11'
+  - '[zhuhaiuk-free-nodes] ES - zhuhai.uk 02'
+  - '[share-daily-node] TW-VLESS-01'
+  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-5'
+  - '[cbusifabcap-clashmeta] 🇫🇷FR_10|451KB/s|M003-260806'
+  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-6'
+  - '[au1rxx-free-vpn-subscriptions] hysteria2-2136241896'
+  - '[cbusifabcap-uri] 🇫🇷FR_6|357KB/s|M003-260806'
+  - '[igareck-vless] 🇨🇦 Canada, Toronto | [BL]-7'
+  - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 11'
+  - '[cbusifabcap-clashmeta] 🇫🇷FR_3|296KB/s|B007-260618'
+  - '[free18-clash] 🇩🇪_德国 (13)'
+  - '[pawdroid-free-servers] 美国+CloudFlare节点'
+  - '[share-daily-node] SG-HTTP-33'
+  - '[au1rxx-free-vpn-subscriptions] shadowsocks-2072887494'
+  - '[cbusifabcap-clashmeta] 🇨🇦CA_1|82KB/s|M003-260806'
+  - '[share-daily-node] SG-HTTP-34'
   url: https://www.gstatic.com/generate_204
   timeout: 5000
   interval: 600
