@@ -1437,6 +1437,13 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
+- name: '[share-daily-node] DE-HTTP-17'
+  type: http
+  server: 185.44.107.166
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
 - name: '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   password: 'null'
   port: 443
@@ -1797,13 +1804,6 @@ proxies:
   type: http
   server: 118.184.140.90
   port: 58764
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '[share-daily-node] DE-HTTP-28'
-  type: http
-  server: 185.44.107.166
-  port: 443
   udp: true
   tls: true
   skip-cert-verify: true
@@ -2630,6 +2630,15 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[share-daily-node] DE-HTTP-28'
+  type: http
+  server: 167.172.172.190
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: testuser1
+  password: e4b72b531a2d10900519
 - name: '[ermaozi-subscribe] 🇫🇷FR_2|2.3MB/s'
   port: 9443
   server: 213.139.9.142
@@ -3130,13 +3139,6 @@ proxies:
   skip-cert-verify: false
   username: testuser1
   password: e4b72b531a2d10900519
-- name: '[share-daily-node] ID-HTTP-02'
-  type: http
-  server: 103.87.68.146
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXY
   type: select
@@ -3328,6 +3330,7 @@ proxy-groups:
   - '[share-daily-node] SG-HTTP-33'
   - '[share-daily-node] SG-HTTP-34'
   - '[share-daily-node] US-HTTP-03'
+  - '[share-daily-node] DE-HTTP-17'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 12'
   - '[ermaozi-subscribe] 🇩🇰DK_1|1.2MB/s'
@@ -3374,7 +3377,6 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] 🇫🇷FR_7|166KB/s|R002-260618'
   - '[ermaozi-subscribe] 🇨🇦CA_2|2.8MB/s'
   - '[share-daily-node] US-HTTP-01'
-  - '[share-daily-node] DE-HTTP-28'
   - '[share-daily-node] SE-HTTP-03'
   - '[ermaozi-subscribe] 🇲🇰MK_1|3.1MB/s'
   - '[share-daily-node] SE-HTTP-04'
@@ -3477,6 +3479,7 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] 🇨🇭CH_13|1.3MB/s|P002-260618'
   - '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-6'
   - '[cbusifabcap-clashmeta] ❓Other_69|74KB/s|P002-260618'
+  - '[share-daily-node] DE-HTTP-28'
   - '[ermaozi-subscribe] 🇫🇷FR_2|2.3MB/s'
   - '[ermaozi-subscribe] 🇭🇰HK_2|1.0MB/s'
   - '[share-daily-node] US-HTTP-147'
@@ -3541,7 +3544,6 @@ proxy-groups:
   - '[ermaozi-subscribe] 🇬🇧GB_4|1.8MB/s'
   - '[ermaozi-subscribe] 🇲🇾MY_1|2.1MB/s|K001-260618'
   - '[share-daily-node] US-HTTP-109'
-  - '[share-daily-node] ID-HTTP-02'
 - name: AUTO
   type: url-test
   proxies: &id001
@@ -3731,6 +3733,7 @@ proxy-groups:
   - '[share-daily-node] SG-HTTP-33'
   - '[share-daily-node] SG-HTTP-34'
   - '[share-daily-node] US-HTTP-03'
+  - '[share-daily-node] DE-HTTP-17'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 12'
   - '[ermaozi-subscribe] 🇩🇰DK_1|1.2MB/s'
@@ -3777,7 +3780,6 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] 🇫🇷FR_7|166KB/s|R002-260618'
   - '[ermaozi-subscribe] 🇨🇦CA_2|2.8MB/s'
   - '[share-daily-node] US-HTTP-01'
-  - '[share-daily-node] DE-HTTP-28'
   - '[share-daily-node] SE-HTTP-03'
   - '[ermaozi-subscribe] 🇲🇰MK_1|3.1MB/s'
   - '[share-daily-node] SE-HTTP-04'
@@ -3880,6 +3882,7 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] 🇨🇭CH_13|1.3MB/s|P002-260618'
   - '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-6'
   - '[cbusifabcap-clashmeta] ❓Other_69|74KB/s|P002-260618'
+  - '[share-daily-node] DE-HTTP-28'
   - '[ermaozi-subscribe] 🇫🇷FR_2|2.3MB/s'
   - '[ermaozi-subscribe] 🇭🇰HK_2|1.0MB/s'
   - '[share-daily-node] US-HTTP-147'
@@ -3944,7 +3947,6 @@ proxy-groups:
   - '[ermaozi-subscribe] 🇬🇧GB_4|1.8MB/s'
   - '[ermaozi-subscribe] 🇲🇾MY_1|2.1MB/s|K001-260618'
   - '[share-daily-node] US-HTTP-109'
-  - '[share-daily-node] ID-HTTP-02'
   url: https://www.gstatic.com/generate_204
   timeout: 5000
   interval: 600
