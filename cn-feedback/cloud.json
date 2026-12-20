@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T14:49:14Z",
+  "generated_at": "2026-12-20T20:19:09Z",
   "vantage": "cloud+apihz-mainland-tcp",
   "method": "apihz-cn-tcp; rotating-window; two-strike",
   "tested": 800,
-  "stable": 796,
-  "verified": 796,
+  "stable": 797,
+  "verified": 797,
   "stable_keys": [
     "0001abf9ae2df999",
     "001a92db15ce2439",
@@ -208,6 +208,7 @@
     "3fe576f4c488a96b",
     "400c3aab450fb51d",
     "400d6cac6c221cda",
+    "402ec824f166b78a",
     "4060d74469458477",
     "4084470e28c55f6e",
     "4158fcb1960f525e",
@@ -1240,7 +1241,7 @@
       "udp": true
     },
     "0ea78b406a0ee974": {
-      "name": "[share-daily-node] JP-HTTP-01",
+      "name": "[share-daily-node] JP-HTTP-03",
       "type": "http",
       "server": "fan.571589.xyz",
       "port": 443,
@@ -1839,10 +1840,11 @@
       "skip-cert-verify": true
     },
     "2663898dfb6e3a18": {
-      "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk 05",
+      "name": "[share-daily-node] US-HTTP-04#2",
       "type": "http",
       "server": "fan.365747.xyz",
       "port": 443,
+      "udp": true,
       "tls": true,
       "sni": "fan.365747.xyz",
       "skip-cert-verify": true
@@ -2494,6 +2496,16 @@
       "udp": true,
       "tls": true,
       "skip-cert-verify": true
+    },
+    "402ec824f166b78a": {
+      "name": "[ermaozi-subscribe] NL_speednode_0021",
+      "password": "None",
+      "port": 9002,
+      "server": "84.17.47.148",
+      "skip-cert-verify": true,
+      "tls": true,
+      "type": "http",
+      "udp": true
     },
     "4060d74469458477": {
       "name": "[cbusifabcap-clashmeta] 🇧🇬BG_11|961KB/s|R002-260618",
@@ -5902,7 +5914,7 @@
       "sni": "fan.132031.xyz"
     },
     "bccb246677a7728f": {
-      "name": "[zhuhaiuk-free-nodes] JP - zhuhai.uk",
+      "name": "[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3",
       "type": "http",
       "server": "fan.571589.xyz",
       "port": 443,
@@ -7719,8 +7731,8 @@
     "cb2231a39c87bc10": 1,
     "d0768551bc42f358": 1
   },
-  "tested_this_run": 50,
-  "on_this_run": 49,
+  "tested_this_run": 52,
+  "on_this_run": 51,
   "off_this_run": 1,
-  "errors": 10
+  "errors": 8
 }

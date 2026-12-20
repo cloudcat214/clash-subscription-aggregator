@@ -1,17 +1,61 @@
 proxies:
-- name: '[cbusifabcap-uri] ❓Other_15|280KB/s|M003-260806'
-  type: vless
-  server: 46.202.30.193
-  port: 443
-  uuid: 536b3bb6-5c30-4db6-9036-eda873c01767
-  tls: true
-  sni: worker3.tacemor185.workers.dev
+- type: vmess
+  name: '[free18-clash] 日期：12-14'
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: false
+  skip-cert-verify: false
   network: ws
-  client-fingerprint: firefox
   ws-opts:
-    path: /PRqCczzbfWhvkKK6
-    headers:
-      Host: worker3.tacemor185.workers.dev
+    path: /cctv13.m3u8
+- name: '[share-daily-node] DE-HTTP-17'
+  type: http
+  server: 185.44.107.166
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[chengaopan-merged] 🇩🇪 德国 | DEU #3'
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | 15C43B'
+  server: 45.90.59.15
+  port: 443
+  type: vless
+  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
+    short-id: 19253fae84102271
+  client-fingerprint: chrome
+  network: tcp
+- name: '[snapdragon-systemproxy] 🇭🇰HK_69_2@68'
+  server: 156.245.232.239
+  type: vmess
+  country: 🇭🇰HK
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  network: ws
+  http-opts: {}
+  h2-opts: {}
+  skip-cert-verify: true
+  ws-opts:
+    path: /
 - type: vless
   name: '[free18-clash] 俄罗斯 (12)'
   server: cdn-usa.peregrine-sub.net
@@ -27,50 +71,6 @@ proxies:
   reality-opts:
     public-key: MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4
     short-id: 9b4f3c3936a17085
-- client-fingerprint: firefox
-  name: '[cbusifabcap-clashmeta] ❓Other_15|280KB/s|M003-260806'
-  network: ws
-  port: 443
-  server: 46.202.30.193
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 536b3bb6-5c30-4db6-9036-eda873c01767
-  ws-opts:
-    headers:
-      Host: worker3.tacemor185.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/62.0.3202.89 Safari/537.36
-    path: /PRqCczzbfWhvkKK6
-  xudp: true
-  packet-encoding: xudp
-  servername: worker3.tacemor185.workers.dev
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: '[cbusifabcap-clashmeta] ❓Other_17|107KB/s|B007-260618'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: e6
-  server: 161.97.160.224
-  sub_tag: B007-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
-  xudp: true
-  packet-encoding: xudp
-  servername: passport.yandex.ru
-- name: '[snapdragon-systemproxy] 🇪🇸ES_05_0@4'
-  server: 5.188.181.201
-  type: ss
-  country: 🇪🇸ES
-  port: 9019
-  password: GA9KzeEgvfxNrgmM
-  cipher: aes-256-cfb
 - alterId: 0
   cipher: auto
   name: '[cbusifabcap-clashmeta] ❓Other_13|172KB/s|A004-260618'
@@ -122,13 +122,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[snapdragon-systemproxy] 🇪🇸ES_12_0@11'
-  server: 5.188.181.201
-  type: ss
-  country: 🇪🇸ES
-  port: 9025
-  password: XPtzA9sCug3SPR4c
-  cipher: aes-256-cfb
 - name: '[zhuhaiuk-free-nodes] ES - zhuhai.uk 02'
   type: http
   server: 80.24.34.107
@@ -358,32 +351,6 @@ proxies:
   port: 8080
   password: k1dBOmOB4oqi7Ump37a1bQ
   cipher: chacha20-ietf-poly1305
-- type: wireguard
-  name: '[ovmvo-permanent] 🇺🇸 076  | ⬇️ 4MB/s'
-  server: 162.159.195.9
-  port: 500
-  private-key: EF4Q1fC9L/0Q797m8RVB5kywG/iP96eXH9uV8KNXvnw=
-  udp: true
-  ip: 172.16.0.2/32
-  reserved:
-  - 50
-  - 240
-  - 54
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  mtu: 1380
-  keepalive: '25'
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-  persistent-keepalive: '25'
-- name: '[chengaopan-base64] @OutlineReleasedKey #6'
-  type: hysteria2
-  server: dc1.evilnet.lat
-  port: 443
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  tls: true
-  sni: dc1.evilnet.lat
 - name: '[au1rxx-free-vpn-subscriptions] hysteria2-1853341683'
   password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
@@ -1970,23 +1937,6 @@ proxies:
   skip-cert-verify: true
   sni: 103.115.109.49
   type: hysteria2
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[cbusifabcap-clashmeta] ❓Other_12|218KB/s|M003-260806'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-    short-id: 19253fae84102271
-  server: 45.90.59.15
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-  xudp: true
-  packet-encoding: xudp
-  servername: www.cloudflare.com
 - name: '[free-v2ray-verified-clash] AE 🇦🇪 | @Raydikalx | 607218'
   server: 95.174.68.188
   port: 14430
@@ -4342,7 +4292,7 @@ proxies:
   network: tcp
   client-fingerprint: chrome
 - client-fingerprint: chrome
-  name: '[chengaopan-merged] 🇩🇪 德国 | DEU #3'
+  name: '[chengaopan-merged] 🇩🇪 德国 | DEU #3#2'
   network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
@@ -4581,13 +4531,6 @@ proxies:
   server: 98.98.142.161
   sub_tag: A004-260618
   type: ss
-  udp: true
-- name: '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | 68B652'
-  server: 23.166.88.189
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1551'
   type: vless
@@ -4947,15 +4890,6 @@ proxies:
   skip-cert-verify: true
   sni: mother-earth.fyi
   type: hysteria2
-- name: '[igareck-vless] 🇦🇪 United Arab Emirates, Fujairah | [BL]-3'
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  sni: 95.174.68.188
-  network: ws
-  ws-opts:
-    path: /vless
 - name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 3588'
   type: vless
   server: 38.128.66.32
@@ -4983,14 +4917,6 @@ proxies:
   skip-cert-verify: true
   sni: mother-earth.fyi#
   type: hysteria2
-- name: '[igareck-vless] 🇦🇪 United Arab Emirates, Fujairah | [BL]-4'
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  network: ws
-  ws-opts:
-    path: /vless
 - name: '[share-daily-node] NL-HTTP-119'
   type: http
   server: 84.17.47.147
@@ -6928,20 +6854,6 @@ proxies:
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   tls: true
   sni: hk.catxstar.com
-- name: '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | 15C43B'
-  server: 45.90.59.15
-  port: 443
-  type: vless
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-    short-id: 19253fae84102271
-  client-fingerprint: firefox
-  network: tcp
 - name: '[au1rxx-free-vpn-subscriptions] hysteria2-2075649697'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
@@ -6958,60 +6870,130 @@ proxies:
   tls: true
   type: http
   udp: true
-- type: vmess
-  name: '[free18-clash] 日期：12-14'
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-- name: '[share-daily-node] DE-HTTP-17'
+- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk#2'
   type: http
-  server: 185.44.107.166
-  port: 443
-  udp: true
+  server: 64.176.51.83
+  port: 8443
   tls: true
+  sni: 64.176.51.83
   skip-cert-verify: true
-- name: '[chengaopan-merged] 🇩🇪 德国 | DEU #3#2'
+- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3'
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[cbusifabcap-clashmeta] ❓Other_105|370KB/s|B007-260618'
   network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- name: '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | 15C43B#2'
-  server: 45.90.59.15
-  port: 443
-  type: vless
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
+  port: 20057
   reality-opts:
-    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-    short-id: 19253fae84102271
-  client-fingerprint: chrome
-  network: tcp
-- name: '[snapdragon-systemproxy] 🇭🇰HK_69_2@68'
-  server: 156.245.232.239
-  type: vmess
-  country: 🇭🇰HK
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  network: ws
-  http-opts: {}
-  h2-opts: {}
+    public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
+    short-id: 46e3b75cd192562a
+  server: 82.41.50.104
+  sub_tag: B007-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: c597ad5d-e376-4681-9d5e-8210cdd0f59e
+  xudp: true
+  packet-encoding: xudp
+  servername: aws.amazon.com
+- name: '[share-daily-node] JP-HTTP-03'
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  udp: true
+  tls: true
+  sni: fan.571589.xyz
   skip-cert-verify: true
-  ws-opts:
-    path: /
+- name: '[share-daily-node] NL-VLESS-01#2'
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: tcp
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+  host: 5d0319t.nl7.h1clayd.click
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- name: '[zhuhaiuk-free-nodes] TR - zhuhai.uk 01'
+  type: vless
+  server: 79.182.72.146
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2163660242'
+  password: dca14e9f-0501-4b65-b740-b801c09fd80c
+  port: 16435
+  server: 168.138.161.153
+  skip-cert-verify: false
+  sni: zaobasg.890718.xyz
+  type: hysteria2
+- name: '[share-daily-node] US-HTTP-01'
+  type: http
+  server: 137.175.22.96
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] US-HTTP-04#2'
+  type: http
+  server: fan.365747.xyz
+  port: 443
+  udp: true
+  tls: true
+  sni: fan.365747.xyz
+  skip-cert-verify: true
+- type: vless
+  name: '[free18-clash] 塞舌尔 (11)'
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- name: '[snapdragon-systemproxy] 🇯🇵 JP_57_1@56'
+  server: 47.74.41.139
+  type: ss
+  country: 🇯🇵 JP
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[cbusifabcap-clashmeta] ❓Other_25|77KB/s|A004-260618'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  server: 154.40.137.87
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+  xudp: true
+  packet-encoding: xudp
+  servername: www.apple.com
