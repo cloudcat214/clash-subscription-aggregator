@@ -1,4 +1,107 @@
 proxies:
+- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk'
+  type: http
+  server: 64.176.51.83
+  port: 8443
+  tls: true
+  sni: 64.176.51.83
+  skip-cert-verify: true
+- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[cbusifabcap-clashmeta] ❓Other_105|370KB/s|B007-260618'
+  network: tcp
+  port: 20057
+  reality-opts:
+    public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
+    short-id: 46e3b75cd192562a
+  server: 82.41.50.104
+  sub_tag: B007-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: c597ad5d-e376-4681-9d5e-8210cdd0f59e
+  xudp: true
+  packet-encoding: xudp
+  servername: aws.amazon.com
+- name: '[share-daily-node] JP-HTTP-03'
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  udp: true
+  tls: true
+  sni: fan.571589.xyz
+  skip-cert-verify: true
+- name: '[share-daily-node] NL-VLESS-01'
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: tcp
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+  host: 5d0319t.nl7.h1clayd.click
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- name: '[zhuhaiuk-free-nodes] TR - zhuhai.uk 01'
+  type: vless
+  server: 79.182.72.146
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2163660242'
+  password: dca14e9f-0501-4b65-b740-b801c09fd80c
+  port: 16435
+  server: 168.138.161.153
+  skip-cert-verify: false
+  sni: zaobasg.890718.xyz
+  type: hysteria2
+- name: '[share-daily-node] US-HTTP-01'
+  type: http
+  server: 137.175.22.96
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '[share-daily-node] US-HTTP-04'
+  type: http
+  server: fan.365747.xyz
+  port: 443
+  udp: true
+  tls: true
+  sni: fan.365747.xyz
+  skip-cert-verify: true
+- type: vless
+  name: '[free18-clash] 塞舌尔 (11)'
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
 - type: vmess
   name: '[free18-clash] 日期：12-14'
   server: 168.138.43.75
@@ -42,20 +145,23 @@ proxies:
     short-id: 19253fae84102271
   client-fingerprint: chrome
   network: tcp
-- name: '[snapdragon-systemproxy] 🇭🇰HK_69_2@68'
-  server: 156.245.232.239
-  type: vmess
-  country: 🇭🇰HK
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  network: ws
-  http-opts: {}
-  h2-opts: {}
-  skip-cert-verify: true
-  ws-opts:
-    path: /
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[cbusifabcap-clashmeta] ❓Other_25|77KB/s|A004-260618'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  server: 154.40.137.87
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+  xudp: true
+  packet-encoding: xudp
+  servername: www.apple.com
 - type: vless
   name: '[free18-clash] 俄罗斯 (12)'
   server: cdn-usa.peregrine-sub.net
@@ -2458,7 +2564,7 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk'
+- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk#2'
   type: socks5
   server: 103.248.150.50
   port: 42000
@@ -2478,7 +2584,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
   type: socks5
   server: 103.248.150.238
   port: 42000
@@ -5036,7 +5142,7 @@ proxies:
   skip-cert-verify: false
   username: testuser1
   password: e4b72b531a2d10900519
-- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
+- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3'
   type: socks5
   server: 101.36.104.239
   port: 10808
@@ -5236,7 +5342,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '[share-daily-node] NL-VLESS-01'
+- name: '[share-daily-node] NL-VLESS-01#2'
   type: vless
   server: 8d3887t.nl25.h1clayd.shop
   port: 443
@@ -6126,17 +6232,6 @@ proxies:
   skip-cert-verify: true
   sni: ''
   type: hysteria2
-- name: '[chengaopan-base64] 🇦🇪[www.v2nodes.com] vless-AE-1... #1'
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  sni: 95.174.68.188
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
 - name: '[au1rxx-free-vpn-subscriptions] hysteria2-1853503215'
   password: gf1:gfhysteria2024
   port: 443
@@ -6832,7 +6927,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: WSyL4XTwNsdv
   udp: true
-- name: '[share-daily-node] US-HTTP-04'
+- name: '[share-daily-node] US-HTTP-04#2'
   type: http
   server: 138.199.35.195
   port: 9002
@@ -6870,130 +6965,42 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk#2'
-  type: http
-  server: 64.176.51.83
-  port: 8443
-  tls: true
-  sni: 64.176.51.83
-  skip-cert-verify: true
-- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3'
-  type: http
-  server: fan.571589.xyz
+- name: '[ermaozi-subscribe] ProxyPool | 🇺🇸 美国 | USA 2'
+  server: usir.vgs.net.tr
   port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-- client-fingerprint: chrome
-  encryption: none
-  name: '[cbusifabcap-clashmeta] ❓Other_105|370KB/s|B007-260618'
-  network: tcp
-  port: 20057
-  reality-opts:
-    public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
-    short-id: 46e3b75cd192562a
-  server: 82.41.50.104
-  sub_tag: B007-260618
-  tls: true
   type: vless
-  udp: true
-  uuid: c597ad5d-e376-4681-9d5e-8210cdd0f59e
-  xudp: true
-  packet-encoding: xudp
-  servername: aws.amazon.com
-- name: '[share-daily-node] JP-HTTP-03'
-  type: http
-  server: fan.571589.xyz
-  port: 443
-  udp: true
+  uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
   tls: true
-  sni: fan.571589.xyz
-  skip-cert-verify: true
-- name: '[share-daily-node] NL-VLESS-01#2'
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: tcp
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
+  alpn:
+  - h2
+  - http/1.1
+  encryption: mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc
+  servername: digikala.vgs.net.tr
   client-fingerprint: firefox
-  host: 5d0319t.nl7.h1clayd.click
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-- name: '[zhuhaiuk-free-nodes] TR - zhuhai.uk 01'
-  type: vless
-  server: 79.182.72.146
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  network: xhttp
+  xhttp-opts:
+    path: /requestdatasources
+    host: usir.vgs.net.tr
+    mode: auto
+    x-padding-bytes: 100-1000
   udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2163660242'
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  port: 16435
-  server: 168.138.161.153
-  skip-cert-verify: false
-  sni: zaobasg.890718.xyz
-  type: hysteria2
-- name: '[share-daily-node] US-HTTP-01'
+- name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 03#3'
   type: http
-  server: 137.175.22.96
+  server: 24.225.10.211
   port: 443
-  udp: true
   tls: true
+  sni: 24.225.10.211
   skip-cert-verify: true
-- name: '[share-daily-node] US-HTTP-04#2'
-  type: http
-  server: fan.365747.xyz
-  port: 443
-  udp: true
-  tls: true
-  sni: fan.365747.xyz
-  skip-cert-verify: true
-- type: vless
-  name: '[free18-clash] 塞舌尔 (11)'
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  sni: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-- name: '[snapdragon-systemproxy] 🇯🇵 JP_57_1@56'
-  server: 47.74.41.139
-  type: ss
-  country: 🇯🇵 JP
-  port: 5555
-  password: '123456'
-  cipher: aes-256-gcm
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[cbusifabcap-clashmeta] ❓Other_25|77KB/s|A004-260618'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
-    short-id: 93923204863bd5bd
-  server: 154.40.137.87
-  sub_tag: A004-260618
-  tls: true
+- name: '[pawdroid-free-servers] 美国+CloudFlare节点-4'
   type: vless
-  udp: true
-  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-  xudp: true
-  packet-encoding: xudp
-  servername: www.apple.com
+  server: 172.67.232.109
+  port: 443
+  uuid: 50c8d28c-bf5b-4c25-ae75-27cd4b40a92c
+  tls: true
+  sni: cfapex-tvbs747.pages.dev
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: cfapex-tvbs747.pages.dev
