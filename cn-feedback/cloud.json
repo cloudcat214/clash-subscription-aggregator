@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T05:54:45Z",
+  "generated_at": "2026-12-21T18:08:41Z",
   "vantage": "cloud+apihz-mainland-tcp",
   "method": "apihz-cn-tcp; rotating-window; two-strike",
   "tested": 800,
-  "stable": 797,
-  "verified": 797,
+  "stable": 798,
+  "verified": 798,
   "stable_keys": [
     "0001abf9ae2df999",
     "001a92db15ce2439",
@@ -163,6 +163,7 @@
     "30cdef31bb3fc7c9",
     "315b51e872d3eb19",
     "316765f901aa8a87",
+    "31aa0468b39e86d7",
     "31ac89991a1856f7",
     "31b850b1372dad3e",
     "31eee81d7882c491",
@@ -2126,6 +2127,15 @@
       "type": "http",
       "server": "149.50.212.206",
       "port": 443,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true
+    },
+    "31aa0468b39e86d7": {
+      "name": "[share-daily-node] RO-HTTP-10#2",
+      "type": "http",
+      "server": "193.176.84.39",
+      "port": 9002,
       "udp": true,
       "tls": true,
       "skip-cert-verify": true
@@ -5631,7 +5641,7 @@
       "udp": true
     },
     "b533f11f0c889cfa": {
-      "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk 02#3",
+      "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk 02#2",
       "type": "http",
       "server": "138.199.35.198",
       "port": 9002,
@@ -7731,8 +7741,8 @@
     "cb2231a39c87bc10": 1,
     "d0768551bc42f358": 1
   },
-  "tested_this_run": 1,
-  "on_this_run": 1,
-  "off_this_run": 0,
-  "errors": 6
+  "tested_this_run": 60,
+  "on_this_run": 59,
+  "off_this_run": 1,
+  "errors": 0
 }
