@@ -3,7 +3,22 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VMESS | 3017'
+  type: vmess
+  server: guanwang.awsno.com
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: guanwang.awsno.com
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
   type: http
   server: fan.571589.xyz
   port: 443
@@ -26,7 +41,7 @@ proxies:
   tls: true
   sni: fan.365747.xyz
   skip-cert-verify: true
-- name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 04#2'
+- name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
   type: http
   server: 137.175.22.40
   port: 443
@@ -999,7 +1014,7 @@ proxies:
   skip-cert-verify: false
   username: testuser1
   password: e4b72b531a2d10900519
-- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3'
+- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#4'
   type: socks5
   server: 101.36.104.239
   port: 10808
@@ -1474,21 +1489,6 @@ proxies:
   skip-cert-verify: true
   username: 'null'
   password: 'null'
-- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VMESS | 3017'
-  type: vmess
-  server: guanwang.awsno.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: guanwang.awsno.com
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
 - name: '[share-daily-node] SG-HTTP-23#2'
   type: http
   server: 154.26.139.27
@@ -1523,6 +1523,15 @@ proxies:
   port: 443
   udp: true
   tls: true
+  skip-cert-verify: true
+- name: '[zhuhaiuk-free-nodes] ES - zhuhai.uk 03'
+  type: http
+  server: 80.24.34.107
+  port: 8090
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 80.24.34.107
   skip-cert-verify: true
 - name: '[share-daily-node] FR-HTTP-04'
   type: http
@@ -1856,12 +1865,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
-  type: http
-  server: zebpay.site
-  port: 443
-  username: bnVsbDpudWxs
-  tls: true
 - name: '[share-daily-node] US-HTTP-81'
   type: http
   server: 138.199.35.199
@@ -3141,10 +3144,11 @@ proxy-groups:
   type: select
   proxies:
   - DIRECT
-  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VMESS | 3017'
+  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
   - '[share-daily-node] JP-HTTP-03'
   - '[share-daily-node] US-HTTP-04'
-  - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04#2'
+  - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 05'
   - '[ermaozi-subscribe] RO_speednode_0024'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk 02'
@@ -3269,7 +3273,7 @@ proxy-groups:
   - '[share-daily-node] NL-HTTP-173'
   - '[share-daily-node] NL-HTTP-18'
   - '[share-daily-node] NL-HTTP-205'
-  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3'
+  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#4'
   - '[share-daily-node] NL-HTTP-208'
   - '[share-daily-node] NL-HTTP-34#2'
   - '[share-daily-node] NL-HTTP-39'
@@ -3331,12 +3335,12 @@ proxy-groups:
   - '[share-daily-node] SG-HTTP-33'
   - '[share-daily-node] SG-HTTP-34'
   - '[share-daily-node] US-HTTP-03'
-  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VMESS | 3017'
   - '[share-daily-node] SG-HTTP-23#2'
   - '[share-daily-node] SG-HTTP-31'
   - '[share-daily-node] SG-HTTP-34#2'
   - '[share-daily-node] SG-HTTP-50'
   - '[share-daily-node] SG-HTTP-58'
+  - '[zhuhaiuk-free-nodes] ES - zhuhai.uk 03'
   - '[share-daily-node] FR-HTTP-04'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 12'
@@ -3379,7 +3383,6 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] ❓Other_20|150KB/s|P002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 14'
   - '[cbusifabcap-clashmeta] 🇦🇱AL_3|733KB/s|R002-260618'
-  - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
   - '[share-daily-node] US-HTTP-81'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 09'
   - '[cbusifabcap-clashmeta] 🇫🇷FR_7|166KB/s|R002-260618'
@@ -3544,10 +3547,11 @@ proxy-groups:
 - name: AUTO
   type: url-test
   proxies: &id001
-  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VMESS | 3017'
+  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
   - '[share-daily-node] JP-HTTP-03'
   - '[share-daily-node] US-HTTP-04'
-  - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04#2'
+  - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 05'
   - '[ermaozi-subscribe] RO_speednode_0024'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk 02'
@@ -3672,7 +3676,7 @@ proxy-groups:
   - '[share-daily-node] NL-HTTP-173'
   - '[share-daily-node] NL-HTTP-18'
   - '[share-daily-node] NL-HTTP-205'
-  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3'
+  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#4'
   - '[share-daily-node] NL-HTTP-208'
   - '[share-daily-node] NL-HTTP-34#2'
   - '[share-daily-node] NL-HTTP-39'
@@ -3734,12 +3738,12 @@ proxy-groups:
   - '[share-daily-node] SG-HTTP-33'
   - '[share-daily-node] SG-HTTP-34'
   - '[share-daily-node] US-HTTP-03'
-  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VMESS | 3017'
   - '[share-daily-node] SG-HTTP-23#2'
   - '[share-daily-node] SG-HTTP-31'
   - '[share-daily-node] SG-HTTP-34#2'
   - '[share-daily-node] SG-HTTP-50'
   - '[share-daily-node] SG-HTTP-58'
+  - '[zhuhaiuk-free-nodes] ES - zhuhai.uk 03'
   - '[share-daily-node] FR-HTTP-04'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 12'
@@ -3782,7 +3786,6 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] ❓Other_20|150KB/s|P002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 14'
   - '[cbusifabcap-clashmeta] 🇦🇱AL_3|733KB/s|R002-260618'
-  - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04'
   - '[share-daily-node] US-HTTP-81'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 09'
   - '[cbusifabcap-clashmeta] 🇫🇷FR_7|166KB/s|R002-260618'
