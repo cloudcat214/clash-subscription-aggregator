@@ -1,4 +1,145 @@
 proxies:
+- name: '[zhuhaiuk-free-nodes] ES - zhuhai.uk 03'
+  type: http
+  server: 80.24.34.107
+  port: 8090
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 80.24.34.107
+  skip-cert-verify: true
+- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1392'
+  type: vless
+  server: 169.197.142.126
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[cbusifabcap-clashmeta] ❓Other_14|126KB/s|A004-260618'
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  server: 77.83.247.149
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  xudp: true
+  packet-encoding: xudp
+  servername: www.cloudflare.com
+- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1432'
+  type: vless
+  server: 216.152.155.194
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- cipher: aes-256-gcm
+  name: '[au1rxx-free-vpn-subscriptions] shadowsocks-2174910233'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.101.90
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[cbusifabcap-clashmeta] ❓Other_22|247KB/s|M003-260806'
+  network: tcp
+  port: 46935
+  reality-opts:
+    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
+    short-id: e582410c5e3ccd68
+  server: jp.075661.xyz
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7a87d516-058e-495a-bc09-e527178639b4
+  xudp: true
+  packet-encoding: xudp
+  servername: yahoo.com
+- name: '[igareck-vless] 🇦🇪 United Arab Emirates, Dubai | [BL]-10'
+  type: vless
+  server: uae.unixzone.us
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  sni: uae.unixzone.us
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: '[zhuhaiuk-free-nodes] KR - zhuhai.uk 02'
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+  username: VDJjbE0wUWxNMFE2Og==
+- name: '[cbusifabcap-uri] ❓Other_27|248KB/s|B007-260618'
+  type: vless
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+  sni: ov-france1.09vpn.com
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
+- name: '[igareck-vless] 🇦🇪 United Arab Emirates, Dubai | [BL]-12'
+  type: vless
+  server: uae.unixzone.us
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  network: ws
+  ws-opts:
+    path: '%2F'
+    headers:
+      Host: uae.unixzone.us
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[cbusifabcap-clashmeta] ❓Other_26|105KB/s|B007-260618'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
+    short-id: 94acb54627612d43
+  server: 85.90.197.220
+  sub_tag: B007-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
+  xudp: true
+  packet-encoding: xudp
+  servername: www.cloudflare.com
+- name: '[cbusifabcap-uri] ❓Other_30|245KB/s|M003-260806'
+  type: trojan
+  server: 193.123.160.109
+  port: 8443
+  password: F3NzMNuYnG7akU2mSlBY
+  tls: true
+  sni: 193.123.160.109
+  network: tcp
+  client-fingerprint: chrome
+  skip-cert-verify: true
 - name: '[snapdragon-systemproxy] 🇪🇸ES_12_1@11'
   server: 5.188.181.201
   type: ss
@@ -13,23 +154,6 @@ proxies:
   port: 9054
   password: VcFuyXvND2yQWSFY
   cipher: aes-256-cfb
-- name: '[snapdragon-systemproxy] 🇸🇬 SG_106_0@105'
-  server: 8.216.9.142
-  type: ss
-  country: 🇸🇬 SG
-  port: 5555
-  password: '123456'
-  cipher: aes-256-gcm
-- name: '[ermaozi-subscribe] ProxyPool | 🇬🇧 英国 | GBR'
-  server: 38.114.120.110
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
   type: http
   server: fan.571589.xyz
@@ -39,7 +163,7 @@ proxies:
   tls: true
   sni: fan.571589.xyz
   skip-cert-verify: true
-- name: '[zhuhaiuk-free-nodes] KR - zhuhai.uk 02'
+- name: '[zhuhaiuk-free-nodes] KR - zhuhai.uk 02#2'
   type: socks5
   server: 121.169.46.116
   port: 1090
@@ -82,21 +206,6 @@ proxies:
   reality-opts:
     public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
     short-id: 3c32e1d148f1b29c
-- name: '[zhuhaiuk-free-nodes] NL - zhuhai.uk 05'
-  type: vless
-  server: 164.5.225.144
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  network: grpc
-  tls: true
-  servername: a5f590g.nl9.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-    short-id: fc8e5fe34703dbb7
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
 - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 06'
   type: http
   server: fan.365747.xyz
@@ -311,20 +420,6 @@ proxies:
   sni: hk.catxstar.com
   type: trojan
   udp: true
-- name: '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | 15C43B'
-  server: 45.90.59.15
-  port: 443
-  type: vless
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-    short-id: 19253fae84102271
-  client-fingerprint: chrome
-  network: tcp
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[cbusifabcap-clashmeta] ❓Other_25|77KB/s|A004-260618'
@@ -356,18 +451,6 @@ proxies:
   skip-cert-verify: true
   sni: 128.254.186.38
   type: hysteria2
-- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2998'
-  type: vless
-  server: 47.251.25.74
-  port: 443
-  uuid: 18805ff3-b420-45de-af18-93be14024ae8
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.amazon.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8
 - down: ''
   fingerprint: ''
   name: '[cbusifabcap-clashmeta] ❓Other_100|146KB/s|A004-260618'
@@ -389,21 +472,6 @@ proxies:
   password: dca14e9f-0501-4b65-b740-b801c09fd80c
   tls: true
   sni: zaobasg.890718.xyz
-- type: vless
-  name: '[free18-clash] 俄罗斯 (12)'
-  server: cdn-usa.peregrine-sub.net
-  port: 25323
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cdn-usa.peregrine-sub.net
-  sni: cdn-usa.peregrine-sub.net
-  skip-cert-verify: false
-  client-fingerprint: edge
-  reality-opts:
-    public-key: MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4
-    short-id: 9b4f3c3936a17085
 - name: '[cbusifabcap-uri] ❓Other_21|121KB/s|A001-260618'
   type: vless
   server: 35752dr.es1.hopnode.icu
@@ -1950,14 +2018,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: fuck.rkn
-- name: '[zhuhaiuk-free-nodes] LV - zhuhai.uk'
-  type: http
-  server: 185.219.159.15
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
 - name: '[au1rxx-free-vpn-subscriptions] hysteria2-2052923665'
   password: oracle_hy2_pass_2026
   port: 8443
@@ -2079,14 +2139,6 @@ proxies:
   skip-cert-verify: true
   sni: vpn-fr-001.fastervpn.world
   type: hysteria2
-- name: '[cbusifabcap-clashmeta] ❓Other_15|215KB/s|R002-260618'
-  port: 443
-  server: 185.219.159.15
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
 - name: '[share-daily-node] NL-HTTP-138'
   type: http
   server: 51.159.225.196
@@ -2148,7 +2200,7 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: '[snapdragon-systemproxy] 🇸🇬 SG_106_0@105#2'
+- name: '[snapdragon-systemproxy] 🇸🇬 SG_106_0@105'
   server: 8.216.15.55
   type: ss
   country: 🇸🇬 SG
@@ -2328,13 +2380,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[share-daily-node] LV-HTTP-03'
-  type: http
-  server: 185.219.159.16
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
 - name: '[cbusifabcap-clashmeta] ❓Other_17|210KB/s|P002-260618'
   password: None
   port: 9002
@@ -2560,16 +2605,6 @@ proxies:
   skip-cert-verify: false
   sni: ''
   type: hysteria2
-- name: '[cbusifabcap-clashmeta] ❓Other_27|311KB/s|K001-260618'
-  password: None
-  port: 443
-  server: 185.219.159.16
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  username: ''
-  udp: true
 - name: '[share-daily-node] NL-HTTP-13'
   type: http
   server: 51.159.225.196
@@ -4639,13 +4674,6 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: '[share-daily-node] LT-HTTP-01'
-  type: http
-  server: 89.124.11.9
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
 - name: '[au1rxx-free-vpn-subscriptions] hysteria2-2073952509'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
@@ -4679,14 +4707,6 @@ proxies:
     path: /?mode=auto&direct&proxyip=kr.pelabetty.dpdns.org:50000&s5=iKWYjsymBc:vQGCDqyuLh@dj.757705.xyz:38381
     headers:
       Host: mymi.zhmajcl.dpdns.org
-- name: '[share-daily-node] LV-HTTP-01'
-  type: http
-  server: 185.219.159.16
-  port: 443
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  password: None
 - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 06#3'
   type: socks5
   server: 216.132.114.27
@@ -6966,14 +6986,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: www.cloudflare.com
-- name: '[zhuhaiuk-free-nodes] LV - zhuhai.uk#2'
-  type: http
-  server: 185.219.159.16
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
 - name: '[au1rxx-free-vpn-subscriptions] hysteria2-2131852162'
   password: gf1:gfhysteria2024
   port: 443
@@ -7013,74 +7025,15 @@ proxies:
   tls: true
   servername: hy.cksurge.ir
   host: hy.cksurge.ir
-- name: '[zhuhaiuk-free-nodes] ES - zhuhai.uk 03'
-  type: http
-  server: 80.24.34.107
-  port: 8090
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 80.24.34.107
-  skip-cert-verify: true
-- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1392'
-  type: vless
-  server: 169.197.142.126
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[cbusifabcap-clashmeta] ❓Other_14|126KB/s|A004-260618'
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  server: 77.83.247.149
-  sub_tag: A004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-  xudp: true
-  packet-encoding: xudp
-  servername: www.cloudflare.com
-- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1432'
-  type: vless
-  server: 216.152.155.194
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- cipher: aes-256-gcm
-  name: '[au1rxx-free-vpn-subscriptions] shadowsocks-2174910233'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.101.90
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[cbusifabcap-clashmeta] ❓Other_22|247KB/s|M003-260806'
+  name: '[cbusifabcap-clashmeta] ❓Other_12|139KB/s|M003-260806'
   network: tcp
   port: 46935
   reality-opts:
     public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
     short-id: e582410c5e3ccd68
-  server: jp.075661.xyz
+  server: 140.238.55.215
   sub_tag: M003-260806
   tls: true
   type: vless
@@ -7089,68 +7042,124 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: yahoo.com
-- name: '[igareck-vless] 🇦🇪 United Arab Emirates, Dubai | [BL]-10'
-  type: vless
-  server: uae.unixzone.us
-  port: 22573
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  sni: uae.unixzone.us
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
-- name: '[zhuhaiuk-free-nodes] KR - zhuhai.uk 02#2'
-  type: socks5
-  server: 121.169.46.116
-  port: 1090
-  username: VDJjbE0wUWxNMFE2Og==
-- name: '[cbusifabcap-uri] ❓Other_27|248KB/s|B007-260618'
-  type: vless
-  server: ov-france1.09vpn.com
+- name: '[snapdragon-systemproxy] 🇯🇵JP_82_1@81'
+  server: 172.111.146.64
+  type: vmess
+  country: 🇯🇵JP
   port: 80
-  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
-  sni: ov-france1.09vpn.com
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  alterId: 0
+  cipher: auto
   network: ws
+  http-opts: {}
+  h2-opts: {}
+  skip-cert-verify: true
   ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-france1.09vpn.com
-- name: '[igareck-vless] 🇦🇪 United Arab Emirates, Dubai | [BL]-12'
-  type: vless
-  server: uae.unixzone.us
-  port: 22573
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  network: ws
-  ws-opts:
-    path: '%2F'
-    headers:
-      Host: uae.unixzone.us
+    path: /vmess/
+- name: '[snapdragon-systemproxy] 🇸🇬 SG_106_0@105#2'
+  server: 8.216.4.146
+  type: ss
+  country: 🇸🇬 SG
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
 - client-fingerprint: chrome
-  encryption: none
   flow: xtls-rprx-vision
-  name: '[cbusifabcap-clashmeta] ❓Other_26|105KB/s|B007-260618'
+  name: '[cbusifabcap-clashmeta] ❓Other_25|262KB/s|A004-260618'
   network: tcp
-  port: 443
+  port: 52014
   reality-opts:
-    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
-    short-id: 94acb54627612d43
-  server: 85.90.197.220
-  sub_tag: B007-260618
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.114.121.53
+  sub_tag: A004-260618
   tls: true
   type: vless
   udp: true
-  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
   packet-encoding: xudp
-  servername: www.cloudflare.com
-- name: '[cbusifabcap-uri] ❓Other_30|245KB/s|M003-260806'
-  type: trojan
-  server: 193.123.160.109
+  servername: cloudflare.com
+- down: ''
+  fingerprint: ''
+  name: '[cbusifabcap-clashmeta] ❓Other_10|108KB/s|A004-260618'
+  obfs: ''
+  obfs-password: ''
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
-  password: F3NzMNuYnG7akU2mSlBY
-  tls: true
-  sni: 193.123.160.109
-  network: tcp
-  client-fingerprint: chrome
+  server: 8.211.175.236
   skip-cert-verify: true
+  sni: bing.com%2cjp
+  sub_tag: A004-260618
+  type: hysteria2
+  up: ''
+  udp: true
+- cipher: aes-256-gcm
+  name: '[chengaopan-merged] 🇳🇱[www.v2nodes.com] ss-NL-1565...'
+  password: iOaIXNsQXVIxwmkY
+  port: 8388
+  server: 140.82.56.38
+  type: ss
+- name: '[share-daily-node] NL-HTTP-209'
+  type: http
+  server: 5.255.125.187
+  port: 443
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- cipher: aes-256-cfb
+  name: '[cbusifabcap-clashmeta] ❓Other_11|428KB/s|M003-260806'
+  password: UkXRsXvR6buDMG2Y
+  port: 9001
+  server: 195.238.126.20
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '[ermaozi-subscribe] 🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  network: grpc
+  port: 443
+  server: 179.254.166.8
+  servername: rankbackoff.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+- name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 04#3'
+  type: http
+  server: 138.199.35.206
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  sni: 138.199.35.206
+  skip-cert-verify: true
+- name: '[au1rxx-free-vpn-subscriptions] hysteria2-1828373224'
+  password: 1671a252e2a97dc2bda4e515475931da
+  port: 50160
+  server: 132.226.226.189
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+- country: 🇸🇬SG
+  name: '[chengaopan-merged] 🇩🇪DE_4|1.2MB/s'
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  type: trojan
+  udp: true
+  x-toolall-mihomo: true
+- name: '[alvin-ip1] https://alvin9999.com#2'
+  type: hysteria
+  server: 62.210.70.191
+  port: 24667
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
