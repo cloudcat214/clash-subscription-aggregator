@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T15:58:11Z",
+  "generated_at": "2026-12-24T21:32:12Z",
   "vantage": "cloud+apihz-mainland-tcp",
   "method": "apihz-cn-tcp; rotating-window; two-strike",
   "tested": 800,
@@ -1723,14 +1723,15 @@
       "skip-cert-verify": true
     },
     "2070c7c963c3f630": {
-      "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk 04",
+      "name": "[share-daily-node] US-HTTP-09",
       "type": "http",
       "server": "138.199.35.196",
       "port": 9002,
-      "username": "null",
-      "password": "null",
+      "udp": true,
       "tls": true,
-      "skip-cert-verify": true
+      "skip-cert-verify": true,
+      "username": "null",
+      "password": "null"
     },
     "2087d3151d799be6": {
       "name": "[cbusifabcap-clashmeta] 🇩🇪DE_31|1.3MB/s|R002-260618",
@@ -3152,7 +3153,7 @@
       "skip-cert-verify": true
     },
     "58241b527c0e7388": {
-      "name": "[share-daily-node] US-HTTP-33",
+      "name": "[share-daily-node] US-HTTP-08",
       "type": "http",
       "server": "138.199.35.209",
       "port": 9002,
@@ -3710,17 +3711,15 @@
       "skip-cert-verify": true
     },
     "6b31c04f889a628e": {
-      "name": "[cbusifabcap-clashmeta] 🇺🇸US_6|144KB/s|R002-260618",
-      "password": "null",
-      "port": 9002,
-      "server": "138.199.35.198",
-      "skip-cert-verify": true,
-      "sni": "138.199.35.198",
-      "sub_tag": "R002-260618",
-      "tls": true,
+      "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk 02#3",
       "type": "http",
+      "server": "138.199.35.198",
+      "port": 9002,
       "username": "null",
-      "udp": true
+      "password": "null",
+      "tls": true,
+      "sni": "138.199.35.198",
+      "skip-cert-verify": true
     },
     "6b8677e7172deacf": {
       "name": "[zhuhaiuk-free-nodes] FR - zhuhai.uk",
@@ -3960,10 +3959,11 @@
       "x-toolall-mihomo": true
     },
     "724ad1e77a4b7cab": {
-      "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk",
+      "name": "[share-daily-node] US-HTTP-04#3",
       "type": "http",
       "server": "138.199.35.209",
       "port": 9002,
+      "udp": true,
       "tls": true,
       "skip-cert-verify": true
     },
@@ -4082,16 +4082,15 @@
       "skip-cert-verify": true
     },
     "763c0d48007332c0": {
-      "name": "[cbusifabcap-clashmeta] ❓Other_24|226KB/s|P002-260618",
-      "password": "null",
-      "port": 9002,
-      "server": "138.199.35.211",
-      "skip-cert-verify": true,
-      "sub_tag": "P002-260618",
-      "tls": true,
+      "name": "[share-daily-node] US-HTTP-03#2",
       "type": "http",
+      "server": "138.199.35.211",
+      "port": 9002,
+      "udp": true,
+      "tls": true,
+      "skip-cert-verify": true,
       "username": "null",
-      "udp": true
+      "password": "null"
     },
     "76d8c36291e5ac84": {
       "name": "[zhuhaiuk-free-nodes] US - zhuhai.uk 11",
@@ -7773,6 +7772,7 @@
     "0f896dd85d329de4": 1,
     "1c9fba2f6dbd857b": 1,
     "2887eeb16f6c2825": 1,
+    "3b800689507e996f": 1,
     "430897e04d9a8cb7": 1,
     "5686b237a756e066": 1,
     "60af57ff2dc100c1": 1,
@@ -7787,8 +7787,8 @@
     "cb2231a39c87bc10": 1,
     "d0768551bc42f358": 1
   },
-  "tested_this_run": 58,
+  "tested_this_run": 60,
   "on_this_run": 58,
-  "off_this_run": 0,
-  "errors": 2
+  "off_this_run": 2,
+  "errors": 0
 }
