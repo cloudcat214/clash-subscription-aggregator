@@ -3,15 +3,6 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: '[zhuhaiuk-free-nodes] ES - zhuhai.uk 03'
-  type: http
-  server: 80.24.34.107
-  port: 8090
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 80.24.34.107
-  skip-cert-verify: true
 - name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VMESS | 3017'
   type: vmess
   server: guanwang.awsno.com
@@ -3142,12 +3133,18 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[share-daily-node] US-HTTP-26'
+  type: http
+  server: 138.199.35.203
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - DIRECT
-  - '[zhuhaiuk-free-nodes] ES - zhuhai.uk 03'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VMESS | 3017'
   - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
   - '[share-daily-node] JP-HTTP-03'
@@ -3547,10 +3544,10 @@ proxy-groups:
   - '[ermaozi-subscribe] 🇬🇧GB_5|1.7MB/s|P002-260618'
   - '[ermaozi-subscribe] 🇨🇦CA_4|2.0MB/s'
   - '[cbusifabcap-clashmeta] ❓Other_8|96KB/s|R002-260618'
+  - '[share-daily-node] US-HTTP-26'
 - name: AUTO
   type: url-test
   proxies: &id001
-  - '[zhuhaiuk-free-nodes] ES - zhuhai.uk 03'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VMESS | 3017'
   - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
   - '[share-daily-node] JP-HTTP-03'
@@ -3950,6 +3947,7 @@ proxy-groups:
   - '[ermaozi-subscribe] 🇬🇧GB_5|1.7MB/s|P002-260618'
   - '[ermaozi-subscribe] 🇨🇦CA_4|2.0MB/s'
   - '[cbusifabcap-clashmeta] ❓Other_8|96KB/s|R002-260618'
+  - '[share-daily-node] US-HTTP-26'
   url: https://www.gstatic.com/generate_204
   timeout: 5000
   interval: 600
