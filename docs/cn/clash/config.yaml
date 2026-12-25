@@ -1275,14 +1275,6 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '[cbusifabcap-clashmeta] 🇩🇪DE_2|828KB/s|R002-260618'
-  port: 443
-  server: 217.92.132.233
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
 - name: '[share-daily-node] SG-HTTP-17'
   type: http
   server: 154.26.138.241
@@ -2682,6 +2674,14 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[cbusifabcap-clashmeta] 🇩🇪DE_2|828KB/s|R002-260618'
+  port: 443
+  server: 217.92.132.233
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
 - name: '[share-daily-node] DE-HTTP-28'
   type: http
   server: 167.172.172.190
@@ -3301,7 +3301,6 @@ proxy-groups:
   - '[share-daily-node] SG-HTTP-11'
   - '[share-daily-node] SG-HTTP-12'
   - '[share-daily-node] SG-HTTP-15'
-  - '[cbusifabcap-clashmeta] 🇩🇪DE_2|828KB/s|R002-260618'
   - '[share-daily-node] SG-HTTP-17'
   - '[share-daily-node] SG-HTTP-18'
   - '[share-daily-node] SG-HTTP-20'
@@ -3479,6 +3478,7 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] 🇨🇭CH_13|1.3MB/s|P002-260618'
   - '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-6'
   - '[cbusifabcap-clashmeta] ❓Other_69|74KB/s|P002-260618'
+  - '[cbusifabcap-clashmeta] 🇩🇪DE_2|828KB/s|R002-260618'
   - '[share-daily-node] DE-HTTP-28'
   - '[ermaozi-subscribe] 🇫🇷FR_2|2.3MB/s'
   - '[ermaozi-subscribe] 🇭🇰HK_2|1.0MB/s'
@@ -3704,7 +3704,6 @@ proxy-groups:
   - '[share-daily-node] SG-HTTP-11'
   - '[share-daily-node] SG-HTTP-12'
   - '[share-daily-node] SG-HTTP-15'
-  - '[cbusifabcap-clashmeta] 🇩🇪DE_2|828KB/s|R002-260618'
   - '[share-daily-node] SG-HTTP-17'
   - '[share-daily-node] SG-HTTP-18'
   - '[share-daily-node] SG-HTTP-20'
@@ -3882,6 +3881,7 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] 🇨🇭CH_13|1.3MB/s|P002-260618'
   - '[igareck-vless] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]-6'
   - '[cbusifabcap-clashmeta] ❓Other_69|74KB/s|P002-260618'
+  - '[cbusifabcap-clashmeta] 🇩🇪DE_2|828KB/s|R002-260618'
   - '[share-daily-node] DE-HTTP-28'
   - '[ermaozi-subscribe] 🇫🇷FR_2|2.3MB/s'
   - '[ermaozi-subscribe] 🇭🇰HK_2|1.0MB/s'
