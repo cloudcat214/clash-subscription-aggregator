@@ -1,4 +1,89 @@
 proxies:
+- name: '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-18'
+  type: vless
+  server: 104.21.33.59
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  sni: jp3.yohototo.top
+  network: ws
+  client-fingerprint: ios
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-19'
+  type: vless
+  server: 104.21.33.59
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  sni: jp3.yohototo.top
+  network: ws
+  client-fingerprint: qq
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- cipher: aes-256-gcm
+  name: '[au1rxx-free-vpn-subscriptions] shadowsocks-2177314621'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.64.138.196
+  type: ss
+  udp: true
+- name: '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-23'
+  type: vless
+  server: 104.21.33.59
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  sni: jp3.yohototo.top
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '[iboxz-collector] 🇳🇱 NL | 82.38.31.194'
+  type: ss
+  server: 82.38.31.194
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- cipher: aes-256-gcm
+  name: '[au1rxx-free-vpn-subscriptions] shadowsocks-2179486696'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.64.138.59
+  type: ss
+  udp: true
+- name: '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-32'
+  type: vless
+  server: 104.21.34.106
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  sni: jp3.yohototo.top
+  network: ws
+  client-fingerprint: android
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-33'
+  type: vless
+  server: 104.21.6.186
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  sni: jp3.yohototo.top
+  network: ws
+  client-fingerprint: edge
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: '[ermaozi-subscribe] ProxyPool | 🇨🇦 加拿大 | CAN 2'
   server: 178.93.212.133
   port: 52014
@@ -310,13 +395,6 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
-- name: '[snapdragon-systemproxy] 🇪🇸ES_14_1@13'
-  server: 5.188.181.201
-  type: ss
-  country: 🇪🇸ES
-  port: 9031
-  password: BwcAUZk8hUFAkDGN
-  cipher: aes-256-cfb
 - name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2748'
   type: vless
   server: 40.27.216.79
@@ -336,24 +414,6 @@ proxies:
   port: 43558
   server: 130.49.189.158
   type: ss
-- client-fingerprint: chrome
-  encryption: none
-  name: '[cbusifabcap-clashmeta] ❓Other_21|101KB/s|B004-260618'
-  network: xhttp
-  port: 8010
-  server: 31.76.30.224
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  xhttp-opts:
-    host: fi1.detectivegame.world
-    mode: auto
-    path: /xh
-  xudp: true
-  packet-encoding: xudp
-  servername: fi1.detectivegame.world
 - name: '[free-v2ray-verified-clash] BE 🇧🇪 | @Raydikalx | A56DA1'
   server: 82.152.192.192
   port: 52014
@@ -451,19 +511,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[free-v2ray-verified-clash] AE 🇦🇪 | @Raydikalx | 2B1CF9'
-  server: uae.unixzone.us
-  port: 22573
-  type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  udp: true
-  tls: false
-  servername: uae.unixzone.us
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
 - name: '[cbusifabcap-clashmeta] ❓Other_13|235KB/s|R002-260618'
   password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000
@@ -6919,14 +6966,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: 134.195.196.211
-- name: '[nirevil-clashmeta] Rose | 🇨🇦 CA | VMESS | 3169'
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
 - name: '[zhuhaiuk-free-nodes] NL - zhuhai.uk 04'
   type: http
   server: 51.159.225.197
@@ -7272,88 +7311,46 @@ proxies:
   tls: true
   sni: 50.184.176.222
   skip-cert-verify: true
-- name: '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-18'
-  type: vless
-  server: 104.21.33.59
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  sni: jp3.yohototo.top
-  network: ws
-  client-fingerprint: ios
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-19'
-  type: vless
-  server: 104.21.33.59
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  sni: jp3.yohototo.top
-  network: ws
-  client-fingerprint: qq
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
 - cipher: aes-256-gcm
-  name: '[au1rxx-free-vpn-subscriptions] shadowsocks-2177314621'
+  name: '[cbusifabcap-clashmeta] ❓Other_2|1.1MB/s|A004-260618'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.64.138.196
+  server: 38.114.121.145
+  sub_tag: A004-260618
   type: ss
   udp: true
-- name: '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-23'
+- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 4216'
   type: vless
-  server: 104.21.33.59
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 176.116.34.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
   tls: true
-  sni: jp3.yohototo.top
-  network: ws
+  servername: cloudflare.com
   client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '[iboxz-collector] 🇳🇱 NL | 82.38.31.194'
-  type: ss
-  server: 82.38.31.194
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- cipher: aes-256-gcm
-  name: '[au1rxx-free-vpn-subscriptions] shadowsocks-2179486696'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.64.138.59
-  type: ss
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[share-daily-node] MX-HTTP-04'
+  type: http
+  server: 45.134.9.41
+  port: 443
   udp: true
-- name: '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-32'
-  type: vless
-  server: 104.21.34.106
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   tls: true
-  sni: jp3.yohototo.top
-  network: ws
-  client-fingerprint: android
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-33'
+  sni: 991cc80f13caf81d3426ddebb2da7f49-240d6105b6ef86f0.apache-iv.com
+  skip-cert-verify: true
+- name: '[free-v2ray-verified-clash] CA 🇨🇦 | @Raydikalx | C43EC1'
+  server: 178.93.212.16
+  port: 52014
   type: vless
-  server: 104.21.6.186
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
   tls: true
-  sni: jp3.yohototo.top
-  network: ws
-  client-fingerprint: edge
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  network: tcp
