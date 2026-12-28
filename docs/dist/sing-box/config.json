@@ -8,6 +8,12 @@
       "tag": "proxy",
       "outbounds": [
         "direct",
+        "[ts-sf-fly] US14",
+        "[share-daily-node] JP-HTTP-11",
+        "[zhuhaiuk-free-nodes] KR - zhuhai.uk",
+        "[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-6",
+        "[cbusifabcap-uri] ❓Other_21|184KB/s|M003-260806",
+        "[chengaopan-base64] @OutlineReleasedKey #2",
         "[au1rxx-free-vpn-subscriptions] shadowsocks-2175252800",
         "[zhuhaiuk-free-nodes] TH - zhuhai.uk 06",
         "[au1rxx-free-vpn-subscriptions] shadowsocks-2179486794",
@@ -22,6 +28,8 @@
         "[au1rxx-free-vpn-subscriptions] shadowsocks-2177314621",
         "[iboxz-collector] 🇳🇱 NL | 82.38.31.194",
         "[au1rxx-free-vpn-subscriptions] shadowsocks-2179486696",
+        "[au1rxx-free-vpn-subscriptions] shadowsocks-2179486737",
+        "[chengaopan-base64] 🇦🇪[www.v2nodes.com] vless-AE-1...",
         "[ermaozi-subscribe] ProxyPool | 🇨🇦 加拿大 | CAN 2",
         "[share-daily-node] DE-SS-21",
         "[zhuhaiuk-free-nodes] NL - zhuhai.uk",
@@ -36,6 +44,8 @@
         "[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 3969",
         "[au1rxx-free-vpn-subscriptions] shadowsocks-2179486734",
         "[ermaozi-subscribe] 🇩🇪 德国 | DEU 11",
+        "[ermaozi-subscribe] 🇩🇪 德国 | DEU 18",
+        "[ermaozi-subscribe] 🇩🇪 德国 | DEU 21",
         "[free18-clash] 🇦🇪_阿拉伯联合酋长国 (7)",
         "[au1rxx-free-vpn-subscriptions] shadowsocks-2175252785",
         "[pawdroid-free-servers] 以色列+V2CROSS.COM-2",
@@ -706,16 +716,6 @@
         "[igareck-vless] 🇩🇪 Germany, Falkenstein | 🌐 | [BL]-41",
         "[igareck-vless] 🇩🇪 Germany, Falkenstein | 🌐 | [BL]-42",
         "[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 3432",
-        "[ts-sf-fly] US14",
-        "[share-daily-node] JP-HTTP-11",
-        "[zhuhaiuk-free-nodes] KR - zhuhai.uk",
-        "[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-6",
-        "[cbusifabcap-uri] ❓Other_21|184KB/s|M003-260806",
-        "[chengaopan-base64] @OutlineReleasedKey #2",
-        "[au1rxx-free-vpn-subscriptions] shadowsocks-2179486737",
-        "[chengaopan-base64] 🇦🇪[www.v2nodes.com] vless-AE-1...",
-        "[ermaozi-subscribe] 🇩🇪 德国 | DEU 18",
-        "[ermaozi-subscribe] 🇩🇪 德国 | DEU 21",
         "[cbusifabcap-clashmeta] ❓Other_9|130KB/s|A004-260618",
         "[zhuhaiuk-free-nodes] DE - zhuhai.uk#4",
         "[zhuhaiuk-free-nodes] DE - zhuhai.uk 03#3",
@@ -739,18 +739,104 @@
         "[share-daily-node] FR-HTTP-07",
         "[ermaozi-subscribe] @OutlineReleasedKey #8",
         "[zhuhaiuk-free-nodes] KR - zhuhai.uk 02#2",
-        "[cbusifabcap-uri] ❓Other_25|105KB/s|A004-260618",
         "[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 4013",
         "[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 4014",
         "[cbusifabcap-uri] ❓Other_28|153KB/s|A004-260618",
         "[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 4965",
-        "[cbusifabcap-clashmeta] ❓Other_25|105KB/s|A004-260618",
-        "[share-daily-node] US-HTTP-09#2"
+        "[share-daily-node] US-HTTP-09#2",
+        "[au1rxx-free-vpn-subscriptions] shadowsocks-2178648937",
+        "[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 3958"
       ]
     },
     {
       "type": "direct",
       "tag": "direct"
+    },
+    {
+      "type": "vmess",
+      "tag": "[ts-sf-fly] US14",
+      "server": "23.175.145.21",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "insecure": true
+      }
+    },
+    {
+      "type": "http",
+      "tag": "[share-daily-node] JP-HTTP-11",
+      "server": "jpgmo101-cdn-route.couldflare-cdn.com",
+      "server_port": 443,
+      "username": "mrwdfNTD8M79LCukCieldrqZWqs=",
+      "password": "exaxgqkKkd0TAMrCxeonWg==",
+      "tls": {
+        "enabled": true,
+        "server_name": "jpgmo101-cdn-route.couldflare-cdn.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "socks",
+      "tag": "[zhuhaiuk-free-nodes] KR - zhuhai.uk",
+      "server": "121.169.46.116",
+      "server_port": 1090,
+      "username": "T2clM0QlM0Q6"
+    },
+    {
+      "type": "vless",
+      "tag": "[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-6",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "xinnusvpn.duckdns.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsnl"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "[cbusifabcap-uri] ❓Other_21|184KB/s|M003-260806",
+      "server": "dc56f0g.pl6.hopnode.icu",
+      "server_port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "tls": {
+        "enabled": true,
+        "server_name": "dc56f0g.pl6.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E",
+          "short_id": "943707aa6d8f9300"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "f285e2f0f29d"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "[chengaopan-base64] @OutlineReleasedKey #2",
+      "server": "31.56.184.37",
+      "server_port": 37447,
+      "password": "4e6e5846-ba8a-4282-8ba4-83f7512ea07a",
+      "tls": {
+        "enabled": true,
+        "server_name": "sin.wolfrzb.com"
+      }
     },
     {
       "type": "shadowsocks",
@@ -933,6 +1019,32 @@
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "[au1rxx-free-vpn-subscriptions] shadowsocks-2179486737",
+      "server": "38.64.138.110",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "[chengaopan-base64] 🇦🇪[www.v2nodes.com] vless-AE-1...",
+      "server": "95.174.68.188",
+      "server_port": 14430,
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
+      "tls": {
+        "enabled": true,
+        "server_name": "95.174.68.188"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
+      }
     },
     {
       "type": "vless",
@@ -1136,6 +1248,48 @@
       "type": "vless",
       "tag": "[ermaozi-subscribe] 🇩🇪 德国 | DEU 11",
       "server": "64.204.147.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "[ermaozi-subscribe] 🇩🇪 德国 | DEU 18",
+      "server": "64.204.147.115",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "[ermaozi-subscribe] 🇩🇪 德国 | DEU 21",
+      "server": "151.242.31.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -8956,160 +9110,6 @@
     },
     {
       "type": "vmess",
-      "tag": "[ts-sf-fly] US14",
-      "server": "23.175.145.21",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "insecure": true
-      }
-    },
-    {
-      "type": "http",
-      "tag": "[share-daily-node] JP-HTTP-11",
-      "server": "jpgmo101-cdn-route.couldflare-cdn.com",
-      "server_port": 443,
-      "username": "mrwdfNTD8M79LCukCieldrqZWqs=",
-      "password": "exaxgqkKkd0TAMrCxeonWg==",
-      "tls": {
-        "enabled": true,
-        "server_name": "jpgmo101-cdn-route.couldflare-cdn.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "socks",
-      "tag": "[zhuhaiuk-free-nodes] KR - zhuhai.uk",
-      "server": "121.169.46.116",
-      "server_port": 1090,
-      "username": "T2clM0QlM0Q6"
-    },
-    {
-      "type": "vless",
-      "tag": "[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-6",
-      "server": "xinnusvpn.duckdns.org",
-      "server_port": 8443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
-      "tls": {
-        "enabled": true,
-        "server_name": "xinnusvpn.duckdns.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wsnl"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "[cbusifabcap-uri] ❓Other_21|184KB/s|M003-260806",
-      "server": "dc56f0g.pl6.hopnode.icu",
-      "server_port": 443,
-      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
-      "tls": {
-        "enabled": true,
-        "server_name": "dc56f0g.pl6.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E",
-          "short_id": "943707aa6d8f9300"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "f285e2f0f29d"
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "[chengaopan-base64] @OutlineReleasedKey #2",
-      "server": "31.56.184.37",
-      "server_port": 37447,
-      "password": "4e6e5846-ba8a-4282-8ba4-83f7512ea07a",
-      "tls": {
-        "enabled": true,
-        "server_name": "sin.wolfrzb.com"
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "[au1rxx-free-vpn-subscriptions] shadowsocks-2179486737",
-      "server": "38.64.138.110",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vless",
-      "tag": "[chengaopan-base64] 🇦🇪[www.v2nodes.com] vless-AE-1...",
-      "server": "95.174.68.188",
-      "server_port": 14430,
-      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
-      "tls": {
-        "enabled": true,
-        "server_name": "95.174.68.188"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "95.174.68.188"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "[ermaozi-subscribe] 🇩🇪 德国 | DEU 18",
-      "server": "64.204.147.115",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "[ermaozi-subscribe] 🇩🇪 德国 | DEU 21",
-      "server": "151.242.31.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "[cbusifabcap-clashmeta] ❓Other_9|130KB/s|A004-260618",
       "server": "162.19.82.57",
       "server_port": 1270,
@@ -9412,21 +9412,6 @@
       "password": "Og%3D%3D"
     },
     {
-      "type": "trojan",
-      "tag": "[cbusifabcap-uri] ❓Other_25|105KB/s|A004-260618",
-      "server": "217.217.222.230",
-      "server_port": 20003,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk.catxstar.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
       "type": "vless",
       "tag": "[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 4013",
       "server": "38.91.101.135",
@@ -9502,21 +9487,6 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "[cbusifabcap-clashmeta] ❓Other_25|105KB/s|A004-260618",
-      "server": "217.217.222.230",
-      "server_port": 20003,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk.catxstar.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
       "type": "http",
       "tag": "[share-daily-node] US-HTTP-09#2",
       "server": "138.199.35.202",
@@ -9525,6 +9495,35 @@
       "tls": {
         "enabled": true,
         "insecure": true
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "[au1rxx-free-vpn-subscriptions] shadowsocks-2178648937",
+      "server": "91.219.212.162",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 3958",
+      "server": "180.131.145.30",
+      "server_port": 443,
+      "uuid": "53bda1a6-82d2-44e1-a1fe-47b9065e96bc",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Pq9IZOCAjF_TuwdqVoGTr0pbZkCsMdhLoFb7P0PtjS4",
+          "short_id": "1357c0a9ac12743a"
+        }
       }
     }
   ]
