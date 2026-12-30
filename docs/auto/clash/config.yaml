@@ -3,12 +3,87 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: '[iboxz-collector] 🇨🇭 CH | 79.127.184.104'
-  type: ss
-  server: 79.127.184.104
-  port: 19999
-  cipher: aes-256-gcm
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[cbusifabcap-clashmeta] ❓Other_4|845KB/s|A004-260618'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.107.226.111
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  packet-encoding: xudp
+  servername: cloudflare.com
+- cipher: aes-256-gcm
+  name: '[cbusifabcap-clashmeta] ❓Other_7|1021KB/s|M003-260806'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.64.138.40
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 11680'
+  type: vless
+  server: 38.86.135.168
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: '[cbusifabcap-clashmeta] 🇨🇦CA_18|981KB/s|B007-260618'
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  skip-cert-verify: false
+  sub_tag: B007-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: '@vpnine1'
+- name: '[zhuhaiuk-free-nodes] GB - zhuhai.uk'
+  type: vless
+  server: 176.126.194.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[au1rxx-free-vpn-subscriptions] hysteria2-1853331593'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1
+  type: hysteria2
+- name: '[au1rxx-free-vpn-subscriptions] hysteria2-1853331608'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: google.com
+  type: hysteria2
 - name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 10784'
   type: vless
   server: 216.152.149.176
@@ -42,6 +117,44 @@ proxies:
   tls: true
   sni: 184.188.139.2
   skip-cert-verify: true
+- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+  type: http
+  server: jpgmo102-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  skip-cert-verify: true
+- name: '[ermaozi-subscribe] ProxyPool | 🇳🇱 荷兰 | NLD 2'
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: '[ermaozi-subscribe] ProxyPool | 🇩🇪 德国 | DEU 4'
+  server: r8.pythonmakemigreat.wiki
+  port: 443
+  type: vless
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  tls: true
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+  servername: cdn.study.golangwikito.cfd
+  client-fingerprint: ios
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: cdn.study.golangwikito.cfd
+    mode: packet-up
+    x-padding-bytes: 100-500
+  udp: true
 - client-fingerprint: random
   encryption: none
   flow: xtls-rprx-vision
@@ -104,19 +217,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: cloudflare.com
-- name: '[free-v2ray-verified-clash] CA 🇨🇦 | @Raydikalx | B6DD2A'
-  server: 188.114.96.3
-  port: 443
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
 - name: '[au1rxx-free-vpn-subscriptions] hysteria2-2214764902'
   password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
   port: 8402
@@ -716,7 +816,7 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
   type: http
   server: fan.571589.xyz
   port: 443
@@ -1236,18 +1336,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: www.amazon.com
-- name: '[snapdragon-systemproxy] 🇨🇦CA_03_0@2'
-  server: 134.195.196.211
-  type: vmess
-  country: 🇨🇦CA
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  skip-cert-verify: true
 - name: '[share-daily-node] DE-HTTP-04'
   type: http
   server: 158.173.154.2
@@ -1421,13 +1509,6 @@ proxies:
   skip-cert-verify: true
   sni: https://t.me/clashv8
   type: hysteria2
-- name: '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | 3EA9E3'
-  server: 79.127.184.75
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - type: ss
   name: '[free18-clash] 🇨🇦_加拿大'
   server: 134.195.198.163
@@ -1473,19 +1554,6 @@ proxies:
   udp: true
   alterId: 0
   cipher: auto
-- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1060'
-  type: vless
-  server: 38.128.66.32
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 - name: '[surfboardv2ray-eternity] 🇬🇧GB-146.70.61.18-4076 | 36.399MB'
   server: 146.70.61.18
   port: 8080
@@ -1590,12 +1658,6 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: '[ermaozi-subscribe] @VPsave'
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  tls: false
-  type: hysteria2
 - name: '[free-v2ray-verified-clash] CA 🇨🇦 | @Raydikalx | 00DD16'
   server: 134.195.196.211
   port: 18000
@@ -1764,12 +1826,6 @@ proxies:
   udp: true
   alterId: 0
   cipher: auto
-- name: '[chengaopan-base64] @VPsave'
-  type: hysteria2
-  server: 91.211.27.231
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  tls: true
 - name: '[free-v2ray-verified-clash] BR 🇧🇷 | @Raydikalx | 0248DF'
   server: 103.88.232.55
   port: 1270
@@ -2018,21 +2074,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: '[cbusifabcap-clashmeta] ❓Other_27|1.7MB/s|B007-260618'
-  network: tcp
-  port: 1270
-  server: 62.93.166.184
-  sub_tag: B007-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-  packet-encoding: xudp
-  servername: xmfhlpy.com
 - name: '[zhuhaiuk-free-nodes] NL - zhuhai.uk#5'
   type: http
   server: 84.17.47.150
@@ -2282,7 +2323,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
+- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3'
   type: socks5
   server: 103.248.150.238
   port: 42000
@@ -2511,12 +2552,6 @@ proxies:
   skip-cert-verify: true
   sni: https://t.me/clashv8🇨🇳
   type: hysteria2
-- name: '[mahdibland-eternity] 🇺🇸US-38.128.66.32-0118 | 66.868MB'
-  server: 38.128.66.32
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[snapdragon-systemproxy] 🇮🇱IL_40_0@39'
   server: 149.88.23.202
   type: vmess
@@ -2880,7 +2915,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '[chengaopan-base64] @VPsave#2'
+- name: '[chengaopan-base64] @VPsave'
   type: hysteria2
   server: 179.254.94.184
   port: 8443
@@ -3413,13 +3448,6 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '[ermaozi-subscribe] @OutlineReleasedKey'
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  skip-cert-verify: false
-  tls: false
-  type: hysteria2
 - name: '[nirevil-clashmeta] Rose | 🇨🇦 CA | VMESS | 3022'
   type: vmess
   server: 23.162.200.198
@@ -3484,7 +3512,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: '[ermaozi-subscribe] @VPsave#2'
+- name: '[ermaozi-subscribe] @VPsave'
   password: 0b396097d052915ef304b40d2bda6a2d
   port: 8443
   server: 179.254.94.184
@@ -3653,35 +3681,12 @@ proxies:
   tls: true
   sni: 140.238.213.114
   skip-cert-verify: true
-- name: '[anaer-sub] 以色列 003'
-  type: vmess
-  network: tcp
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
 - name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 06#2'
   type: socks5
   server: 216.132.114.27
   port: 62000
   username: JzufiJ62
   password: 75bPoRcB
-- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 3588'
-  type: vless
-  server: 38.128.66.32
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 - name: '[share-daily-node] NL-HTTP-11'
   type: http
   server: 84.17.47.148
@@ -4537,16 +4542,6 @@ proxies:
   skip-cert-verify: true
   sni: promo.betust.net
   type: hysteria2
-- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VMESS | 3431'
-  type: vmess
-  server: 38.128.66.249
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
 - cipher: rc4-md5
   name: '[cbusifabcap-clashmeta] 🇩🇪DE_10|3.8MB/s|A004-260618'
   password: 14fFPrbezE3HDZzsMOr6
@@ -5119,13 +5114,6 @@ proxies:
   reality-opts:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2103550757'
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  port: 443
-  server: 66.90.116.144
-  skip-cert-verify: false
-  sni: app.streamru30.net
-  type: hysteria2
 - name: '[nirevil-clashmeta] Rose | 🇮🇱 IL | VLESS | 631'
   type: vless
   server: 185.95.231.156
@@ -5264,13 +5252,6 @@ proxies:
   reality-opts:
     public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
     short-id: d5f348390b201e86
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2070952130'
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria2
 - name: '[au1rxx-free-vpn-subscriptions] hysteria2-2070952133'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
@@ -5341,13 +5322,6 @@ proxies:
   reality-opts:
     public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
     short-id: 93923204863bd5bd
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2120993141'
-  password: 9acefc01-f649-42f8-a09e-9d62414f140b
-  port: 443
-  server: 146.103.102.187
-  skip-cert-verify: false
-  sni: docs.blog-forme.ru
-  type: hysteria2
 - name: '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | 91DBD9'
   server: 185.103.164.69
   port: 8010
@@ -5371,13 +5345,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[ermaozi-subscribe] @OutlineReleasedKey #1'
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  sni: 91.211.27.231
-  tls: false
-  type: hysteria2
 - name: '[au1rxx-free-vpn-subscriptions] hysteria2-1853488305'
   password: github.com/Alvin9999-newpac/fanqiang
   port: 60111
@@ -5518,13 +5485,6 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: '[chengaopan-base64] @OutlineReleasedKey #1'
-  type: hysteria2
-  server: 91.211.27.231
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  tls: true
-  sni: 91.211.27.231
 - name: '[zhuhaiuk-free-nodes] DE - zhuhai.uk#2'
   type: http
   server: 193.233.75.115
@@ -5643,20 +5603,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: yahoo.com
-- name: '[share-daily-node] UN-VLESS-02'
-  type: vless
-  server: 103.106.229.177
-  port: 21004
-  udp: true
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-  host: www.cloudflare.com
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: 4e0418d648f86141
 - name: '[au1rxx-free-vpn-subscriptions] hysteria2-2132840312'
   password: oracle_hy2_pass_2026
   port: 8443
@@ -5664,20 +5610,6 @@ proxies:
   skip-cert-verify: true
   sni: bing.com,jp
   type: hysteria2
-- name: '[share-daily-node] UN-VLESS-03'
-  type: vless
-  server: 103.106.229.177
-  port: 21003
-  udp: true
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  host: www.cloudflare.com
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: f3602a3a1cf928b7
 - name: '[zhuhaiuk-free-nodes] BR - zhuhai.uk#2'
   type: http
   server: 134.65.17.77
@@ -5885,19 +5817,6 @@ proxies:
   type: hysteria2
   up: ''
   udp: true
-- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2885'
-  type: vless
-  server: 38.128.66.32
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 - name: '[share-daily-node] US-HTTP-09'
   type: http
   server: 138.199.35.196
@@ -5989,13 +5908,6 @@ proxies:
   type: socks5
   username: UBXich0K
   udp: true
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2068862816'
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  skip-cert-verify: false
-  sni: 171.22.183.158
-  type: hysteria2
 - name: '[zhuhaiuk-free-nodes] NL - zhuhai.uk 02'
   type: http
   server: 45.11.56.133
@@ -6003,13 +5915,6 @@ proxies:
   tls: true
   sni: 45.11.56.133
   skip-cert-verify: true
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2077128024'
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  skip-cert-verify: false
-  sni: 91.211.27.231
-  type: hysteria2
 - alpn:
   - ''
   alterId: '0'
@@ -6161,14 +6066,6 @@ proxies:
   password: d4ca9415f0eac7897472e1e5b86d2e96
   tls: true
   sni: promo.betust.net
-- name: '[cbusifabcap-uri] ❓Other_25|103KB/s|M003-260806'
-  type: hysteria2
-  server: 91.211.27.231
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  tls: true
-  sni: 171.22.183.158
-  skip-cert-verify: true
 - name: '[nirevil-clashmeta] Rose | 🇺🇸 US | HYSTERIA2 | 3545'
   type: hysteria2
   server: promo.betust.net
@@ -6224,20 +6121,6 @@ proxies:
   port: 9008
   server: 195.238.126.20
   type: ss
-  udp: true
-- down: ''
-  fingerprint: ''
-  name: '[cbusifabcap-clashmeta] ❓Other_25|103KB/s|M003-260806'
-  obfs: ''
-  obfs-password: ''
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  skip-cert-verify: true
-  sni: 171.22.183.158
-  sub_tag: M003-260806
-  type: hysteria2
-  up: ''
   udp: true
 - down: ''
   fingerprint: ''
@@ -6417,14 +6300,6 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: v2raynplus-v2raynplus-v2raynplus
-- name: '[chengaopan-base64] @OutlineReleasedKey #8'
-  type: hysteria2
-  server: 66.90.116.144
-  port: 443
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  tls: true
-  sni: app.streamru30.net
-  skip-cert-verify: true
 - name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1229'
   type: vless
   server: 38.91.101.196
@@ -6608,14 +6483,6 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '[ermaozi-subscribe] @OutlineReleasedKey #8'
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  port: 443
-  server: 66.90.116.144
-  skip-cert-verify: true
-  sni: app.streamru30.net
-  tls: false
-  type: hysteria2
 - name: '[zhuhaiuk-free-nodes] KR - zhuhai.uk 02'
   type: socks5
   server: 121.169.46.116
@@ -6752,13 +6619,6 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2078387424'
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  skip-cert-verify: true
-  sni: 171.22.183.158
-  type: hysteria2
 - down: ''
   fingerprint: ''
   name: '[cbusifabcap-clashmeta] ❓Other_28|153KB/s|A004-260618'
@@ -7039,20 +6899,6 @@ proxies:
   password: None
   tls: true
   skip-cert-verify: true
-- down: ''
-  fingerprint: ''
-  name: '[cbusifabcap-clashmeta] ❓Other_2|443KB/s|A001-260618'
-  obfs: ''
-  obfs-password: ''
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  skip-cert-verify: false
-  sni: 91.211.27.231
-  sub_tag: A001-260618
-  type: hysteria2
-  up: ''
-  udp: true
 - name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2907'
   type: vless
   server: 207.244.243.12
@@ -7095,134 +6941,6 @@ proxies:
   port: 9002
   tls: true
   skip-cert-verify: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[cbusifabcap-clashmeta] ❓Other_4|845KB/s|A004-260618'
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 38.107.226.111
-  sub_tag: A004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-  packet-encoding: xudp
-  servername: cloudflare.com
-- cipher: aes-256-gcm
-  name: '[cbusifabcap-clashmeta] ❓Other_7|1021KB/s|M003-260806'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.64.138.40
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 11680'
-  type: vless
-  server: 38.86.135.168
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: '[cbusifabcap-clashmeta] 🇨🇦CA_18|981KB/s|B007-260618'
-  network: tcp
-  port: 18000
-  server: 134.195.196.211
-  skip-cert-verify: false
-  sub_tag: B007-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-  packet-encoding: xudp
-  servername: '@vpnine1'
-- name: '[zhuhaiuk-free-nodes] GB - zhuhai.uk'
-  type: vless
-  server: 176.126.194.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-1853331593'
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1
-  type: hysteria2
-- name: '[au1rxx-free-vpn-subscriptions] hysteria2-1853331608'
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: google.com
-  type: hysteria2
-- name: '[zhuhaiuk-free-nodes] US - zhuhai.uk 06#4'
-  type: http
-  server: 209.148.53.153
-  port: 8090
-  username: 'null'
-  password: None
-  tls: true
-  sni: 209.148.53.153
-  skip-cert-verify: true
-- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3'
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  skip-cert-verify: true
-- name: '[ermaozi-subscribe] ProxyPool | 🇳🇱 荷兰 | NLD 2'
-  server: 5d0319t.nl7.h1clayd.click
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: '[ermaozi-subscribe] ProxyPool | 🇩🇪 德国 | DEU 4'
-  server: r8.pythonmakemigreat.wiki
-  port: 443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  tls: true
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-  servername: cdn.study.golangwikito.cfd
-  client-fingerprint: ios
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  udp: true
 - name: '[ermaozi-subscribe] 🇬🇧[www.v2nodes.com] vless-GB-1...'
   port: 4443
   server: 57.129.131.200
@@ -7402,21 +7120,335 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
+- name: '[zhuhaiuk-free-nodes] HK - zhuhai.uk 02#2'
+  type: socks5
+  server: 8.210.222.7
+  port: 6666
+  username: '6666'
+  password: '6666'
+- name: '[ermaozi-subscribe] ProxyPool | 🇩🇪 德国 | DEU'
+  server: 45.132.245.195
+  port: 57733
+  type: hysteria2
+  password: f50c6965-df53-46fb-8015-bb7633af6835
+  auth: f50c6965-df53-46fb-8015-bb7633af6835
+  sni: qq.edgeo.site
+  skip-cert-verify: true
+- name: '[iboxz-collector] 🇩🇪 DE | 91.219.23.181'
+  type: ss
+  server: 91.219.23.181
+  port: 34011
+  cipher: chacha20-ietf-poly1305
+  password: DADe5wu9773K2MRAFuJ61C
+- name: '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-24'
+  type: vless
+  server: 172.67.156.147
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  sni: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-27'
+  type: vless
+  server: 188.114.97.3
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  sni: jp3.yohototo.top
+  network: ws
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '[ripaojiedian-freenode] 🇳🇱 荷兰|@ripaojiedian'
+  server: 48.102.167.68
+  port: 443
+  type: vless
+  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
+    short-id: b79e34c67850ba15
+  servername: www.asus.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[ripaojiedian-freenode] 🇸🇬 新加坡2|@ripaojiedian'
+  server: 178.83.114.62
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: '[ripaojiedian-freenode] 🇸🇬 新加坡|@ripaojiedian'
+  server: 178.83.114.96
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: '[ripaojiedian-freenode] 🇺🇸 美国4|@ripaojiedian'
+  server: 5.161.29.23
+  port: 443
+  type: vless
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+  servername: www.python.org
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[share-daily-node] US-HTTP-06'
+  type: http
+  server: 138.199.35.204
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  password: None
+- name: '[share-daily-node] US-HTTP-104'
+  type: http
+  server: 138.199.35.205
+  port: 9002
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  username: 'null'
+  password: 'null'
+- client-fingerprint: chrome
+  name: '[cbusifabcap-clashmeta] ❓Other_100|147KB/s|A001-260618'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  server: 5d0319t.nl7.h1clayd.click
+  sub_tag: A001-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  xudp: true
+  packet-encoding: xudp
+  servername: 5d0319t.nl7.h1clayd.click
+- name: '[free-v2ray-verified-clash] AR 🇦🇷 | @Raydikalx | F59741'
+  server: 149.22.83.129
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[ripaojiedian-freenode] 🇭🇰 香港2|@ripaojiedian'
+  server: 151.247.44.7
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- name: '[zhuhaiuk-free-nodes] FR - zhuhai.uk#3'
+  type: http
+  server: 82.66.235.221
+  port: 443
+  tls: true
+  sni: 82.66.235.221
+  skip-cert-verify: true
+- name: '[alvin-ip1] https://alvin9999.com#3'
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2144887818'
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off%252cjp
+  type: hysteria2
+- name: '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | 3834DC'
+  server: 95.177.87.46
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: '[ripaojiedian-freenode] 🇭🇰 香港3|@ripaojiedian#2'
+  server: 151.247.44.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[snapdragon-systemproxy] 🇬🇧GB_17_0@16'
+  server: 82.38.31.47
+  type: ss
+  country: 🇬🇧GB
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk#2'
+  type: http
+  server: 18.182.134.122
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2156499613'
+  password: Qgzr9bt3Mk1I7JBPePZa1Q==
+  port: 16888
+  server: 8.209.253.145
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria2
+- name: '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | 3D70BA'
+  server: 95.177.87.56
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: '[ripaojiedian-freenode] 🇮🇳 印度|@ripaojiedian'
+  server: 155.117.141.7
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- name: '[snapdragon-systemproxy] 🇬🇧GB_36_0@35'
+  server: 82.38.31.61
+  type: ss
+  country: 🇬🇧GB
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+- name: '[au1rxx-free-vpn-subscriptions] hysteria2-2169040476'
+  password: 7afc60e328294e377a62701d4678e4d0
+  port: 443
+  server: 129.153.202.120
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+- name: '[ermaozi-subscribe] ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN'
+  server: 136.176.200.6
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | D02044'
+  server: 95.177.87.46
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | FE35CB'
+  server: 154.47.19.226
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  network: tcp
+- name: '[ripaojiedian-freenode] 🇹🇼 台湾4|@ripaojiedian'
+  server: 136.176.200.6
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+  udp: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - DIRECT
-  - '[iboxz-collector] 🇨🇭 CH | 79.127.184.104'
+  - '[cbusifabcap-clashmeta] ❓Other_4|845KB/s|A004-260618'
+  - '[cbusifabcap-clashmeta] ❓Other_7|1021KB/s|M003-260806'
+  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 11680'
+  - '[cbusifabcap-clashmeta] 🇨🇦CA_18|981KB/s|B007-260618'
+  - '[zhuhaiuk-free-nodes] GB - zhuhai.uk'
+  - '[au1rxx-free-vpn-subscriptions] hysteria2-1853331593'
+  - '[au1rxx-free-vpn-subscriptions] hysteria2-1853331608'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 10784'
   - '[au1rxx-free-vpn-subscriptions] shadowsocks-2072887547'
   - '[zhuhaiuk-free-nodes] TH - zhuhai.uk 02'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 03'
+  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+  - '[ermaozi-subscribe] ProxyPool | 🇳🇱 荷兰 | NLD 2'
+  - '[ermaozi-subscribe] ProxyPool | 🇩🇪 德国 | DEU 4'
   - '[cbusifabcap-clashmeta] ❓Other_4|796KB/s|M003-260806'
   - '[ermaozi-subscribe] ProxyPool | 🇫🇷 法国 | FRA'
   - '[cbusifabcap-clashmeta] ❓Other_10|854KB/s|A004-260618'
   - '[cbusifabcap-clashmeta] ❓Other_11|793KB/s|M003-260806'
-  - '[free-v2ray-verified-clash] CA 🇨🇦 | @Raydikalx | B6DD2A'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2214764902'
   - '[cbusifabcap-clashmeta] ❓Other_12|541KB/s|B007-260618'
   - '[au1rxx-free-vpn-subscriptions] shadowsocks-2178648937'
@@ -7473,7 +7505,7 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] ❓Other_14|126KB/s|A004-260618'
   - '[au1rxx-free-vpn-subscriptions] shadowsocks-2174910233'
   - '[cbusifabcap-clashmeta] ❓Other_11|428KB/s|M003-260806'
-  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
   - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-5'
   - '[snapdragon-systemproxy] 🇺🇸US_180_0@179'
   - '[share-daily-node] NL-VLESS-01'
@@ -7529,7 +7561,6 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk 02'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1827534250'
   - '[cbusifabcap-clashmeta] ❓Other_10|408KB/s'
-  - '[snapdragon-systemproxy] 🇨🇦CA_03_0@2'
   - '[share-daily-node] DE-HTTP-04'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1832880258'
   - '[ermaozi-subscribe] DK_speednode_0005'
@@ -7551,14 +7582,12 @@ proxy-groups:
   - '[snapdragon-systemproxy] 🇳🇱NL_27 ⇽中转_1@26'
   - '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1832765391'
-  - '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | 3EA9E3'
   - '[free18-clash] 🇨🇦_加拿大'
   - '[share-daily-node] FR-HTTP-14'
   - '[chengaopan-base64] @vasl_bashim'
   - '[mahdibland-eternity] IT-57.131.27.21-0327 | 0.0MB'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828373659'
   - '[anaer-sub] 以色列 002'
-  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1060'
   - '[surfboardv2ray-eternity] 🇬🇧GB-146.70.61.18-4076 | 36.399MB'
   - '[share-daily-node] FR-HTTP-02'
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk#3'
@@ -7572,7 +7601,6 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 05'
   - '[ermaozi-subscribe] 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 07'
-  - '[ermaozi-subscribe] @VPsave'
   - '[free-v2ray-verified-clash] CA 🇨🇦 | @Raydikalx | 00DD16'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828529012'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828150748'
@@ -7594,7 +7622,6 @@ proxy-groups:
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1854030136'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1854131186'
   - '[anaer-sub] 以色列 001'
-  - '[chengaopan-base64] @VPsave'
   - '[free-v2ray-verified-clash] BR 🇧🇷 | @Raydikalx | 0248DF'
   - '[surfboardv2ray-eternity] 🇸🇬SG-68.183.227.45-4086 | 16.255MB'
   - '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | B03ACD'
@@ -7624,7 +7651,6 @@ proxy-groups:
   - '[share-daily-node] NL-HTTP-34'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1827145601'
   - '[cbusifabcap-clashmeta] ❓Other_22|222KB/s|P002-260618'
-  - '[cbusifabcap-clashmeta] ❓Other_27|1.7MB/s|B007-260618'
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk#5'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828372344'
   - '[share-daily-node] RO-HTTP-105'
@@ -7653,7 +7679,7 @@ proxy-groups:
   - '[share-daily-node] NL-HTTP-04'
   - '[zhuhaiuk-free-nodes] JP - zhuhai.uk'
   - '[share-daily-node] NL-HTTP-05'
-  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
+  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3'
   - '[cbusifabcap-clashmeta] ❓Other_23|1.1MB/s|P002-260618'
   - '[share-daily-node] NL-HTTP-10'
   - '[share-daily-node] NL-HTTP-113'
@@ -7681,7 +7707,6 @@ proxy-groups:
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1854059937'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 06'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828371410'
-  - '[mahdibland-eternity] 🇺🇸US-38.128.66.32-0118 | 66.868MB'
   - '[snapdragon-systemproxy] 🇮🇱IL_40_0@39'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828371613'
   - '[free-v2ray-verified-clash] DE 🇩🇪 | @Raydikalx | 459C1F'
@@ -7721,7 +7746,7 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] 🇸🇬SG_2|279KB/s|C002-260622'
   - '[share-daily-node] DE-HTTP-02'
   - '[share-daily-node] DE-HTTP-08'
-  - '[chengaopan-base64] @VPsave#2'
+  - '[chengaopan-base64] @VPsave'
   - '[ermaozi-subscribe] US_speednode_0027'
   - '[ovmvo-permanent] 🇨🇳 032  | ⬇️ 4MB/s'
   - '[zhuhaiuk-free-nodes] FR - zhuhai.uk'
@@ -7782,7 +7807,6 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] 🇺🇸US_5|136KB/s|K001-260618'
   - '[cbusifabcap-clashmeta] 🇺🇸US_7|170KB/s|R002-260618'
   - '[share-daily-node] RO-HTTP-57'
-  - '[ermaozi-subscribe] @OutlineReleasedKey'
   - '[nirevil-clashmeta] Rose | 🇨🇦 CA | VMESS | 3022'
   - '[ovmvo-permanent] 🇮🇹 054  | ⬇️ 3MB/s'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828372442'
@@ -7790,7 +7814,7 @@ proxy-groups:
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1832650664'
   - '[cbusifabcap-clashmeta] ❓Other_14|65KB/s|A004-260618'
   - '[cbusifabcap-clashmeta] ❓Other_21|84KB/s|P002-260618'
-  - '[ermaozi-subscribe] @VPsave#2'
+  - '[ermaozi-subscribe] @VPsave'
   - '[share-daily-node] DE-HTTP-34'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk#4'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1549'
@@ -7810,9 +7834,7 @@ proxy-groups:
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1926289829'
   - '[cbusifabcap-clashmeta] ❓Other_35|155KB/s|R002-260618'
   - '[cbusifabcap-uri] 🇨🇭CH_1|87KB/s|A004-260618'
-  - '[anaer-sub] 以色列 003'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 06#2'
-  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 3588'
   - '[share-daily-node] NL-HTTP-11'
   - '[share-daily-node] NL-HTTP-119'
   - '[share-daily-node] NL-HTTP-12'
@@ -7909,7 +7931,6 @@ proxy-groups:
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1908518020'
   - '[share-daily-node] RU-HTTP-02'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1929366684'
-  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VMESS | 3431'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_10|3.8MB/s|A004-260618'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_11|724KB/s|P002-260618'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_12|5.4MB/s'
@@ -7981,7 +8002,6 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] ❓Other_16|179KB/s|P002-260618'
   - '[cbusifabcap-uri] 🇩🇪DE_6|352KB/s|A001-260618'
   - '[nirevil-clashmeta] Rose | 🇮🇱 IL | VLESS | 2135'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2103550757'
   - '[nirevil-clashmeta] Rose | 🇮🇱 IL | VLESS | 631'
   - '[cbusifabcap-clashmeta] ❓Other_1|327KB/s|R002-260618'
   - '[nirevil-clashmeta] Rose | 🇮🇱 IL | VLESS | 632'
@@ -7996,7 +8016,6 @@ proxy-groups:
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1244'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1348'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1566'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2070952130'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2070952133'
   - '[cbusifabcap-clashmeta] ❓Other_4|277KB/s|A004-260618'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1918'
@@ -8004,10 +8023,8 @@ proxy-groups:
   - '[share-daily-node] UN-HTTP-02'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2289'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2319'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2120993141'
   - '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | 91DBD9'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_2|165KB/s|P002-260618'
-  - '[ermaozi-subscribe] @OutlineReleasedKey #1'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1853488305'
   - '[cbusifabcap-clashmeta] ❓Other_12|99KB/s|A004-260618'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk#6'
@@ -8022,7 +8039,6 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04#2'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828373224'
   - '[alvin-ip1] https://alvin9999.com#2'
-  - '[chengaopan-base64] @OutlineReleasedKey #1'
   - '[zhuhaiuk-free-nodes] DE - zhuhai.uk#2'
   - '[zhuhaiuk-free-nodes] DE - zhuhai.uk 02#3'
   - '[cbusifabcap-clashmeta] ❓Other_5|76KB/s|A004-260618'
@@ -8035,9 +8051,7 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] PH - zhuhai.uk'
   - '[zhuhaiuk-free-nodes] TH - zhuhai.uk#3'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_5|265KB/s|V010-260618'
-  - '[share-daily-node] UN-VLESS-02'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2132840312'
-  - '[share-daily-node] UN-VLESS-03'
   - '[zhuhaiuk-free-nodes] BR - zhuhai.uk#2'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2438'
   - '[zhuhaiuk-free-nodes] FR - zhuhai.uk#2'
@@ -8060,7 +8074,6 @@ proxy-groups:
   - '[share-daily-node] US-HTTP-08'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2140132005'
   - '[cbusifabcap-clashmeta] 🇹🇼TW_1|182KB/s|A004-260618'
-  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2885'
   - '[share-daily-node] US-HTTP-09'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2140132017'
   - '[share-daily-node] US-HTTP-100'
@@ -8071,9 +8084,7 @@ proxy-groups:
   - '[snapdragon-systemproxy] 🇳🇱NL_78_0@77'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2068133692'
   - '[cbusifabcap-clashmeta] ❓Other_4|202KB/s|K001-260618'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2068862816'
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 02'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2077128024'
   - '[cbusifabcap-clashmeta] 🇨🇦CA_1|219KB/s|B007-260618'
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 04#2'
   - '[cbusifabcap-clashmeta] 🇫🇮FI_1|171KB/s|M003-260806'
@@ -8088,7 +8099,6 @@ proxy-groups:
   - '[ermaozi-subscribe] ProxyPool | 🇩🇪 德国 | DEU 2'
   - '[nirevil-clashmeta] Rose | 🇮🇱 IL | VLESS | 4581'
   - '[nirevil-singbox] Rose | 🇺🇸 US | HYSTERIA2 | 3545'
-  - '[cbusifabcap-uri] ❓Other_25|103KB/s|M003-260806'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | HYSTERIA2 | 3545'
   - '[cbusifabcap-clashmeta] ❓Other_24|183KB/s|K001-260618'
   - '[cbusifabcap-uri] ❓Other_26|284KB/s|M003-260806'
@@ -8096,7 +8106,6 @@ proxy-groups:
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1397'
   - '[zhuhaiuk-free-nodes] HK - zhuhai.uk 02'
   - '[au1rxx-free-vpn-subscriptions] shadowsocks-1827968517'
-  - '[cbusifabcap-clashmeta] ❓Other_25|103KB/s|M003-260806'
   - '[cbusifabcap-clashmeta] ❓Other_26|284KB/s|M003-260806'
   - '[cbusifabcap-uri] ❓Other_28|410KB/s|M003-260806'
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk#9'
@@ -8112,7 +8121,6 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] DE - zhuhai.uk#3'
   - '[zhuhaiuk-free-nodes] DE - zhuhai.uk 03#2'
   - '[cbusifabcap-clashmeta] ❓Other_23|131KB/s|A004-260618'
-  - '[chengaopan-base64] @OutlineReleasedKey #8'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1229'
   - '[zhuhaiuk-free-nodes] IL - zhuhai.uk'
   - '[cbusifabcap-uri] ❓Other_34|66KB/s|M003-260806'
@@ -8131,7 +8139,6 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] ❓Other_14|103KB/s|B004-260618'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 3651'
   - '[share-daily-node] FR-HTTP-07'
-  - '[ermaozi-subscribe] @OutlineReleasedKey #8'
   - '[zhuhaiuk-free-nodes] KR - zhuhai.uk 02'
   - '[cbusifabcap-clashmeta] ❓Other_19|455KB/s|B007-260618'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 4013'
@@ -8144,7 +8151,6 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 06#3'
   - '[cbusifabcap-clashmeta] ❓Other_27|117KB/s|A004-260618'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 533'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2078387424'
   - '[cbusifabcap-clashmeta] ❓Other_28|153KB/s|A004-260618'
   - '[free18-clash] 塞舌尔'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 08'
@@ -8171,23 +8177,11 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04#3'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2155187501'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 05#4'
-  - '[cbusifabcap-clashmeta] ❓Other_2|443KB/s|A001-260618'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2907'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 07#2'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 08#2'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 09#2'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 10'
-  - '[cbusifabcap-clashmeta] ❓Other_4|845KB/s|A004-260618'
-  - '[cbusifabcap-clashmeta] ❓Other_7|1021KB/s|M003-260806'
-  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 11680'
-  - '[cbusifabcap-clashmeta] 🇨🇦CA_18|981KB/s|B007-260618'
-  - '[zhuhaiuk-free-nodes] GB - zhuhai.uk'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-1853331593'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-1853331608'
-  - '[zhuhaiuk-free-nodes] US - zhuhai.uk 06#4'
-  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3'
-  - '[ermaozi-subscribe] ProxyPool | 🇳🇱 荷兰 | NLD 2'
-  - '[ermaozi-subscribe] ProxyPool | 🇩🇪 德国 | DEU 4'
   - '[ermaozi-subscribe] 🇬🇧[www.v2nodes.com] vless-GB-1...'
   - '[ripaojiedian-freenode] 🇩🇪 德国2|@ripaojiedian'
   - '[snapdragon-systemproxy] 🇬🇧GB_15_1@14'
@@ -8207,19 +8201,57 @@ proxy-groups:
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2163650209'
   - '[cbusifabcap-clashmeta] ❓Other_10|84KB/s|A004-260618'
   - '[free18-clash] 加拿大'
+  - '[zhuhaiuk-free-nodes] HK - zhuhai.uk 02#2'
+  - '[ermaozi-subscribe] ProxyPool | 🇩🇪 德国 | DEU'
+  - '[iboxz-collector] 🇩🇪 DE | 91.219.23.181'
+  - '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-24'
+  - '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-27'
+  - '[ripaojiedian-freenode] 🇳🇱 荷兰|@ripaojiedian'
+  - '[ripaojiedian-freenode] 🇸🇬 新加坡2|@ripaojiedian'
+  - '[ripaojiedian-freenode] 🇸🇬 新加坡|@ripaojiedian'
+  - '[ripaojiedian-freenode] 🇺🇸 美国4|@ripaojiedian'
+  - '[share-daily-node] US-HTTP-06'
+  - '[share-daily-node] US-HTTP-104'
+  - '[cbusifabcap-clashmeta] ❓Other_100|147KB/s|A001-260618'
+  - '[free-v2ray-verified-clash] AR 🇦🇷 | @Raydikalx | F59741'
+  - '[ripaojiedian-freenode] 🇭🇰 香港2|@ripaojiedian'
+  - '[zhuhaiuk-free-nodes] FR - zhuhai.uk#3'
+  - '[alvin-ip1] https://alvin9999.com#3'
+  - '[au1rxx-free-vpn-subscriptions] hysteria2-2144887818'
+  - '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | 3834DC'
+  - '[ripaojiedian-freenode] 🇭🇰 香港3|@ripaojiedian#2'
+  - '[snapdragon-systemproxy] 🇬🇧GB_17_0@16'
+  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk#2'
+  - '[au1rxx-free-vpn-subscriptions] hysteria2-2156499613'
+  - '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | 3D70BA'
+  - '[ripaojiedian-freenode] 🇮🇳 印度|@ripaojiedian'
+  - '[snapdragon-systemproxy] 🇬🇧GB_36_0@35'
+  - '[au1rxx-free-vpn-subscriptions] hysteria2-2169040476'
+  - '[ermaozi-subscribe] ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN'
+  - '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | D02044'
+  - '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | FE35CB'
+  - '[ripaojiedian-freenode] 🇹🇼 台湾4|@ripaojiedian'
 - name: AUTO
   type: url-test
   proxies: &id001
-  - '[iboxz-collector] 🇨🇭 CH | 79.127.184.104'
+  - '[cbusifabcap-clashmeta] ❓Other_4|845KB/s|A004-260618'
+  - '[cbusifabcap-clashmeta] ❓Other_7|1021KB/s|M003-260806'
+  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 11680'
+  - '[cbusifabcap-clashmeta] 🇨🇦CA_18|981KB/s|B007-260618'
+  - '[zhuhaiuk-free-nodes] GB - zhuhai.uk'
+  - '[au1rxx-free-vpn-subscriptions] hysteria2-1853331593'
+  - '[au1rxx-free-vpn-subscriptions] hysteria2-1853331608'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 10784'
   - '[au1rxx-free-vpn-subscriptions] shadowsocks-2072887547'
   - '[zhuhaiuk-free-nodes] TH - zhuhai.uk 02'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 03'
+  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+  - '[ermaozi-subscribe] ProxyPool | 🇳🇱 荷兰 | NLD 2'
+  - '[ermaozi-subscribe] ProxyPool | 🇩🇪 德国 | DEU 4'
   - '[cbusifabcap-clashmeta] ❓Other_4|796KB/s|M003-260806'
   - '[ermaozi-subscribe] ProxyPool | 🇫🇷 法国 | FRA'
   - '[cbusifabcap-clashmeta] ❓Other_10|854KB/s|A004-260618'
   - '[cbusifabcap-clashmeta] ❓Other_11|793KB/s|M003-260806'
-  - '[free-v2ray-verified-clash] CA 🇨🇦 | @Raydikalx | B6DD2A'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2214764902'
   - '[cbusifabcap-clashmeta] ❓Other_12|541KB/s|B007-260618'
   - '[au1rxx-free-vpn-subscriptions] shadowsocks-2178648937'
@@ -8276,7 +8308,7 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] ❓Other_14|126KB/s|A004-260618'
   - '[au1rxx-free-vpn-subscriptions] shadowsocks-2174910233'
   - '[cbusifabcap-clashmeta] ❓Other_11|428KB/s|M003-260806'
-  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
   - '[igareck-vless] .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]-5'
   - '[snapdragon-systemproxy] 🇺🇸US_180_0@179'
   - '[share-daily-node] NL-VLESS-01'
@@ -8332,7 +8364,6 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk 02'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1827534250'
   - '[cbusifabcap-clashmeta] ❓Other_10|408KB/s'
-  - '[snapdragon-systemproxy] 🇨🇦CA_03_0@2'
   - '[share-daily-node] DE-HTTP-04'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1832880258'
   - '[ermaozi-subscribe] DK_speednode_0005'
@@ -8354,14 +8385,12 @@ proxy-groups:
   - '[snapdragon-systemproxy] 🇳🇱NL_27 ⇽中转_1@26'
   - '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1832765391'
-  - '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | 3EA9E3'
   - '[free18-clash] 🇨🇦_加拿大'
   - '[share-daily-node] FR-HTTP-14'
   - '[chengaopan-base64] @vasl_bashim'
   - '[mahdibland-eternity] IT-57.131.27.21-0327 | 0.0MB'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828373659'
   - '[anaer-sub] 以色列 002'
-  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1060'
   - '[surfboardv2ray-eternity] 🇬🇧GB-146.70.61.18-4076 | 36.399MB'
   - '[share-daily-node] FR-HTTP-02'
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk#3'
@@ -8375,7 +8404,6 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 05'
   - '[ermaozi-subscribe] 🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 07'
-  - '[ermaozi-subscribe] @VPsave'
   - '[free-v2ray-verified-clash] CA 🇨🇦 | @Raydikalx | 00DD16'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828529012'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828150748'
@@ -8397,7 +8425,6 @@ proxy-groups:
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1854030136'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1854131186'
   - '[anaer-sub] 以色列 001'
-  - '[chengaopan-base64] @VPsave'
   - '[free-v2ray-verified-clash] BR 🇧🇷 | @Raydikalx | 0248DF'
   - '[surfboardv2ray-eternity] 🇸🇬SG-68.183.227.45-4086 | 16.255MB'
   - '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | B03ACD'
@@ -8427,7 +8454,6 @@ proxy-groups:
   - '[share-daily-node] NL-HTTP-34'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1827145601'
   - '[cbusifabcap-clashmeta] ❓Other_22|222KB/s|P002-260618'
-  - '[cbusifabcap-clashmeta] ❓Other_27|1.7MB/s|B007-260618'
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk#5'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828372344'
   - '[share-daily-node] RO-HTTP-105'
@@ -8456,7 +8482,7 @@ proxy-groups:
   - '[share-daily-node] NL-HTTP-04'
   - '[zhuhaiuk-free-nodes] JP - zhuhai.uk'
   - '[share-daily-node] NL-HTTP-05'
-  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
+  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3'
   - '[cbusifabcap-clashmeta] ❓Other_23|1.1MB/s|P002-260618'
   - '[share-daily-node] NL-HTTP-10'
   - '[share-daily-node] NL-HTTP-113'
@@ -8484,7 +8510,6 @@ proxy-groups:
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1854059937'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 06'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828371410'
-  - '[mahdibland-eternity] 🇺🇸US-38.128.66.32-0118 | 66.868MB'
   - '[snapdragon-systemproxy] 🇮🇱IL_40_0@39'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828371613'
   - '[free-v2ray-verified-clash] DE 🇩🇪 | @Raydikalx | 459C1F'
@@ -8524,7 +8549,7 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] 🇸🇬SG_2|279KB/s|C002-260622'
   - '[share-daily-node] DE-HTTP-02'
   - '[share-daily-node] DE-HTTP-08'
-  - '[chengaopan-base64] @VPsave#2'
+  - '[chengaopan-base64] @VPsave'
   - '[ermaozi-subscribe] US_speednode_0027'
   - '[ovmvo-permanent] 🇨🇳 032  | ⬇️ 4MB/s'
   - '[zhuhaiuk-free-nodes] FR - zhuhai.uk'
@@ -8585,7 +8610,6 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] 🇺🇸US_5|136KB/s|K001-260618'
   - '[cbusifabcap-clashmeta] 🇺🇸US_7|170KB/s|R002-260618'
   - '[share-daily-node] RO-HTTP-57'
-  - '[ermaozi-subscribe] @OutlineReleasedKey'
   - '[nirevil-clashmeta] Rose | 🇨🇦 CA | VMESS | 3022'
   - '[ovmvo-permanent] 🇮🇹 054  | ⬇️ 3MB/s'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828372442'
@@ -8593,7 +8617,7 @@ proxy-groups:
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1832650664'
   - '[cbusifabcap-clashmeta] ❓Other_14|65KB/s|A004-260618'
   - '[cbusifabcap-clashmeta] ❓Other_21|84KB/s|P002-260618'
-  - '[ermaozi-subscribe] @VPsave#2'
+  - '[ermaozi-subscribe] @VPsave'
   - '[share-daily-node] DE-HTTP-34'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk#4'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1549'
@@ -8613,9 +8637,7 @@ proxy-groups:
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1926289829'
   - '[cbusifabcap-clashmeta] ❓Other_35|155KB/s|R002-260618'
   - '[cbusifabcap-uri] 🇨🇭CH_1|87KB/s|A004-260618'
-  - '[anaer-sub] 以色列 003'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 06#2'
-  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 3588'
   - '[share-daily-node] NL-HTTP-11'
   - '[share-daily-node] NL-HTTP-119'
   - '[share-daily-node] NL-HTTP-12'
@@ -8712,7 +8734,6 @@ proxy-groups:
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1908518020'
   - '[share-daily-node] RU-HTTP-02'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1929366684'
-  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VMESS | 3431'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_10|3.8MB/s|A004-260618'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_11|724KB/s|P002-260618'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_12|5.4MB/s'
@@ -8784,7 +8805,6 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] ❓Other_16|179KB/s|P002-260618'
   - '[cbusifabcap-uri] 🇩🇪DE_6|352KB/s|A001-260618'
   - '[nirevil-clashmeta] Rose | 🇮🇱 IL | VLESS | 2135'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2103550757'
   - '[nirevil-clashmeta] Rose | 🇮🇱 IL | VLESS | 631'
   - '[cbusifabcap-clashmeta] ❓Other_1|327KB/s|R002-260618'
   - '[nirevil-clashmeta] Rose | 🇮🇱 IL | VLESS | 632'
@@ -8799,7 +8819,6 @@ proxy-groups:
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1244'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1348'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1566'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2070952130'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2070952133'
   - '[cbusifabcap-clashmeta] ❓Other_4|277KB/s|A004-260618'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1918'
@@ -8807,10 +8826,8 @@ proxy-groups:
   - '[share-daily-node] UN-HTTP-02'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2289'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2319'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2120993141'
   - '[free-v2ray-verified-clash] CH 🇨🇭 | @Raydikalx | 91DBD9'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_2|165KB/s|P002-260618'
-  - '[ermaozi-subscribe] @OutlineReleasedKey #1'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1853488305'
   - '[cbusifabcap-clashmeta] ❓Other_12|99KB/s|A004-260618'
   - '[zhuhaiuk-free-nodes] ID - zhuhai.uk#6'
@@ -8825,7 +8842,6 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04#2'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-1828373224'
   - '[alvin-ip1] https://alvin9999.com#2'
-  - '[chengaopan-base64] @OutlineReleasedKey #1'
   - '[zhuhaiuk-free-nodes] DE - zhuhai.uk#2'
   - '[zhuhaiuk-free-nodes] DE - zhuhai.uk 02#3'
   - '[cbusifabcap-clashmeta] ❓Other_5|76KB/s|A004-260618'
@@ -8838,9 +8854,7 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] PH - zhuhai.uk'
   - '[zhuhaiuk-free-nodes] TH - zhuhai.uk#3'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_5|265KB/s|V010-260618'
-  - '[share-daily-node] UN-VLESS-02'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2132840312'
-  - '[share-daily-node] UN-VLESS-03'
   - '[zhuhaiuk-free-nodes] BR - zhuhai.uk#2'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2438'
   - '[zhuhaiuk-free-nodes] FR - zhuhai.uk#2'
@@ -8863,7 +8877,6 @@ proxy-groups:
   - '[share-daily-node] US-HTTP-08'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2140132005'
   - '[cbusifabcap-clashmeta] 🇹🇼TW_1|182KB/s|A004-260618'
-  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2885'
   - '[share-daily-node] US-HTTP-09'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2140132017'
   - '[share-daily-node] US-HTTP-100'
@@ -8874,9 +8887,7 @@ proxy-groups:
   - '[snapdragon-systemproxy] 🇳🇱NL_78_0@77'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2068133692'
   - '[cbusifabcap-clashmeta] ❓Other_4|202KB/s|K001-260618'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2068862816'
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 02'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2077128024'
   - '[cbusifabcap-clashmeta] 🇨🇦CA_1|219KB/s|B007-260618'
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk 04#2'
   - '[cbusifabcap-clashmeta] 🇫🇮FI_1|171KB/s|M003-260806'
@@ -8891,7 +8902,6 @@ proxy-groups:
   - '[ermaozi-subscribe] ProxyPool | 🇩🇪 德国 | DEU 2'
   - '[nirevil-clashmeta] Rose | 🇮🇱 IL | VLESS | 4581'
   - '[nirevil-singbox] Rose | 🇺🇸 US | HYSTERIA2 | 3545'
-  - '[cbusifabcap-uri] ❓Other_25|103KB/s|M003-260806'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | HYSTERIA2 | 3545'
   - '[cbusifabcap-clashmeta] ❓Other_24|183KB/s|K001-260618'
   - '[cbusifabcap-uri] ❓Other_26|284KB/s|M003-260806'
@@ -8899,7 +8909,6 @@ proxy-groups:
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1397'
   - '[zhuhaiuk-free-nodes] HK - zhuhai.uk 02'
   - '[au1rxx-free-vpn-subscriptions] shadowsocks-1827968517'
-  - '[cbusifabcap-clashmeta] ❓Other_25|103KB/s|M003-260806'
   - '[cbusifabcap-clashmeta] ❓Other_26|284KB/s|M003-260806'
   - '[cbusifabcap-uri] ❓Other_28|410KB/s|M003-260806'
   - '[zhuhaiuk-free-nodes] NL - zhuhai.uk#9'
@@ -8915,7 +8924,6 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] DE - zhuhai.uk#3'
   - '[zhuhaiuk-free-nodes] DE - zhuhai.uk 03#2'
   - '[cbusifabcap-clashmeta] ❓Other_23|131KB/s|A004-260618'
-  - '[chengaopan-base64] @OutlineReleasedKey #8'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 1229'
   - '[zhuhaiuk-free-nodes] IL - zhuhai.uk'
   - '[cbusifabcap-uri] ❓Other_34|66KB/s|M003-260806'
@@ -8934,7 +8942,6 @@ proxy-groups:
   - '[cbusifabcap-clashmeta] ❓Other_14|103KB/s|B004-260618'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 3651'
   - '[share-daily-node] FR-HTTP-07'
-  - '[ermaozi-subscribe] @OutlineReleasedKey #8'
   - '[zhuhaiuk-free-nodes] KR - zhuhai.uk 02'
   - '[cbusifabcap-clashmeta] ❓Other_19|455KB/s|B007-260618'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 4013'
@@ -8947,7 +8954,6 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 06#3'
   - '[cbusifabcap-clashmeta] ❓Other_27|117KB/s|A004-260618'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 533'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-2078387424'
   - '[cbusifabcap-clashmeta] ❓Other_28|153KB/s|A004-260618'
   - '[free18-clash] 塞舌尔'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 08'
@@ -8974,23 +8980,11 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 04#3'
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2155187501'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 05#4'
-  - '[cbusifabcap-clashmeta] ❓Other_2|443KB/s|A001-260618'
   - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 2907'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 07#2'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 08#2'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 09#2'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 10'
-  - '[cbusifabcap-clashmeta] ❓Other_4|845KB/s|A004-260618'
-  - '[cbusifabcap-clashmeta] ❓Other_7|1021KB/s|M003-260806'
-  - '[nirevil-clashmeta] Rose | 🇺🇸 US | VLESS | 11680'
-  - '[cbusifabcap-clashmeta] 🇨🇦CA_18|981KB/s|B007-260618'
-  - '[zhuhaiuk-free-nodes] GB - zhuhai.uk'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-1853331593'
-  - '[au1rxx-free-vpn-subscriptions] hysteria2-1853331608'
-  - '[zhuhaiuk-free-nodes] US - zhuhai.uk 06#4'
-  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#3'
-  - '[ermaozi-subscribe] ProxyPool | 🇳🇱 荷兰 | NLD 2'
-  - '[ermaozi-subscribe] ProxyPool | 🇩🇪 德国 | DEU 4'
   - '[ermaozi-subscribe] 🇬🇧[www.v2nodes.com] vless-GB-1...'
   - '[ripaojiedian-freenode] 🇩🇪 德国2|@ripaojiedian'
   - '[snapdragon-systemproxy] 🇬🇧GB_15_1@14'
@@ -9010,6 +9004,36 @@ proxy-groups:
   - '[au1rxx-free-vpn-subscriptions] hysteria2-2163650209'
   - '[cbusifabcap-clashmeta] ❓Other_10|84KB/s|A004-260618'
   - '[free18-clash] 加拿大'
+  - '[zhuhaiuk-free-nodes] HK - zhuhai.uk 02#2'
+  - '[ermaozi-subscribe] ProxyPool | 🇩🇪 德国 | DEU'
+  - '[iboxz-collector] 🇩🇪 DE | 91.219.23.181'
+  - '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-24'
+  - '[igareck-vless] 🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]-27'
+  - '[ripaojiedian-freenode] 🇳🇱 荷兰|@ripaojiedian'
+  - '[ripaojiedian-freenode] 🇸🇬 新加坡2|@ripaojiedian'
+  - '[ripaojiedian-freenode] 🇸🇬 新加坡|@ripaojiedian'
+  - '[ripaojiedian-freenode] 🇺🇸 美国4|@ripaojiedian'
+  - '[share-daily-node] US-HTTP-06'
+  - '[share-daily-node] US-HTTP-104'
+  - '[cbusifabcap-clashmeta] ❓Other_100|147KB/s|A001-260618'
+  - '[free-v2ray-verified-clash] AR 🇦🇷 | @Raydikalx | F59741'
+  - '[ripaojiedian-freenode] 🇭🇰 香港2|@ripaojiedian'
+  - '[zhuhaiuk-free-nodes] FR - zhuhai.uk#3'
+  - '[alvin-ip1] https://alvin9999.com#3'
+  - '[au1rxx-free-vpn-subscriptions] hysteria2-2144887818'
+  - '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | 3834DC'
+  - '[ripaojiedian-freenode] 🇭🇰 香港3|@ripaojiedian#2'
+  - '[snapdragon-systemproxy] 🇬🇧GB_17_0@16'
+  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk#2'
+  - '[au1rxx-free-vpn-subscriptions] hysteria2-2156499613'
+  - '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | 3D70BA'
+  - '[ripaojiedian-freenode] 🇮🇳 印度|@ripaojiedian'
+  - '[snapdragon-systemproxy] 🇬🇧GB_36_0@35'
+  - '[au1rxx-free-vpn-subscriptions] hysteria2-2169040476'
+  - '[ermaozi-subscribe] ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN'
+  - '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | D02044'
+  - '[free-v2ray-verified-clash] AT 🇦🇹 | @Raydikalx | FE35CB'
+  - '[ripaojiedian-freenode] 🇹🇼 台湾4|@ripaojiedian'
   url: https://www.gstatic.com/generate_204
   timeout: 5000
   interval: 600
