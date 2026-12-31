@@ -5,6 +5,12 @@ log-level: info
 proxies:
 - name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
   type: http
+  server: fan.571589.xyz
+  port: 443
+  tls: true
+  sni: fan.571589.xyz
+- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
+  type: http
   server: jpgmo102-cdn-route.couldflare-cdn.com
   port: 443
   username: mrwdfNTD8M79LCukCieldrqZWqs=
@@ -98,7 +104,7 @@ proxies:
   tls: true
   sni: f3a61d8406d537345747f99f8a281007-3f754ed5da1bba09.apache-iv.com
   skip-cert-verify: true
-- name: '[zhuhaiuk-free-nodes] NL - zhuhai.uk#3'
+- name: '[zhuhaiuk-free-nodes] NL - zhuhai.uk#2'
   type: http
   server: 84.17.47.124
   port: 9002
@@ -1433,12 +1439,6 @@ proxies:
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#4'
-  type: http
-  server: fan.571589.xyz
-  port: 443
-  tls: true
-  sni: fan.571589.xyz
 - name: '[share-daily-node] FR-HTTP-04'
   type: http
   server: 83.172.143.53
@@ -3141,6 +3141,7 @@ proxy-groups:
   proxies:
   - DIRECT
   - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
   - '[share-daily-node] MX-HTTP-04'
   - '[ermaozi-subscribe] FR_speednode_0007'
   - '[ermaozi-subscribe] RO_speednode_0024'
@@ -3152,7 +3153,7 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
   - '[share-daily-node] FR-HTTP-14'
   - '[share-daily-node] FR-HTTP-02'
-  - '[zhuhaiuk-free-nodes] NL - zhuhai.uk#3'
+  - '[zhuhaiuk-free-nodes] NL - zhuhai.uk#2'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 05'
   - '[ermaozi-subscribe] NL_speednode_0019'
   - '[ermaozi-subscribe] NL_speednode_0021'
@@ -3325,7 +3326,6 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 07#2'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 08#2'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 10'
-  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#4'
   - '[share-daily-node] FR-HTTP-04'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 12'
@@ -3544,6 +3544,7 @@ proxy-groups:
   type: url-test
   proxies: &id001
   - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02'
+  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#2'
   - '[share-daily-node] MX-HTTP-04'
   - '[ermaozi-subscribe] FR_speednode_0007'
   - '[ermaozi-subscribe] RO_speednode_0024'
@@ -3555,7 +3556,7 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] SG - zhuhai.uk 02'
   - '[share-daily-node] FR-HTTP-14'
   - '[share-daily-node] FR-HTTP-02'
-  - '[zhuhaiuk-free-nodes] NL - zhuhai.uk#3'
+  - '[zhuhaiuk-free-nodes] NL - zhuhai.uk#2'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 05'
   - '[ermaozi-subscribe] NL_speednode_0019'
   - '[ermaozi-subscribe] NL_speednode_0021'
@@ -3728,7 +3729,6 @@ proxy-groups:
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 07#2'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 08#2'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 10'
-  - '[zhuhaiuk-free-nodes] JP - zhuhai.uk 02#4'
   - '[share-daily-node] FR-HTTP-04'
   - '[cbusifabcap-clashmeta] 🇩🇪DE_30|679KB/s|R002-260618'
   - '[zhuhaiuk-free-nodes] US - zhuhai.uk 12'
